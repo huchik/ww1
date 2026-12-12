@@ -1,0 +1,353 @@
+characters = {
+    jg_oyama = {
+        name = jg_oyama
+        portraits = { civilian = { large = GFX_jg_oyama small = GFX_jg_oyama_s } army = { large = GFX_jg_oyama small = GFX_jg_oyama_s } }
+        corps_commander = {
+            skill = 5 attack_skill = 4 defense_skill = 4 planning_skill = 4 logistics_skill = 5
+        }
+    }
+    jg_leman = {
+        name = jg_leman
+        portraits = { civilian = { large = GFX_jg_leman small = GFX_jg_leman_s } army = { large = GFX_jg_leman small = GFX_jg_leman_s } }
+        corps_commander = {
+            skill = 3 attack_skill = 4 defense_skill = 5 planning_skill = 3 logistics_skill = 3
+        }
+    }
+    jg_jekov = {
+        name = jg_jekov
+        portraits = { civilian = { large = GFX_jg_jekov small = GFX_jg_jekov_s } army = { large = GFX_jg_jekov small = GFX_jg_jekov_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3
+        }
+    }
+    jg_averescu = {
+        name = jg_averescu
+        portraits = { civilian = { large = GFX_jg_averescu small = GFX_jg_averescu_s } army = { large = GFX_jg_averescu small = GFX_jg_averescu_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 4 defense_skill = 4 planning_skill = 3 logistics_skill = 3
+        }
+    }
+    jg_duan = {
+        name = jg_duan
+        portraits = { civilian = { large = GFX_jg_duan small = GFX_jg_duan_s } army = { large = GFX_jg_duan small = GFX_jg_duan_s } }
+        corps_commander = {
+            skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3
+        }
+    }
+    jg_brusilov = {
+        name = jg_brusilov
+        portraits = { civilian = { large = GFX_jg_brusilov small = GFX_jg_brusilov_s } army = { large = GFX_jg_brusilov small = GFX_jg_brusilov_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 4 defense_skill = 4 planning_skill = 4 logistics_skill = 4
+        }
+    }
+    jg_denikin = {
+        name = jg_denikin
+        portraits = { civilian = { large = GFX_jg_denikin small = GFX_jg_denikin_s } army = { large = GFX_jg_denikin small = GFX_jg_denikin_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 3 logistics_skill = 4
+        }
+    }
+    jg_hindenburg = {
+        name = jg_hindenburg
+        portraits = { civilian = { large = GFX_jg_hindenburg small = GFX_jg_hindenburg_s } army = { large = GFX_jg_hindenburg small = GFX_jg_hindenburg_s } }
+        corps_commander = {
+            skill = 5 attack_skill = 4 defense_skill = 5 planning_skill = 5 logistics_skill = 4
+        }
+    }
+    jg_ludendorff = {
+        name = jg_ludendorff
+        portraits = { civilian = { large = GFX_jg_ludendorff small = GFX_jg_ludendorff_s } army = { large = GFX_jg_ludendorff small = GFX_jg_ludendorff_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 5 defense_skill = 4 planning_skill = 4 logistics_skill = 3
+        }
+    }
+    jg_conrad = {
+        name = jg_conrad
+        portraits = { civilian = { large = GFX_jg_conrad small = GFX_jg_conrad_s } army = { large = GFX_jg_conrad small = GFX_jg_conrad_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 4 logistics_skill = 2
+        }
+    }
+    jg_joffre = {
+        name = jg_joffre
+        portraits = { civilian = { large = GFX_jg_joffre small = GFX_jg_joffre_s } army = { large = GFX_jg_joffre small = GFX_jg_joffre_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 3 defense_skill = 5 planning_skill = 4 logistics_skill = 4
+        }
+    }
+    jg_foch = {
+        name = jg_foch
+        portraits = { civilian = { large = GFX_jg_foch small = GFX_jg_foch_s } army = { large = GFX_jg_foch small = GFX_jg_foch_s } }
+        corps_commander = {
+            skill = 5 attack_skill = 4 defense_skill = 5 planning_skill = 5 logistics_skill = 4
+        }
+    }
+    jg_haig = {
+        name = jg_haig
+        portraits = { civilian = { large = GFX_jg_haig small = GFX_jg_haig_s } army = { large = GFX_jg_haig small = GFX_jg_haig_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 4 logistics_skill = 3
+        }
+    }
+    jg_cadorna = {
+        name = jg_cadorna
+        portraits = { civilian = { large = GFX_jg_cadorna small = GFX_jg_cadorna_s } army = { large = GFX_jg_cadorna small = GFX_jg_cadorna_s } }
+        corps_commander = {
+            skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 2
+        }
+    }
+    jg_enver = {
+        name = jg_enver
+        portraits = { civilian = { large = GFX_jg_enver small = GFX_jg_enver_s } army = { large = GFX_jg_enver small = GFX_jg_enver_s } }
+        corps_commander = {
+            skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 2
+        }
+    }
+    jg_putnik = {
+        name = jg_putnik
+        portraits = { civilian = { large = GFX_jg_putnik small = GFX_jg_putnik_s } army = { large = GFX_jg_putnik small = GFX_jg_putnik_s } }
+        corps_commander = {
+            skill = 5 attack_skill = 4 defense_skill = 5 planning_skill = 4 logistics_skill = 5
+        }
+    }
+    jg_pershing = {
+        name = jg_pershing
+        portraits = { civilian = { large = GFX_jg_pershing small = GFX_jg_pershing_s } army = { large = GFX_jg_pershing small = GFX_jg_pershing_s } }
+        corps_commander = {
+            skill = 4 attack_skill = 4 defense_skill = 4 planning_skill = 3 logistics_skill = 4
+        }
+    }
+    jg_albert = {
+        name = jg_albert
+        portraits = { civilian = { large = GFX_jg_albert small = GFX_jg_albert_s } army = { large = GFX_jg_albert small = GFX_jg_albert_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_albert
+            cost = 100
+            traits = { silent_workhorse }
+        }
+    }
+    jg_okuma = {
+        name = jg_okuma
+        portraits = { civilian = { large = GFX_jg_okuma small = GFX_jg_okuma_s } army = { large = GFX_jg_okuma small = GFX_jg_okuma_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_okuma
+            cost = 100
+            traits = { captain_of_industry }
+        }
+    }
+    jg_vasil = {
+        name = jg_vasil
+        portraits = { civilian = { large = GFX_jg_vasil small = GFX_jg_vasil_s } army = { large = GFX_jg_vasil small = GFX_jg_vasil_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_vasil
+            cost = 100
+            traits = { silent_workhorse }
+        }
+    }
+    jg_bratianu = {
+        name = jg_bratianu
+        portraits = { civilian = { large = GFX_jg_bratianu small = GFX_jg_bratianu_s } army = { large = GFX_jg_bratianu small = GFX_jg_bratianu_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_bratianu
+            cost = 100
+            traits = { silent_workhorse }
+        }
+    }
+    jg_li = {
+        name = jg_li
+        portraits = { civilian = { large = GFX_jg_li small = GFX_jg_li_s } army = { large = GFX_jg_li small = GFX_jg_li_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_li
+            cost = 100
+            traits = { silent_workhorse }
+        }
+    }
+    jg_kerensky = {
+        name = jg_kerensky
+        portraits = { civilian = { large = GFX_jg_kerensky small = GFX_jg_kerensky_s } army = { large = GFX_jg_kerensky small = GFX_jg_kerensky_s } }
+        country_leader = {
+            ideology = liberalism expire = "1955.1.1"
+        }
+    }
+    jg_masaryk = {
+        name = jg_masaryk
+        portraits = { civilian = { large = GFX_jg_masaryk small = GFX_jg_masaryk_s } army = { large = GFX_jg_masaryk small = GFX_jg_masaryk_s } }
+        country_leader = {
+            ideology = liberalism expire = "1955.1.1"
+        }
+    }
+    jg_karolyi = {
+        name = jg_karolyi
+        portraits = { civilian = { large = GFX_jg_karolyi small = GFX_jg_karolyi_s } army = { large = GFX_jg_karolyi small = GFX_jg_karolyi_s } }
+        country_leader = {
+            ideology = liberalism expire = "1955.1.1"
+        }
+    }
+    jg_pilsudski = {
+        name = jg_pilsudski
+        portraits = { civilian = { large = GFX_jg_pilsudski small = GFX_jg_pilsudski_s } army = { large = GFX_jg_pilsudski small = GFX_jg_pilsudski_s } }
+        country_leader = {
+            ideology = despotism expire = "1955.1.1"
+        }
+    }
+    jg_svin = {
+        name = jg_svin
+        portraits = { civilian = { large = GFX_jg_svin small = GFX_jg_svin_s } army = { large = GFX_jg_svin small = GFX_jg_svin_s } }
+        country_leader = {
+            ideology = liberalism expire = "1955.1.1"
+        }
+    }
+    jg_stolypin = {
+        name = jg_stolypin
+        portraits = { civilian = { large = GFX_jg_stolypin small = GFX_jg_stolypin_s } army = { large = GFX_jg_stolypin small = GFX_jg_stolypin_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_stolypin
+            cost = 100
+            traits = { silent_workhorse }
+            available = { date < 1911.9.18 }
+        }
+    }
+    jg_sazonov = {
+        name = jg_sazonov
+        portraits = { civilian = { large = GFX_jg_sazonov small = GFX_jg_sazonov_s } army = { large = GFX_jg_sazonov small = GFX_jg_sazonov_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_sazonov
+            cost = 100
+            traits = { compassionate_gentleman }
+        }
+    }
+    jg_trotsky = {
+        name = jg_trotsky
+        portraits = { civilian = { large = GFX_jg_trotsky small = GFX_jg_trotsky_s } army = { large = GFX_jg_trotsky small = GFX_jg_trotsky_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_trotsky
+            cost = 100
+            traits = { communist_revolutionary }
+            available = { date > 1917.4.30 }
+        }
+    }
+    jg_bethmann = {
+        name = jg_bethmann
+        portraits = { civilian = { large = GFX_jg_bethmann small = GFX_jg_bethmann_s } army = { large = GFX_jg_bethmann small = GFX_jg_bethmann_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_bethmann
+            cost = 100
+            traits = { silent_workhorse }
+        }
+    }
+    jg_berchtold = {
+        name = jg_berchtold
+        portraits = { civilian = { large = GFX_jg_berchtold small = GFX_jg_berchtold_s } army = { large = GFX_jg_berchtold small = GFX_jg_berchtold_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_berchtold
+            cost = 100
+            traits = { backroom_backstabber }
+        }
+    }
+    jg_clemenceau = {
+        name = jg_clemenceau
+        portraits = { civilian = { large = GFX_jg_clemenceau small = GFX_jg_clemenceau_s } army = { large = GFX_jg_clemenceau small = GFX_jg_clemenceau_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_clemenceau
+            cost = 100
+            traits = { captain_of_industry }
+        }
+    }
+    jg_grey = {
+        name = jg_grey
+        portraits = { civilian = { large = GFX_jg_grey small = GFX_jg_grey_s } army = { large = GFX_jg_grey small = GFX_jg_grey_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_grey
+            cost = 100
+            traits = { compassionate_gentleman }
+        }
+    }
+    jg_salandra = {
+        name = jg_salandra
+        portraits = { civilian = { large = GFX_jg_salandra small = GFX_jg_salandra_s } army = { large = GFX_jg_salandra small = GFX_jg_salandra_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_salandra
+            cost = 100
+            traits = { silent_workhorse }
+        }
+    }
+    jg_talaat = {
+        name = jg_talaat
+        portraits = { civilian = { large = GFX_jg_talaat small = GFX_jg_talaat_s } army = { large = GFX_jg_talaat small = GFX_jg_talaat_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_talaat
+            cost = 100
+            traits = { backroom_backstabber }
+        }
+    }
+    jg_pasic = {
+        name = jg_pasic
+        portraits = { civilian = { large = GFX_jg_pasic small = GFX_jg_pasic_s } army = { large = GFX_jg_pasic small = GFX_jg_pasic_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_pasic
+            cost = 100
+            traits = { silent_workhorse }
+        }
+    }
+    jg_bryan = {
+        name = jg_bryan
+        portraits = { civilian = { large = GFX_jg_bryan small = GFX_jg_bryan_s } army = { large = GFX_jg_bryan small = GFX_jg_bryan_s } }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_bryan
+            cost = 100
+            traits = { compassionate_gentleman }
+        }
+    }
+    jg_mussolini = {
+        name = jg_mussolini
+        portraits = { civilian = { large = GFX_jg_mussolini small = GFX_jg_mussolini_s } army = { large = GFX_jg_mussolini small = GFX_jg_mussolini_s } }
+        country_leader = {
+            ideology = fascism_ideology expire = "1955.1.1"
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_mussolini
+            cost = 100
+            traits = { fascist_demagogue }
+            available = { date > 1914.11.14 }
+        }
+    }
+    jg_lenin = {
+        name = jg_lenin
+        portraits = { civilian = { large = GFX_jg_lenin small = GFX_jg_lenin_s } army = { large = GFX_jg_lenin small = GFX_jg_lenin_s } }
+        country_leader = {
+            ideology = leninism expire = "1955.1.1"
+        }
+    }
+    jg_kolchak = {
+        name = jg_kolchak
+        portraits = { civilian = { large = GFX_jg_kolchak small = GFX_jg_kolchak_s } army = { large = GFX_jg_kolchak small = GFX_jg_kolchak_s } }
+        country_leader = {
+            ideology = despotism expire = "1955.1.1"
+        }
+    }
+    jg_klin = {
+        name = jg_klin
+        portraits = { civilian = { large = GFX_jg_klin small = GFX_jg_klin_s } army = { large = GFX_jg_klin small = GFX_jg_klin_s } }
+        country_leader = {
+            ideology = liberalism expire = "1955.1.1"
+        }
+    }
+}

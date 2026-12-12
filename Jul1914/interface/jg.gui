@@ -218,7 +218,7 @@ guiTypes = {
         instantTextBoxType = {
             name = "jg_stock_text"
             orientation = upper_left
-            position = { x = 14 y = 507 }
+            position = { x = 14 y = 498 }
             font = "hoi_18mbs"
             text = "jg_stock_text"
             maxWidth = 522
@@ -226,13 +226,40 @@ guiTypes = {
             format = center
             alwaystransparent = yes
         }
-        instantTextBoxType = {
-            name = "jg_advice"
+        buttonType = {
+            name = "jg_nav_cabinet"
             orientation = upper_left
-            position = { x = 12 y = 540 }
+            position = { x = 25 y = 530 }
+            spriteType = "GFX_jg_active"
+            buttonText = "jg_go_cabinet"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_cabinet"
+        }
+        buttonType = {
+            name = "jg_nav_lab"
+            orientation = upper_left
+            position = { x = 193 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_go_lab"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_lab"
+        }
+        buttonType = {
+            name = "jg_nav_dispatch"
+            orientation = upper_left
+            position = { x = 361 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_go_dispatch"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_dispatch"
+        }
+        instantTextBoxType = {
+            name = "jg_no_bombs"
+            orientation = upper_left
+            position = { x = 14 y = 498 }
             font = "hoi_16mbs"
-            text = "jg_advice"
-            maxWidth = 526
+            text = "jg_no_bombs"
+            maxWidth = 522
             maxHeight = 25
             format = center
             alwaystransparent = yes
@@ -300,6 +327,845 @@ guiTypes = {
             maxHeight = 25
             format = center
             alwaystransparent = yes
+        }
+    }
+    containerWindowType = {
+        name = "jg_lab"
+        orientation = center
+        position = { x = -275 y = -273 }
+        size = { width = 550 height = 580 }
+        iconType = { name = "jg_background" position = { x = 0 y = 0 } spriteType = "GFX_jg_lab" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_head_lab"
+            orientation = upper_left
+            position = { x = 20 y = 23 }
+            font = "hoi_24header"
+            text = "jg_head_lab"
+            maxWidth = 510
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_close"
+            orientation = upper_left
+            position = { x = 498 y = 15 }
+            spriteType = "GFX_jg_x"
+            buttonText = "jg_cross"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_hide"
+        }
+        buttonType = {
+            name = "jg_apply_signal"
+            orientation = upper_left
+            position = { x = 25 y = 111 }
+            spriteType = "GFX_jg_card"
+            buttonText = "jg_blank"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_signal"
+        }
+        iconType = { name = "jg_symbol_signal" position = { x = 33 y = 123 } spriteType = "GFX_jg_1915_signal_medium" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_1915_signal"
+            orientation = upper_left
+            position = { x = 101 y = 125 }
+            font = "hoi_16mbs"
+            text = "jg_1915_signal"
+            maxWidth = 163
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_plus_signal"
+            orientation = upper_left
+            position = { x = 95 y = 151 }
+            font = "hoi_16mbs"
+            text = "jg_plus_signal"
+            maxWidth = 176
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_waiting_signal"
+            orientation = upper_left
+            position = { x = 35 y = 194 }
+            font = "hoi_16mbs"
+            text = "jg_waiting_signal"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_done_signal"
+            orientation = upper_left
+            position = { x = 35 y = 194 }
+            font = "hoi_16mbs"
+            text = "jg_done_signal"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_work_signal"
+            orientation = upper_left
+            position = { x = 35 y = 194 }
+            font = "hoi_16mbs"
+            text = "jg_work_signal"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_apply_medical"
+            orientation = upper_left
+            position = { x = 278 y = 111 }
+            spriteType = "GFX_jg_card"
+            buttonText = "jg_blank"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_medical"
+        }
+        iconType = { name = "jg_symbol_medical" position = { x = 286 y = 123 } spriteType = "GFX_jg_1915_medical_medium" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_1915_medical"
+            orientation = upper_left
+            position = { x = 354 y = 125 }
+            font = "hoi_16mbs"
+            text = "jg_1915_medical"
+            maxWidth = 163
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_plus_medical"
+            orientation = upper_left
+            position = { x = 348 y = 151 }
+            font = "hoi_16mbs"
+            text = "jg_plus_medical"
+            maxWidth = 176
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_waiting_medical"
+            orientation = upper_left
+            position = { x = 288 y = 194 }
+            font = "hoi_16mbs"
+            text = "jg_waiting_medical"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_done_medical"
+            orientation = upper_left
+            position = { x = 288 y = 194 }
+            font = "hoi_16mbs"
+            text = "jg_done_medical"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_work_medical"
+            orientation = upper_left
+            position = { x = 288 y = 194 }
+            font = "hoi_16mbs"
+            text = "jg_work_medical"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_apply_rail"
+            orientation = upper_left
+            position = { x = 25 y = 239 }
+            spriteType = "GFX_jg_card"
+            buttonText = "jg_blank"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_rail"
+        }
+        iconType = { name = "jg_symbol_rail" position = { x = 33 y = 251 } spriteType = "GFX_jg_1915_rail_medium" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_1915_rail"
+            orientation = upper_left
+            position = { x = 101 y = 253 }
+            font = "hoi_16mbs"
+            text = "jg_1915_rail"
+            maxWidth = 163
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_plus_rail"
+            orientation = upper_left
+            position = { x = 95 y = 279 }
+            font = "hoi_16mbs"
+            text = "jg_plus_rail"
+            maxWidth = 176
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_waiting_rail"
+            orientation = upper_left
+            position = { x = 35 y = 322 }
+            font = "hoi_16mbs"
+            text = "jg_waiting_rail"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_done_rail"
+            orientation = upper_left
+            position = { x = 35 y = 322 }
+            font = "hoi_16mbs"
+            text = "jg_done_rail"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_work_rail"
+            orientation = upper_left
+            position = { x = 35 y = 322 }
+            font = "hoi_16mbs"
+            text = "jg_work_rail"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_apply_mill"
+            orientation = upper_left
+            position = { x = 278 y = 239 }
+            spriteType = "GFX_jg_card"
+            buttonText = "jg_blank"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_mill"
+        }
+        iconType = { name = "jg_symbol_mill" position = { x = 286 y = 251 } spriteType = "GFX_jg_1915_mill_medium" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_1915_mill"
+            orientation = upper_left
+            position = { x = 354 y = 253 }
+            font = "hoi_16mbs"
+            text = "jg_1915_mill"
+            maxWidth = 163
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_plus_mill"
+            orientation = upper_left
+            position = { x = 348 y = 279 }
+            font = "hoi_16mbs"
+            text = "jg_plus_mill"
+            maxWidth = 176
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_waiting_mill"
+            orientation = upper_left
+            position = { x = 288 y = 322 }
+            font = "hoi_16mbs"
+            text = "jg_waiting_mill"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_done_mill"
+            orientation = upper_left
+            position = { x = 288 y = 322 }
+            font = "hoi_16mbs"
+            text = "jg_done_mill"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_work_mill"
+            orientation = upper_left
+            position = { x = 288 y = 322 }
+            font = "hoi_16mbs"
+            text = "jg_work_mill"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_apply_camera"
+            orientation = upper_left
+            position = { x = 25 y = 367 }
+            spriteType = "GFX_jg_card"
+            buttonText = "jg_blank"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_camera"
+        }
+        iconType = { name = "jg_symbol_camera" position = { x = 33 y = 379 } spriteType = "GFX_jg_1915_camera_medium" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_1915_camera"
+            orientation = upper_left
+            position = { x = 101 y = 381 }
+            font = "hoi_16mbs"
+            text = "jg_1915_camera"
+            maxWidth = 163
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_plus_camera"
+            orientation = upper_left
+            position = { x = 95 y = 407 }
+            font = "hoi_16mbs"
+            text = "jg_plus_camera"
+            maxWidth = 176
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_waiting_camera"
+            orientation = upper_left
+            position = { x = 35 y = 450 }
+            font = "hoi_16mbs"
+            text = "jg_waiting_camera"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_done_camera"
+            orientation = upper_left
+            position = { x = 35 y = 450 }
+            font = "hoi_16mbs"
+            text = "jg_done_camera"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_work_camera"
+            orientation = upper_left
+            position = { x = 35 y = 450 }
+            font = "hoi_16mbs"
+            text = "jg_work_camera"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_apply_earth"
+            orientation = upper_left
+            position = { x = 278 y = 367 }
+            spriteType = "GFX_jg_card"
+            buttonText = "jg_blank"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_earth"
+        }
+        iconType = { name = "jg_symbol_earth" position = { x = 286 y = 379 } spriteType = "GFX_jg_1915_earth_medium" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_1915_earth"
+            orientation = upper_left
+            position = { x = 354 y = 381 }
+            font = "hoi_16mbs"
+            text = "jg_1915_earth"
+            maxWidth = 163
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_plus_earth"
+            orientation = upper_left
+            position = { x = 348 y = 407 }
+            font = "hoi_16mbs"
+            text = "jg_plus_earth"
+            maxWidth = 176
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_waiting_earth"
+            orientation = upper_left
+            position = { x = 288 y = 450 }
+            font = "hoi_16mbs"
+            text = "jg_waiting_earth"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_done_earth"
+            orientation = upper_left
+            position = { x = 288 y = 450 }
+            font = "hoi_16mbs"
+            text = "jg_done_earth"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_work_earth"
+            orientation = upper_left
+            position = { x = 288 y = 450 }
+            font = "hoi_16mbs"
+            text = "jg_work_earth"
+            maxWidth = 224
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_lab_intro"
+            orientation = upper_left
+            position = { x = 10 y = 67 }
+            font = "hoi_16mbs"
+            text = "jg_lab_intro"
+            maxWidth = 530
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_lab_pp"
+            orientation = upper_left
+            position = { x = 15 y = 500 }
+            font = "hoi_18mbs"
+            text = "jg_lab_pp"
+            maxWidth = 520
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_nav_cabinet"
+            orientation = upper_left
+            position = { x = 25 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_go_cabinet"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_cabinet"
+        }
+        buttonType = {
+            name = "jg_nav_lab"
+            orientation = upper_left
+            position = { x = 193 y = 530 }
+            spriteType = "GFX_jg_active"
+            buttonText = "jg_go_lab"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_lab"
+        }
+        buttonType = {
+            name = "jg_nav_dispatch"
+            orientation = upper_left
+            position = { x = 361 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_go_dispatch"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_dispatch"
+        }
+    }
+    containerWindowType = {
+        name = "jg_dispatch"
+        orientation = center
+        position = { x = -275 y = -273 }
+        size = { width = 550 height = 580 }
+        iconType = { name = "jg_background" position = { x = 0 y = 0 } spriteType = "GFX_jg_dispatch" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_head_dispatch"
+            orientation = upper_left
+            position = { x = 20 y = 23 }
+            font = "hoi_24header"
+            text = "jg_head_dispatch"
+            maxWidth = 510
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_close"
+            orientation = upper_left
+            position = { x = 498 y = 15 }
+            spriteType = "GFX_jg_x"
+            buttonText = "jg_cross"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_hide"
+        }
+        instantTextBoxType = {
+            name = "jg_diary_note"
+            orientation = upper_left
+            position = { x = 15 y = 67 }
+            font = "hoi_18mbs"
+            text = "jg_diary_note"
+            maxWidth = 520
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_0"
+            orientation = upper_left
+            position = { x = 48 y = 122 }
+            font = "hoi_18mbs"
+            text = "jg_log_0"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_0_1"
+            orientation = upper_left
+            position = { x = 409 y = 122 }
+            font = "hoi_18mbs"
+            text = "jg_status_0_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_0_0"
+            orientation = upper_left
+            position = { x = 409 y = 122 }
+            font = "hoi_18mbs"
+            text = "jg_status_0_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_1"
+            orientation = upper_left
+            position = { x = 48 y = 164 }
+            font = "hoi_18mbs"
+            text = "jg_log_1"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_1_1"
+            orientation = upper_left
+            position = { x = 409 y = 164 }
+            font = "hoi_18mbs"
+            text = "jg_status_1_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_1_0"
+            orientation = upper_left
+            position = { x = 409 y = 164 }
+            font = "hoi_18mbs"
+            text = "jg_status_1_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_2"
+            orientation = upper_left
+            position = { x = 48 y = 206 }
+            font = "hoi_18mbs"
+            text = "jg_log_2"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_2_1"
+            orientation = upper_left
+            position = { x = 409 y = 206 }
+            font = "hoi_18mbs"
+            text = "jg_status_2_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_2_0"
+            orientation = upper_left
+            position = { x = 409 y = 206 }
+            font = "hoi_18mbs"
+            text = "jg_status_2_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_3"
+            orientation = upper_left
+            position = { x = 48 y = 248 }
+            font = "hoi_18mbs"
+            text = "jg_log_3"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_3_1"
+            orientation = upper_left
+            position = { x = 409 y = 248 }
+            font = "hoi_18mbs"
+            text = "jg_status_3_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_3_0"
+            orientation = upper_left
+            position = { x = 409 y = 248 }
+            font = "hoi_18mbs"
+            text = "jg_status_3_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_4"
+            orientation = upper_left
+            position = { x = 48 y = 290 }
+            font = "hoi_18mbs"
+            text = "jg_log_4"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_4_1"
+            orientation = upper_left
+            position = { x = 409 y = 290 }
+            font = "hoi_18mbs"
+            text = "jg_status_4_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_4_0"
+            orientation = upper_left
+            position = { x = 409 y = 290 }
+            font = "hoi_18mbs"
+            text = "jg_status_4_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_5"
+            orientation = upper_left
+            position = { x = 48 y = 332 }
+            font = "hoi_18mbs"
+            text = "jg_log_5"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_5_1"
+            orientation = upper_left
+            position = { x = 409 y = 332 }
+            font = "hoi_18mbs"
+            text = "jg_status_5_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_5_0"
+            orientation = upper_left
+            position = { x = 409 y = 332 }
+            font = "hoi_18mbs"
+            text = "jg_status_5_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_6"
+            orientation = upper_left
+            position = { x = 48 y = 374 }
+            font = "hoi_18mbs"
+            text = "jg_log_6"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_6_1"
+            orientation = upper_left
+            position = { x = 409 y = 374 }
+            font = "hoi_18mbs"
+            text = "jg_status_6_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_6_0"
+            orientation = upper_left
+            position = { x = 409 y = 374 }
+            font = "hoi_18mbs"
+            text = "jg_status_6_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_7"
+            orientation = upper_left
+            position = { x = 48 y = 416 }
+            font = "hoi_18mbs"
+            text = "jg_log_7"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_7_1"
+            orientation = upper_left
+            position = { x = 409 y = 416 }
+            font = "hoi_18mbs"
+            text = "jg_status_7_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_7_0"
+            orientation = upper_left
+            position = { x = 409 y = 416 }
+            font = "hoi_18mbs"
+            text = "jg_status_7_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_log_8"
+            orientation = upper_left
+            position = { x = 48 y = 458 }
+            font = "hoi_18mbs"
+            text = "jg_log_8"
+            maxWidth = 370
+            maxHeight = 25
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_8_1"
+            orientation = upper_left
+            position = { x = 409 y = 458 }
+            font = "hoi_18mbs"
+            text = "jg_status_8_1"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_status_8_0"
+            orientation = upper_left
+            position = { x = 409 y = 458 }
+            font = "hoi_18mbs"
+            text = "jg_status_8_0"
+            maxWidth = 86
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_diary_foot"
+            orientation = upper_left
+            position = { x = 5 y = 499 }
+            font = "hoi_16mbs"
+            text = "jg_diary_foot"
+            maxWidth = 540
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_nav_cabinet"
+            orientation = upper_left
+            position = { x = 25 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_go_cabinet"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_cabinet"
+        }
+        buttonType = {
+            name = "jg_nav_lab"
+            orientation = upper_left
+            position = { x = 193 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_go_lab"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_lab"
+        }
+        buttonType = {
+            name = "jg_nav_dispatch"
+            orientation = upper_left
+            position = { x = 361 y = 530 }
+            spriteType = "GFX_jg_active"
+            buttonText = "jg_go_dispatch"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_dispatch"
         }
     }
 }

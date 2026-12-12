@@ -94,3 +94,5 @@ MON = {
     color = rgb { 160 115 87 }
     color_ui = rgb { 190 145 117 }
 }
+
+ZKL = { color = rgb { 57 143 96 } color_ui = rgb { 93 183 122 } }

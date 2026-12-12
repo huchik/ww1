@@ -1,0 +1,44 @@
+technologies = {
+    jg_1915_signal = {
+        start_year = 1915
+        research_cost = 0.55
+        allow = { always = no }
+        ai_will_do = { factor = 0 }
+        planning_speed = 0.12
+    }
+    jg_1915_medical = {
+        start_year = 1915
+        research_cost = 0.70
+        allow = { always = no }
+        ai_will_do = { factor = 0 }
+        attrition = -0.10
+    }
+    jg_1915_rail = {
+        start_year = 1915
+        research_cost = 0.80
+        allow = { always = no }
+        ai_will_do = { factor = 0 }
+        supply_consumption_factor = -0.06
+    }
+    jg_1915_mill = {
+        start_year = 1915
+        research_cost = 0.90
+        allow = { always = no }
+        ai_will_do = { factor = 0 }
+        industrial_capacity_factory = 0.06
+    }
+    jg_1915_camera = {
+        start_year = 1915
+        research_cost = 0.60
+        allow = { always = no }
+        ai_will_do = { factor = 0 }
+        army_org_factor = 0.05
+    }
+    jg_1915_earth = {
+        start_year = 1915
+        research_cost = 0.65
+        allow = { always = no }
+        ai_will_do = { factor = 0 }
+        dig_in_speed_factor = 0.15
+    }
+}

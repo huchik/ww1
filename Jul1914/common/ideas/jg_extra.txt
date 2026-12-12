@@ -1,0 +1,46 @@
+ideas = {
+    country = {
+        jg_no_atom = {
+            picture = jg_sp_dem
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { nuclear_production_factor = -1.0 }
+        }
+        jg_white_council = {
+            picture = jg_sp_SOV
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { stability_factor = 0.06 political_power_gain = 0.08 }
+        }
+        jg_red_council = {
+            picture = jg_sp_SOV
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.07 stability_factor = -0.02 }
+        }
+        jg_demob = {
+            picture = jg_sp_dem
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { production_speed_buildings_factor = 0.08 war_support_factor = -0.10 }
+        }
+        jg_drive = {
+            picture = jg_sp_GER
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { army_attack_factor = 0.08 planning_speed = 0.15 }
+        }
+        jg_collapse = {
+            picture = jg_sp_SOV
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { surrender_limit = -0.46 }
+        }
+        jg_defend = {
+            picture = jg_sp_FRA
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { army_defence_factor = 0.12 dig_in_speed_factor = 0.15 }
+        }
+    }
+}

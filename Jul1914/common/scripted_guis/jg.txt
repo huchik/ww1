@@ -3,7 +3,7 @@ scripted_gui = {
         window_name = "jg_cabinet"
         context_type = player_context
         ai_enabled = { always = no }
-        visible = { is_ai = no has_country_flag = jg_panel }
+        visible = { is_ai = no has_country_flag = jg_panel NOT = { has_country_flag = jg_lab } NOT = { has_country_flag = jg_dispatch } }
         effects = {
             jg_x_click = { clr_country_flag = jg_panel }
             jg_btn_relief_click = {
@@ -17,6 +17,20 @@ scripted_gui = {
             }
             jg_btn_press_click = {
                 jg_do_press = yes
+            }
+            jg_nav_cabinet_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+            }
+            jg_nav_lab_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+                set_country_flag = jg_lab
+            }
+            jg_nav_dispatch_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+                set_country_flag = jg_dispatch
             }
         }
         triggers = {
@@ -40,6 +54,12 @@ scripted_gui = {
             }
             jg_btn_press_click_enabled = {
                 jg_can_press = yes
+            }
+            jg_stock_text_visible = {
+                jg_atoms_allowed = yes
+            }
+            jg_no_bombs_visible = {
+                jg_atoms_allowed = no
             }
         }
     }
@@ -107,6 +127,204 @@ scripted_gui = {
         visible = { is_ai = no has_country_flag = jg_confirmed }
         effects = {
 
+        }
+    }
+    jg_lab_script = {
+        window_name = "jg_lab"
+        context_type = player_context
+        ai_enabled = { always = no }
+        visible = { is_ai = no has_country_flag = jg_panel has_country_flag = jg_lab }
+        effects = {
+            jg_apply_signal_click = {
+                jg_start_signal = yes
+            }
+            jg_apply_medical_click = {
+                jg_start_medical = yes
+            }
+            jg_apply_rail_click = {
+                jg_start_rail = yes
+            }
+            jg_apply_mill_click = {
+                jg_start_mill = yes
+            }
+            jg_apply_camera_click = {
+                jg_start_camera = yes
+            }
+            jg_apply_earth_click = {
+                jg_start_earth = yes
+            }
+            jg_nav_cabinet_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+            }
+            jg_nav_lab_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+                set_country_flag = jg_lab
+            }
+            jg_nav_dispatch_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+                set_country_flag = jg_dispatch
+            }
+            jg_close_click = {
+                clr_country_flag = jg_panel clr_country_flag = jg_lab clr_country_flag = jg_dispatch
+            }
+        }
+        triggers = {
+            jg_waiting_signal_visible = {
+                NOT = { has_tech = jg_1915_signal } NOT = { has_country_flag = jg_work_signal }
+            }
+            jg_done_signal_visible = {
+                has_tech = jg_1915_signal
+            }
+            jg_work_signal_visible = {
+                has_country_flag = jg_work_signal
+            }
+            jg_apply_signal_click_enabled = {
+                jg_can_signal = yes
+            }
+            jg_waiting_medical_visible = {
+                NOT = { has_tech = jg_1915_medical } NOT = { has_country_flag = jg_work_medical }
+            }
+            jg_done_medical_visible = {
+                has_tech = jg_1915_medical
+            }
+            jg_work_medical_visible = {
+                has_country_flag = jg_work_medical
+            }
+            jg_apply_medical_click_enabled = {
+                jg_can_medical = yes
+            }
+            jg_waiting_rail_visible = {
+                NOT = { has_tech = jg_1915_rail } NOT = { has_country_flag = jg_work_rail }
+            }
+            jg_done_rail_visible = {
+                has_tech = jg_1915_rail
+            }
+            jg_work_rail_visible = {
+                has_country_flag = jg_work_rail
+            }
+            jg_apply_rail_click_enabled = {
+                jg_can_rail = yes
+            }
+            jg_waiting_mill_visible = {
+                NOT = { has_tech = jg_1915_mill } NOT = { has_country_flag = jg_work_mill }
+            }
+            jg_done_mill_visible = {
+                has_tech = jg_1915_mill
+            }
+            jg_work_mill_visible = {
+                has_country_flag = jg_work_mill
+            }
+            jg_apply_mill_click_enabled = {
+                jg_can_mill = yes
+            }
+            jg_waiting_camera_visible = {
+                NOT = { has_tech = jg_1915_camera } NOT = { has_country_flag = jg_work_camera }
+            }
+            jg_done_camera_visible = {
+                has_tech = jg_1915_camera
+            }
+            jg_work_camera_visible = {
+                has_country_flag = jg_work_camera
+            }
+            jg_apply_camera_click_enabled = {
+                jg_can_camera = yes
+            }
+            jg_waiting_earth_visible = {
+                NOT = { has_tech = jg_1915_earth } NOT = { has_country_flag = jg_work_earth }
+            }
+            jg_done_earth_visible = {
+                has_tech = jg_1915_earth
+            }
+            jg_work_earth_visible = {
+                has_country_flag = jg_work_earth
+            }
+            jg_apply_earth_click_enabled = {
+                jg_can_earth = yes
+            }
+        }
+    }
+    jg_dispatch_script = {
+        window_name = "jg_dispatch"
+        context_type = player_context
+        ai_enabled = { always = no }
+        visible = { is_ai = no has_country_flag = jg_panel has_country_flag = jg_dispatch }
+        effects = {
+            jg_nav_cabinet_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+            }
+            jg_nav_lab_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+                set_country_flag = jg_lab
+            }
+            jg_nav_dispatch_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch
+                set_country_flag = jg_dispatch
+            }
+            jg_close_click = {
+                clr_country_flag = jg_panel clr_country_flag = jg_lab clr_country_flag = jg_dispatch
+            }
+        }
+        triggers = {
+            jg_status_0_1_visible = {
+                has_global_flag = jg_war
+            }
+            jg_status_0_0_visible = {
+                NOT = { has_global_flag = jg_war }
+            }
+            jg_status_1_1_visible = {
+                has_global_flag = jg_story_13
+            }
+            jg_status_1_0_visible = {
+                NOT = { has_global_flag = jg_story_13 }
+            }
+            jg_status_2_1_visible = {
+                has_global_flag = jg_story_15
+            }
+            jg_status_2_0_visible = {
+                NOT = { has_global_flag = jg_story_15 }
+            }
+            jg_status_3_1_visible = {
+                has_global_flag = jg_story_16
+            }
+            jg_status_3_0_visible = {
+                NOT = { has_global_flag = jg_story_16 }
+            }
+            jg_status_4_1_visible = {
+                has_global_flag = jg_story_19
+            }
+            jg_status_4_0_visible = {
+                NOT = { has_global_flag = jg_story_19 }
+            }
+            jg_status_5_1_visible = {
+                has_global_flag = jg_story_20
+            }
+            jg_status_5_0_visible = {
+                NOT = { has_global_flag = jg_story_20 }
+            }
+            jg_status_6_1_visible = {
+                has_global_flag = jg_revolution
+            }
+            jg_status_6_0_visible = {
+                NOT = { has_global_flag = jg_revolution }
+            }
+            jg_status_7_1_visible = {
+                has_global_flag = jg_green
+            }
+            jg_status_7_0_visible = {
+                NOT = { has_global_flag = jg_green }
+            }
+            jg_status_8_1_visible = {
+                has_global_flag = jg_war_end
+            }
+            jg_status_8_0_visible = {
+                NOT = { has_global_flag = jg_war_end }
+            }
         }
     }
 }

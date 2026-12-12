@@ -39,10 +39,55 @@ jg_can_press = {
     has_war_support < 0.95
 }
 jg_stock = {
+    jg_atoms_allowed = yes
     check_variable = { jg_reserve > 0 }
     NOT = { has_country_flag = jg_pending }
 }
 jg_enemy_state = {
     controller = { has_war_with = ROOT }
     ROOT = { is_ai = no jg_stock = yes }
+}
+jg_atoms_allowed = {
+    has_game_rule = { rule = jg_atoms option = ON }
+}
+jg_civil_ready = {
+    original_tag = SOV
+    has_civil_war = no
+    NOT = { has_global_flag = jg_revolution }
+    owns_state = 219 controls_state = 219 owns_state = 571 controls_state = 571
+}
+jg_auto_ready = {
+    country_exists = GER
+    country_exists = AUS
+    country_exists = FRA
+    country_exists = SOV
+    country_exists = ENG
+    country_exists = SER
+    NOT = { has_global_flag = jg_war }
+    AUS = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    GER = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    SER = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    MNT = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    SOV = { OR = { exists = no has_civil_war = yes AND = { is_in_faction = no is_subject = no has_war = no } } }
+    FRA = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    BEL = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    ENG = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+}
+jg_can_signal = {
+    date > 1914.12.31 has_political_power > 24 NOT = { has_country_flag = jg_busy } NOT = { has_tech = jg_1915_signal }
+}
+jg_can_medical = {
+    date > 1914.12.31 has_political_power > 24 NOT = { has_country_flag = jg_busy } NOT = { has_tech = jg_1915_medical }
+}
+jg_can_rail = {
+    date > 1914.12.31 has_political_power > 24 NOT = { has_country_flag = jg_busy } NOT = { has_tech = jg_1915_rail }
+}
+jg_can_mill = {
+    date > 1914.12.31 has_political_power > 24 NOT = { has_country_flag = jg_busy } NOT = { has_tech = jg_1915_mill }
+}
+jg_can_camera = {
+    date > 1914.12.31 has_political_power > 24 NOT = { has_country_flag = jg_busy } NOT = { has_tech = jg_1915_camera }
+}
+jg_can_earth = {
+    date > 1914.12.31 has_political_power > 24 NOT = { has_country_flag = jg_busy } NOT = { has_tech = jg_1915_earth }
 }

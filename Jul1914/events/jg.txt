@@ -42,3 +42,315 @@ country_event = {
     is_triggered_only = yes
     option = { name = july.4.a }
 }
+news_event = {
+    id = july.10
+    title = july.10.t
+    desc = july.10.d
+    picture = GFX_jg_news_crisis
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.10.a }
+}
+news_event = {
+    id = july.11
+    title = july.11.t
+    desc = july.11.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.11.a }
+}
+news_event = {
+    id = july.12
+    title = july.12.t
+    desc = july.12.d
+    picture = GFX_jg_news_front
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.12.a }
+}
+news_event = {
+    id = july.13
+    title = july.13.t
+    desc = july.13.d
+    picture = GFX_jg_news_russian
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.13.a }
+}
+news_event = {
+    id = july.14
+    title = july.14.t
+    desc = july.14.d
+    picture = GFX_jg_news_marne
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.14.a }
+}
+news_event = {
+    id = july.15
+    title = july.15.t
+    desc = july.15.d
+    picture = GFX_jg_news_russian
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.15.a }
+}
+news_event = {
+    id = july.16
+    title = july.16.t
+    desc = july.16.d
+    picture = GFX_jg_news_marne
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.16.a }
+}
+news_event = {
+    id = july.17
+    title = july.17.t
+    desc = july.17.d
+    picture = GFX_jg_news_front
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.17.a }
+}
+news_event = {
+    id = july.18
+    title = july.18.t
+    desc = july.18.d
+    picture = GFX_jg_news_marne
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.18.a }
+}
+news_event = {
+    id = july.19
+    title = july.19.t
+    desc = july.19.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.19.a }
+}
+news_event = {
+    id = july.20
+    title = july.20.t
+    desc = july.20.d
+    picture = GFX_jg_news_russian
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.20.a }
+}
+news_event = {
+    id = july.21
+    title = july.21.t
+    desc = july.21.d
+    picture = GFX_jg_news_october
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.21.a }
+}
+news_event = {
+    id = july.22
+    title = july.22.t
+    desc = july.22.d
+    picture = GFX_jg_news_russian
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.22.a }
+}
+news_event = {
+    id = july.23
+    title = july.23.t
+    desc = july.23.d
+    picture = GFX_jg_news_october
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.23.a }
+}
+news_event = {
+    id = july.24
+    title = july.24.t
+    desc = july.24.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.24.a }
+}
+news_event = {
+    id = july.25
+    title = july.25.t
+    desc = july.25.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.25.a }
+}
+news_event = {
+    id = july.26
+    title = july.26.t
+    desc = july.26.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.26.a }
+}
+news_event = {
+    id = july.27
+    title = july.27.t
+    desc = july.27.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.27.a }
+}
+news_event = {
+    id = july.28
+    title = july.28.t
+    desc = july.28.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.28.a }
+}
+news_event = {
+    id = july.29
+    title = july.29.t
+    desc = july.29.d
+    picture = GFX_jg_news_october
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.29.a }
+}
+news_event = {
+    id = july.30
+    title = july.30.t
+    desc = july.30.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.30.a }
+}
+news_event = {
+    id = july.31
+    title = july.31.t
+    desc = july.31.d
+    picture = GFX_jg_news_october
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.31.a }
+}
+news_event = {
+    id = july.32
+    title = july.32.t
+    desc = july.32.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.32.a }
+}
+news_event = {
+    id = july.40
+    title = july.40.t
+    desc = july.40.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.40.a }
+}
+news_event = {
+    id = july.41
+    title = july.41.t
+    desc = july.41.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.41.a }
+}
+news_event = {
+    id = july.42
+    title = july.42.t
+    desc = july.42.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.42.a }
+}
+news_event = {
+    id = july.43
+    title = july.43.t
+    desc = july.43.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.43.a }
+}
+news_event = {
+    id = july.44
+    title = july.44.t
+    desc = july.44.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.44.a }
+}
+news_event = {
+    id = july.45
+    title = july.45.t
+    desc = july.45.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.45.a }
+}
+news_event = {
+    id = july.46
+    title = july.46.t
+    desc = july.46.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    major = yes
+    option = { name = july.46.a }
+}
+country_event = {
+    id = july.60
+    title = july.60.t
+    desc = july.60.d
+    is_triggered_only = yes
+    option = { name = july.60.a }
+}
+country_event = {
+    id = july.61
+    title = july.61.t
+    desc = july.61.d
+    is_triggered_only = yes
+    option = { name = july.61.a }
+}
+country_event = {
+    id = july.62
+    title = july.62.t
+    desc = july.62.d
+    is_triggered_only = yes
+    option = { name = july.62.a }
+}
+country_event = {
+    id = july.63
+    title = july.63.t
+    desc = july.63.d
+    is_triggered_only = yes
+    option = { name = july.63.a }
+}
+country_event = {
+    id = july.64
+    title = july.64.t
+    desc = july.64.d
+    is_triggered_only = yes
+    option = { name = july.64.a }
+}
+country_event = {
+    id = july.65
+    title = july.65.t
+    desc = july.65.d
+    is_triggered_only = yes
+    option = { name = july.65.a }
+}

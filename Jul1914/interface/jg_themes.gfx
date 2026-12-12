@@ -1,0 +1,23 @@
+spriteTypes = {
+    corneredTileSpriteType = {
+        name = "GFX_jg_hud"
+        texturefile = "gfx/interface/july/jg_hud.dds"
+        borderSize = { x = 14 y = 14 }
+        size = { x = 440 y = 600 }
+        tilingCenter = no
+    }
+    corneredTileSpriteType = {
+        name = "GFX_jg_ribbon"
+        texturefile = "gfx/interface/july/jg_ribbon.dds"
+        borderSize = { x = 14 y = 14 }
+        size = { x = 1000 y = 68 }
+        tilingCenter = no
+    }
+    corneredTileSpriteType = {
+        name = "GFX_jg_sheet"
+        texturefile = "gfx/interface/july/jg_sheet.dds"
+        borderSize = { x = 14 y = 14 }
+        size = { x = 800 y = 550 }
+        tilingCenter = no
+    }
+}

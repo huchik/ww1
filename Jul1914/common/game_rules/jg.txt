@@ -1,0 +1,65 @@
+jg_atoms = {
+    group = JG_GROUP
+    name = jg_rule_atoms
+    icon = GFX_decision_category_jg
+    default = {
+        name = OFF
+        text = jg_rule_atoms_OFF
+        desc = jg_rule_atoms_OFF_desc
+    }
+    option = {
+        name = ON
+        text = jg_rule_atoms_ON
+        desc = jg_rule_atoms_ON_desc
+    }
+}
+jg_treaty = {
+    group = JG_GROUP
+    name = jg_rule_treaty
+    icon = GFX_decision_category_jg
+    default = {
+        name = ON
+        text = jg_rule_treaty_ON
+        desc = jg_rule_treaty_ON_desc
+    }
+    option = {
+        name = OFF
+        text = jg_rule_treaty_OFF
+        desc = jg_rule_treaty_OFF_desc
+    }
+}
+jg_mobilize = {
+    group = JG_GROUP
+    name = jg_rule_mobilize
+    icon = GFX_decision_category_jg
+    default = {
+        name = AUTO
+        text = jg_rule_mobilize_AUTO
+        desc = jg_rule_mobilize_AUTO_desc
+    }
+    option = {
+        name = MANUAL
+        text = jg_rule_mobilize_MANUAL
+        desc = jg_rule_mobilize_MANUAL_desc
+    }
+}
+jg_fronts = {
+    group = JG_GROUP
+    name = jg_rule_fronts
+    icon = GFX_decision_category_jg
+    default = {
+        name = AI
+        text = jg_rule_fronts_AI
+        desc = jg_rule_fronts_AI_desc
+    }
+    option = {
+        name = ALL
+        text = jg_rule_fronts_ALL
+        desc = jg_rule_fronts_ALL_desc
+    }
+    option = {
+        name = FREE
+        text = jg_rule_fronts_FREE
+        desc = jg_rule_fronts_FREE_desc
+    }
+}

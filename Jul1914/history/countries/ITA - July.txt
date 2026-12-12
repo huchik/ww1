@@ -34,3 +34,7 @@ create_equipment_variant = {
     modules = { fixed_ship_battery_slot = ship_light_battery_1 fixed_ship_engine_slot = light_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_1 }
 }
 set_naval_oob = "jg_ITA_navy"
+
+recruit_character = jg_cadorna
+recruit_character = jg_salandra
+recruit_character = jg_mussolini

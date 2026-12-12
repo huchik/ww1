@@ -1,4 +1,4 @@
-version="0.9.2"
+version="1.0.0"
 tags={
  "Alternative History"
  "Historical"
@@ -16,4 +16,5 @@ replace_path="common/decisions"
 replace_path="common/decisions/categories"
 replace_path="common/ai_strategy_plans"
 replace_path="events"
+replace_path="gfx/loadingscreens"
 path="mod/Jul1914"

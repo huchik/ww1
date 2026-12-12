@@ -34,3 +34,14 @@ create_equipment_variant = {
     modules = { fixed_ship_battery_slot = ship_light_battery_1 fixed_ship_engine_slot = light_ship_engine_1 fixed_ship_torpedo_slot = ship_torpedo_1 }
 }
 set_naval_oob = "jg_SOV_navy"
+
+recruit_character = jg_brusilov
+recruit_character = jg_denikin
+recruit_character = jg_kerensky
+recruit_character = jg_stolypin
+recruit_character = jg_sazonov
+recruit_character = jg_trotsky
+recruit_character = jg_lenin
+recruit_character = jg_kolchak
+
+promote_character = jg_SOV_chief

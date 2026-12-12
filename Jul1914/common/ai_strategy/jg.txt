@@ -1,0 +1,537 @@
+jg_supply = {
+    allowed = {
+        always = yes
+    }
+    enable = {
+        date < 1926.1.1
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = equipment_production_min_factories_archetype id = infantry_equipment value = 2
+    }
+    ai_strategy = {
+        type = unit_ratio id = infantry value = 80
+    }
+}
+jg_rail_supply = {
+    allowed = {
+        always = yes
+    }
+    enable = {
+        num_of_military_factories > 8 date < 1926.1.1
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = equipment_production_min_factories_archetype id = train_equipment value = 1
+    }
+    ai_strategy = {
+        type = equipment_production_min_factories_archetype id = artillery_equipment value = 1
+    }
+}
+jg_front_GERFRA = {
+    allowed = {
+        tag = GER
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = FRA
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = FRA value = 90
+    }
+    ai_strategy = {
+        type = conquer id = FRA value = 65
+    }
+}
+jg_plan_GERFRA = {
+    allowed = {
+        tag = GER
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = FRA value = 65
+    }
+}
+jg_front_GERSOV = {
+    allowed = {
+        tag = GER
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = SOV
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = SOV value = 65
+    }
+    ai_strategy = {
+        type = conquer id = SOV value = 65
+    }
+}
+jg_plan_GERSOV = {
+    allowed = {
+        tag = GER
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = SOV value = 65
+    }
+}
+jg_front_GERBEL = {
+    allowed = {
+        tag = GER
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = BEL
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = BEL value = 40
+    }
+    ai_strategy = {
+        type = conquer id = BEL value = 65
+    }
+}
+jg_plan_GERBEL = {
+    allowed = {
+        tag = GER
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = BEL value = 65
+    }
+}
+jg_front_SOVAUS = {
+    allowed = {
+        tag = SOV
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = AUS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = AUS value = 90
+    }
+    ai_strategy = {
+        type = conquer id = AUS value = 65
+    }
+}
+jg_plan_SOVAUS = {
+    allowed = {
+        tag = SOV
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = AUS value = 65
+    }
+}
+jg_front_SOVGER = {
+    allowed = {
+        tag = SOV
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = GER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = GER value = 65
+    }
+    ai_strategy = {
+        type = conquer id = GER value = 65
+    }
+}
+jg_plan_SOVGER = {
+    allowed = {
+        tag = SOV
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = GER value = 65
+    }
+}
+jg_front_AUSSER = {
+    allowed = {
+        tag = AUS
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = SER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = SER value = 90
+    }
+    ai_strategy = {
+        type = conquer id = SER value = 65
+    }
+}
+jg_plan_AUSSER = {
+    allowed = {
+        tag = AUS
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = SER value = 65
+    }
+}
+jg_front_AUSSOV = {
+    allowed = {
+        tag = AUS
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = SOV
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = SOV value = 65
+    }
+    ai_strategy = {
+        type = conquer id = SOV value = 65
+    }
+}
+jg_plan_AUSSOV = {
+    allowed = {
+        tag = AUS
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = SOV value = 65
+    }
+}
+jg_front_AUSITA = {
+    allowed = {
+        tag = AUS
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = ITA
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = ITA value = 40
+    }
+    ai_strategy = {
+        type = conquer id = ITA value = 65
+    }
+}
+jg_front_FRAGER = {
+    allowed = {
+        tag = FRA
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = GER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = GER value = 90
+    }
+    ai_strategy = {
+        type = conquer id = GER value = 65
+    }
+}
+jg_plan_FRAGER = {
+    allowed = {
+        tag = FRA
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = GER value = 65
+    }
+}
+jg_front_ENGGER = {
+    allowed = {
+        tag = ENG
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = GER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = GER value = 90
+    }
+    ai_strategy = {
+        type = conquer id = GER value = 65
+    }
+}
+jg_plan_ENGGER = {
+    allowed = {
+        tag = ENG
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = GER value = 65
+    }
+}
+jg_front_SERAUS = {
+    allowed = {
+        tag = SER
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = AUS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = AUS value = 90
+    }
+    ai_strategy = {
+        type = conquer id = AUS value = 65
+    }
+}
+jg_plan_SERAUS = {
+    allowed = {
+        tag = SER
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = AUS value = 65
+    }
+}
+jg_front_BELGER = {
+    allowed = {
+        tag = BEL
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = GER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = GER value = 90
+    }
+    ai_strategy = {
+        type = conquer id = GER value = 65
+    }
+}
+jg_plan_BELGER = {
+    allowed = {
+        tag = BEL
+    }
+    enable = {
+        has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.5.31 date < 1914.8.8 has_war = no
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = prepare_for_war id = GER value = 65
+    }
+}
+jg_front_TURSOV = {
+    allowed = {
+        tag = TUR
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = SOV
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = SOV value = 90
+    }
+    ai_strategy = {
+        type = conquer id = SOV value = 65
+    }
+}
+jg_front_TURENG = {
+    allowed = {
+        tag = TUR
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = ENG
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = ENG value = 65
+    }
+    ai_strategy = {
+        type = conquer id = ENG value = 65
+    }
+}
+jg_front_ITAAUS = {
+    allowed = {
+        tag = ITA
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = AUS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = AUS value = 90
+    }
+    ai_strategy = {
+        type = conquer id = AUS value = 65
+    }
+}
+jg_front_BULSER = {
+    allowed = {
+        tag = BUL
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = SER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = SER value = 90
+    }
+    ai_strategy = {
+        type = conquer id = SER value = 65
+    }
+}
+jg_front_ROMAUS = {
+    allowed = {
+        tag = ROM
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = AUS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = AUS value = 90
+    }
+    ai_strategy = {
+        type = conquer id = AUS value = 65
+    }
+}
+jg_front_USAGER = {
+    allowed = {
+        tag = USA
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = GER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = GER value = 90
+    }
+    ai_strategy = {
+        type = conquer id = GER value = 65
+    }
+}
+jg_front_GREBUL = {
+    allowed = {
+        tag = GRE
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = BUL
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = BUL value = 90
+    }
+    ai_strategy = {
+        type = conquer id = BUL value = 65
+    }
+}
+jg_front_JAPGER = {
+    allowed = {
+        tag = JAP
+    }
+    enable = {
+        has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = GER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_unit_request tag = GER value = 90
+    }
+    ai_strategy = {
+        type = conquer id = GER value = 65
+    }
+}
+jg_push_GER1914FRA = {
+    allowed = {
+        tag = GER
+    }
+    enable = {
+        date > 1914.8.1 date < 1914.10.10 is_historical_focus_on = yes has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = FRA
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_control tag = FRA ordertype = front execution_type = rush execute_order = yes
+    }
+    ai_strategy = {
+        type = front_unit_request tag = FRA value = 65
+    }
+}
+jg_push_SOV1914GER = {
+    allowed = {
+        tag = SOV
+    }
+    enable = {
+        date > 1914.8.10 date < 1914.9.10 is_historical_focus_on = yes has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = GER
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_control tag = GER ordertype = front execution_type = rush execute_order = yes
+    }
+    ai_strategy = {
+        type = front_unit_request tag = GER value = 65
+    }
+}
+jg_push_SOV1914AUS = {
+    allowed = {
+        tag = SOV
+    }
+    enable = {
+        date > 1914.8.21 date < 1914.11.30 is_historical_focus_on = yes has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = AUS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_control tag = AUS ordertype = front execution_type = rush execute_order = yes
+    }
+    ai_strategy = {
+        type = front_unit_request tag = AUS value = 65
+    }
+}
+jg_push_GER1915SOV = {
+    allowed = {
+        tag = GER
+    }
+    enable = {
+        date > 1915.4.1 date < 1915.10.1 is_historical_focus_on = yes has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = SOV
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_control tag = SOV ordertype = front execution_type = rush execute_order = yes
+    }
+    ai_strategy = {
+        type = front_unit_request tag = SOV value = 65
+    }
+}
+jg_push_SOV1916AUS = {
+    allowed = {
+        tag = SOV
+    }
+    enable = {
+        date > 1916.5.15 date < 1916.9.1 is_historical_focus_on = yes has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } has_war_with = AUS
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+        type = front_control tag = AUS ordertype = front execution_type = rush execute_order = yes
+    }
+    ai_strategy = {
+        type = front_unit_request tag = AUS value = 65
+    }
+}
