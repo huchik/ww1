@@ -1,0 +1,26 @@
+state = {
+    id = 597
+    name = STATE_597
+    state_category = rural
+    manpower = 12807054
+    resources = {
+        aluminium = 8
+    }
+    history = {
+        owner = CHI
+        add_core_of = CHI
+        buildings = {
+            infrastructure = 2
+            1104 = {
+                naval_base = 2
+            }
+            4205 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 1104 2 }
+        victory_points = { 4205 1 }
+    }
+    provinces = { 1104 1154 1184 1200 4089 4157 4186 4205 7089 7105 9971 10018 12074 }
+    local_supplies = 2.2
+}

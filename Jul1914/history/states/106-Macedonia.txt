@@ -1,0 +1,26 @@
+state = {
+    id = 106
+    name = STATE_106
+    state_category = rural
+    manpower = 1031938
+    resources = {
+        aluminium = 10
+        chromium = 50
+    }
+    history = {
+        owner = TUR
+        add_core_of = TUR
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            air_base = 2
+        }
+        victory_points = { 3882 5 }
+        1914.1.1 = {
+            owner = SER
+            add_core_of = SER
+        }
+    }
+    provinces = { 907 974 3833 3865 3882 6886 }
+    local_supplies = 2.5
+}

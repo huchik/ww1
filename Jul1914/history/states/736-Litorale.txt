@@ -1,0 +1,23 @@
+state = {
+    id = 736
+    name = STATE_736
+    state_category = city
+    manpower = 1039456
+    history = {
+        owner = AUS
+        add_core_of = AUS
+        add_core_of = ITA
+        add_core_of = SLV
+        buildings = {
+            infrastructure = 1
+            arms_factory = 1
+            dockyard = 1
+            6626 = {
+                naval_base = 5
+            }
+        }
+        victory_points = { 6626 3 }
+    }
+    provinces = { 599 6626 11595 }
+    local_supplies = 1.3
+}

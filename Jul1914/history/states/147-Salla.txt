@@ -1,0 +1,17 @@
+state = {
+    id = 147
+    name = STATE_147
+    state_category = enclave
+    manpower = 4635
+    history = {
+        owner = SOV
+        add_core_of = FIN
+        add_core_of = SOV
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 197 1 }
+    }
+    provinces = { 197 9158 11085 }
+    local_supplies = 1.0
+}

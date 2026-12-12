@@ -1,5 +1,5 @@
 jg_map_1910 = {
-    log = "[July1914 1.0.0] 1910 | borders"
+    log = "July1914 v1.0.1 1910 | borders"
     AUS = {
         if = { limit = { NOT = { owns_state = 9 } } transfer_state = 9 }
         if = { limit = { NOT = { controls_state = 9 } } set_state_controller = 9 }
@@ -1004,7 +1004,10 @@ jg_map_1910 = {
     VEN = {
         if = { limit = { exists = yes owns_state = 307 NOT = { 307 = { is_capital = yes } } } set_capital = { state = 307 remember_old_capital = no } }
     }
-    log = "[July1914 1.0.0] 1910 | relations"
+    jg_relations_1910 = yes
+}
+jg_relations_1910 = {
+    log = "July1914 v1.0.1 1910 | relations"
     ENG = {
         if = {
             limit = { EGY = { exists = yes is_subject = no } }
@@ -1041,10 +1044,10 @@ jg_map_1910 = {
             set_autonomy = { target = RAJ autonomous_state = autonomy_colony }
         }
     }
-    log = "[July1914 1.0.0] 1910 | land forces"
+    log = "July1914 v1.0.1 1910 | land forces"
 }
 jg_map_1914 = {
-    log = "[July1914 1.0.0] 1914 | borders"
+    log = "July1914 v1.0.1 1914 | borders"
     ALB = {
         if = { limit = { NOT = { owns_state = 44 } } transfer_state = 44 }
         if = { limit = { NOT = { controls_state = 44 } } set_state_controller = 44 }
@@ -2046,7 +2049,10 @@ jg_map_1914 = {
     VEN = {
         if = { limit = { exists = yes owns_state = 307 NOT = { 307 = { is_capital = yes } } } set_capital = { state = 307 remember_old_capital = no } }
     }
-    log = "[July1914 1.0.0] 1914 | relations"
+    jg_relations_1914 = yes
+}
+jg_relations_1914 = {
+    log = "July1914 v1.0.1 1914 | relations"
     ENG = {
         if = {
             limit = { EGY = { exists = yes is_subject = no } }
@@ -2083,5 +2089,5 @@ jg_map_1914 = {
             set_autonomy = { target = RAJ autonomous_state = autonomy_colony }
         }
     }
-    log = "[July1914 1.0.0] 1914 | land forces"
+    log = "July1914 v1.0.1 1914 | land forces"
 }

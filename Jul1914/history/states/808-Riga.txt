@@ -1,0 +1,26 @@
+state = {
+    id = 808
+    name = STATE_808
+    state_category = city
+    manpower = 420775
+    resources = {
+        steel = 1
+    }
+    history = {
+        owner = SOV
+        add_core_of = LAT
+        add_core_of = SOV
+        buildings = {
+            infrastructure = 3
+            arms_factory = 1
+            industrial_complex = 4
+            air_base = 3
+            9340 = {
+                naval_base = 3
+            }
+        }
+        victory_points = { 9340 5 }
+    }
+    provinces = { 9240 9340 10323 }
+    local_supplies = 3.4
+}

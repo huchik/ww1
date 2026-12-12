@@ -85,7 +85,7 @@ scripted_gui = {
                         clr_country_flag = jg_confirmed
                         set_variable = { jg_aim = PREV }
                         set_country_flag = { flag = jg_pending days = 2 }
-                        log = "[July1914] [ROOT.GetTag] requested instant effect in [?jg_aim.GetName]"
+                        log = "July1914 [ROOT.GetTag] requested instant effect in [?jg_aim.GetName]"
                         set_temp_variable = { jg_province_found = 0 }
                     }
                     jg_impact = yes

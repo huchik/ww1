@@ -1,0 +1,15 @@
+state = {
+    id = 895
+    name = STATE_895
+    state_category = pastoral
+    manpower = 92515
+    history = {
+        owner = GER
+        add_core_of = SAF
+        buildings = {
+            infrastructure = 2
+        }
+    }
+    provinces = { 8136 12519 13217 }
+    local_supplies = 1.8
+}

@@ -1,0 +1,30 @@
+state = {
+    id = 527
+    name = STATE_527
+    state_category = town
+    manpower = 4521779
+    resources = {
+        tungsten = 8
+        steel = 8
+    }
+    history = {
+        owner = KOR
+        add_core_of = KOR
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            1003 = {
+                naval_base = 2
+            }
+        }
+        victory_points = { 4052 2 }
+        victory_points = { 1003 1 }
+        victory_points = { 11835 1 }
+        victory_points = { 12040 1 }
+        1914.1.1 = {
+            owner = JAP
+        }
+    }
+    provinces = { 912 1003 3912 4052 4107 6963 7070 7155 7171 9790 9795 9918 9981 10065 11828 11835 11896 11915 12040 }
+    local_supplies = 2.5
+}

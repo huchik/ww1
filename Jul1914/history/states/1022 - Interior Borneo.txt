@@ -1,0 +1,12 @@
+state = {
+    id = 1022
+    name = STATE_1022
+    state_category = enclave
+    manpower = 8610
+    impassable = yes
+    history = {
+        owner = HOL
+        add_core_of = INS
+    }
+    provinces = { 1230 2047 2170 2184 2222 4335 5176 5226 7424 8221 }
+}

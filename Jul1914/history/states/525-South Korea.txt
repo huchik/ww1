@@ -1,0 +1,21 @@
+state = {
+    id = 525
+    name = STATE_525
+    state_category = town
+    manpower = 6970069
+    history = {
+        owner = KOR
+        add_core_of = KOR
+        buildings = {
+            infrastructure = 2
+            arms_factory = 1
+        }
+        victory_points = { 7125 2 }
+        victory_points = { 7221 1 }
+        1914.1.1 = {
+            owner = JAP
+        }
+    }
+    provinces = { 1100 7125 7221 10036 }
+    local_supplies = 2.2
+}

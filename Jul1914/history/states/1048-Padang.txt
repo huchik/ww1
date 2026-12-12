@@ -1,0 +1,21 @@
+state = {
+    id = 1048
+    name = STATE_1048
+    state_category = rural
+    manpower = 2956084
+    resources = {
+        oil = 9
+        rubber = 7
+        coal = 7
+    }
+    history = {
+        owner = HOL
+        add_core_of = INS
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 10382 5 }
+    }
+    provinces = { 1428 1460 1533 4446 7368 8360 10194 10354 10382 10522 12126 12181 12343 12415 13395 13397 }
+    local_supplies = 1.6
+}

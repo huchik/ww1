@@ -1,0 +1,22 @@
+state = {
+    id = 135
+    name = STATE_135
+    state_category = town
+    manpower = 942576
+    resources = {
+        coal = 1
+    }
+    history = {
+        owner = ENG
+        add_core_of = ENG
+        add_core_of = IRE
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 3
+        }
+        victory_points = { 7394 5 }
+        victory_points = { 6313 1 }
+    }
+    provinces = { 6289 6313 6405 7394 9284 9310 9405 11237 11267 11334 }
+    local_supplies = 3.5
+}

@@ -1,0 +1,21 @@
+state = {
+    id = 39
+    name = STATE_39
+    state_category = town
+    manpower = 298662
+    resources = {
+        aluminium = 14
+    }
+    history = {
+        owner = AUS
+        add_core_of = AUS
+        add_core_of = ITA
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+        victory_points = { 11598 1 }
+    }
+    provinces = { 656 6675 9630 11598 11615 }
+    local_supplies = 1.9
+}

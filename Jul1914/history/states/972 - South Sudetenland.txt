@@ -1,0 +1,20 @@
+state = {
+    id = 972
+    name = STATE_972
+    state_category = town
+    manpower = 354192
+    resources = {
+        steel = 2
+    }
+    history = {
+        owner = AUS
+        add_core_of = AUS
+        add_core_of = CZE
+        buildings = {
+            infrastructure = 3
+        }
+        victory_points = { 557 1 }
+    }
+    provinces = { 543 557 5283 7857 11525 }
+    local_supplies = 2.8
+}

@@ -1,0 +1,12 @@
+state = {
+    id = 287
+    name = STATE_287
+    state_category = wasteland
+    manpower = 28035
+    impassable = yes
+    history = {
+        owner = CHI
+        add_core_of = CHI
+    }
+    provinces = { 5016 7790 8042 8086 10885 12864 }
+}

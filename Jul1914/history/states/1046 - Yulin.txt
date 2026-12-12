@@ -1,0 +1,19 @@
+state = {
+    id = 1046
+    name = STATE_1046
+    state_category = town
+    manpower = 1058721
+    resources = {
+        coal = 12
+    }
+    history = {
+        owner = CHI
+        add_core_of = CHI
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 7314 1 }
+    }
+    provinces = { 1458 7314 7659 }
+    local_supplies = 1.0
+}

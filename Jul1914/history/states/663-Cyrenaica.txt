@@ -1,0 +1,17 @@
+state = {
+    id = 663
+    name = STATE_663
+    state_category = wasteland
+    manpower = 8819
+    history = {
+        owner = TUR
+        buildings = {
+            infrastructure = 1
+        }
+        1914.1.1 = {
+            owner = ITA
+        }
+    }
+    provinces = { 1062 1186 4060 4063 4133 7063 7139 7206 9977 10049 12025 12079 13078 }
+    local_supplies = 0.9
+}

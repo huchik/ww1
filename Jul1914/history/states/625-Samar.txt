@@ -1,0 +1,15 @@
+state = {
+    id = 625
+    name = STATE_625
+    state_category = town
+    manpower = 1215108
+    history = {
+        owner = USA
+        add_core_of = PHI
+        buildings = {
+            infrastructure = 2
+        }
+    }
+    provinces = { 1224 1311 1340 4269 4373 }
+    local_supplies = 1.8
+}

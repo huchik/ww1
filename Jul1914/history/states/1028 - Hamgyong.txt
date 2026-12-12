@@ -1,0 +1,28 @@
+state = {
+    id = 1028
+    name = STATE_1028
+    state_category = rural
+    manpower = 2260888
+    resources = {
+        tungsten = 10
+        steel = 10
+        coal = 4
+    }
+    history = {
+        owner = KOR
+        add_core_of = KOR
+        buildings = {
+            infrastructure = 2
+            898 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 898 1 }
+        victory_points = { 6928 1 }
+        1914.1.1 = {
+            owner = JAP
+        }
+    }
+    provinces = { 848 852 898 906 959 978 3803 3852 3860 3904 3981 6822 6922 6928 6944 9899 10083 11770 11775 11878 }
+    local_supplies = 2.1
+}

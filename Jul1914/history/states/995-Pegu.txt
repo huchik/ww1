@@ -1,0 +1,21 @@
+state = {
+    id = 995
+    name = STATE_995
+    state_category = city
+    manpower = 1273914
+    history = {
+        owner = RAJ
+        buildings = {
+            infrastructure = 2
+            arms_factory = 1
+            industrial_complex = 1
+            1330 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 1330 15 }
+        victory_points = { 10344 1 }
+    }
+    provinces = { 1330 1650 10154 10283 10344 12127 }
+    local_supplies = 4.0
+}

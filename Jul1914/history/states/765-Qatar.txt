@@ -1,0 +1,18 @@
+state = {
+    id = 765
+    name = STATE_765
+    state_category = pastoral
+    manpower = 51664
+    history = {
+        owner = TUR
+        buildings = {
+            infrastructure = 1
+            8051 = {
+                naval_base = 2
+            }
+        }
+        victory_points = { 8051 1 }
+    }
+    provinces = { 8051 }
+    local_supplies = 1.0
+}

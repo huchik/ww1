@@ -1,0 +1,32 @@
+state = {
+    id = 719
+    name = STATE_719
+    state_category = city
+    manpower = 3967109
+    resources = {
+        chromium = 60
+        coal = 4
+    }
+    history = {
+        owner = ENG
+        add_core_of = SAF
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 2
+            air_base = 1
+            1468 = {
+                naval_base = 2
+            }
+            4696 = {
+                naval_base = 2
+            }
+        }
+        victory_points = { 1468 3 }
+        victory_points = { 4696 1 }
+        1914.1.1 = {
+            owner = SAF
+        }
+    }
+    provinces = { 1468 1494 1833 4556 4584 4696 7576 7900 8178 }
+    local_supplies = 3.3
+}

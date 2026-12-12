@@ -1,0 +1,33 @@
+state = {
+    id = 1051
+    name = STATE_1051
+    state_category = large_town
+    manpower = 27402425
+    resources = {
+        oil = 29
+        rubber = 12
+    }
+    history = {
+        owner = HOL
+        add_core_of = INS
+        buildings = {
+            infrastructure = 2
+            arms_factory = 1
+            industrial_complex = 1
+            air_base = 2
+            13403 = {
+                naval_base = 2
+            }
+            13406 = {
+                naval_base = 2
+            }
+        }
+        victory_points = { 13403 8 }
+        victory_points = { 13404 8 }
+        victory_points = { 13405 8 }
+        victory_points = { 13406 8 }
+        victory_points = { 13407 7 }
+    }
+    provinces = { 1209 1413 4306 4390 4608 7642 7654 10135 10479 10491 12277 12293 12472 13383 13403 13404 13405 13406 13407 }
+    local_supplies = 5.3
+}

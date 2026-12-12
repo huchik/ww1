@@ -1,0 +1,16 @@
+state = {
+    id = 541
+    name = STATE_541
+    state_category = pastoral
+    manpower = 254417
+    history = {
+        owner = GER
+        add_core_of = SAF
+        buildings = {
+            infrastructure = 2
+        }
+        victory_points = { 4879 1 }
+    }
+    provinces = { 2207 4879 7770 }
+    local_supplies = 1.9
+}

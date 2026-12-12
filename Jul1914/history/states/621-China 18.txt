@@ -1,0 +1,21 @@
+state = {
+    id = 621
+    name = STATE_621
+    state_category = pastoral
+    manpower = 1584077
+    resources = {
+        coal = 7
+    }
+    history = {
+        owner = CHI
+        add_core_of = CHI
+        buildings = {
+            infrastructure = 1
+            industrial_complex = 1
+        }
+        victory_points = { 7158 1 }
+        victory_points = { 7631 1 }
+    }
+    provinces = { 2087 4525 7158 7631 10424 10629 12403 12609 12880 }
+    local_supplies = 1.2
+}

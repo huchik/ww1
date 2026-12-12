@@ -1,0 +1,25 @@
+state = {
+    id = 737
+    name = STATE_737
+    state_category = large_island
+    manpower = 165206
+    history = {
+        owner = GER
+        buildings = {
+            infrastructure = 1
+            air_base = 1
+            4352 = {
+                naval_base = 3
+            }
+            7251 = {
+                naval_base = 2
+            }
+            7339 = {
+                naval_base = 2
+            }
+        }
+        victory_points = { 7251 5 }
+    }
+    provinces = { 1286 1301 1329 1361 4304 4332 4352 4421 7251 7324 7339 7352 7412 10166 10206 12222 }
+    local_supplies = 1.6
+}

@@ -1,0 +1,23 @@
+state = {
+    id = 601
+    name = STATE_601
+    state_category = wasteland
+    manpower = 368660
+    resources = {
+        oil = 2
+    }
+    history = {
+        owner = CHI
+        add_core_of = CHI
+        add_core_of = TIB
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 10856 1 }
+        1914.1.1 = {
+            owner = TIB
+        }
+    }
+    provinces = { 4407 5018 5080 5102 8041 8059 10741 10856 }
+    local_supplies = 1.0
+}

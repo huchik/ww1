@@ -1,0 +1,13 @@
+state = {
+    id = 855
+    name = STATE_855
+    state_category = pastoral
+    manpower = 500625
+    history = {
+        owner = TUR
+        add_core_of = SAU
+        add_core_of = TUR
+    }
+    provinces = { 1033 2027 2095 5027 7970 8092 12101 12455 }
+    local_supplies = 0.0
+}

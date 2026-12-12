@@ -1,0 +1,23 @@
+state = {
+    id = 1058
+    name = STATE_1058
+    state_category = large_city
+    manpower = 3850187
+    history = {
+        owner = HOL
+        add_core_of = INS
+        buildings = {
+            infrastructure = 4
+            arms_factory = 2
+            dockyard = 1
+            industrial_complex = 1
+            air_base = 1
+            7381 = {
+                naval_base = 2
+            }
+        }
+        victory_points = { 7381 25 }
+    }
+    provinces = { 4406 7381 12249 }
+    local_supplies = 7.1
+}

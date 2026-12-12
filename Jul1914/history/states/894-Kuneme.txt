@@ -1,0 +1,15 @@
+state = {
+    id = 894
+    name = STATE_894
+    state_category = wasteland
+    manpower = 69386
+    history = {
+        owner = GER
+        add_core_of = SAF
+        buildings = {
+            infrastructure = 2
+        }
+    }
+    provinces = { 10957 10978 12921 }
+    local_supplies = 1.8
+}

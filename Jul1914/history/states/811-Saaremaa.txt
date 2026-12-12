@@ -1,0 +1,17 @@
+state = {
+    id = 811
+    name = STATE_811
+    state_category = small_island
+    manpower = 32410
+    history = {
+        owner = SOV
+        add_core_of = EST
+        add_core_of = SOV
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 185 1 }
+    }
+    provinces = { 185 6201 }
+    local_supplies = 1.0
+}

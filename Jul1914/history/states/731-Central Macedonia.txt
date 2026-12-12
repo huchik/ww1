@@ -1,0 +1,28 @@
+state = {
+    id = 731
+    name = STATE_731
+    state_category = town
+    manpower = 1157144
+    resources = {
+        coal = 1
+    }
+    history = {
+        owner = TUR
+        add_core_of = GRE
+        add_core_of = TUR
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 3
+            air_base = 2
+            11818 = {
+                naval_base = 3
+            }
+        }
+        victory_points = { 11818 5 }
+        1914.1.1 = {
+            owner = GRE
+        }
+    }
+    provinces = { 895 936 966 3526 3844 3936 6990 10163 11818 }
+    local_supplies = 2.5
+}

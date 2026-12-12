@@ -1,0 +1,23 @@
+state = {
+    id = 783
+    name = STATE_783
+    state_category = pastoral
+    manpower = 11056
+    history = {
+        owner = MOR
+        add_core_of = MOR
+        buildings = {
+            infrastructure = 1
+            12857 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 12857 1 }
+        1914.1.1 = {
+            owner = SPR
+            add_core_of = SPR
+        }
+    }
+    provinces = { 12857 }
+    local_supplies = 1.0
+}

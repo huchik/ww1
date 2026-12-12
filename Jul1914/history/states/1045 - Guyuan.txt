@@ -1,0 +1,20 @@
+state = {
+    id = 1045
+    name = STATE_1045
+    state_category = rural
+    manpower = 1106781
+    resources = {
+        tungsten = 1
+    }
+    history = {
+        owner = CHI
+        add_core_of = CHI
+        buildings = {
+            infrastructure = 1
+            arms_factory = 1
+        }
+        victory_points = { 5025 1 }
+    }
+    provinces = { 1985 3745 5025 6638 }
+    local_supplies = 1.0
+}

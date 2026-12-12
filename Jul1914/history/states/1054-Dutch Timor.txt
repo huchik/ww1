@@ -1,0 +1,19 @@
+state = {
+    id = 1054
+    name = STATE_1054
+    state_category = small_island
+    manpower = 216705
+    history = {
+        owner = HOL
+        buildings = {
+            infrastructure = 1
+            air_base = 1
+            1355 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 1355 1 }
+    }
+    provinces = { 1339 1355 4358 }
+    local_supplies = 1.0
+}

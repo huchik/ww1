@@ -1,0 +1,17 @@
+state = {
+    id = 799
+    name = STATE_799
+    state_category = enclave
+    manpower = 234671
+    history = {
+        owner = TUR
+        add_core_of = SYR
+        add_core_of = TUR
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 12029 1 }
+    }
+    provinces = { 12029 }
+    local_supplies = 1.0
+}

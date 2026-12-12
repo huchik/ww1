@@ -1,0 +1,24 @@
+state = {
+    id = 333
+    name = STATE_333
+    state_category = rural
+    manpower = 503829
+    resources = {
+        oil = 1
+        rubber = 20
+        coal = 1
+    }
+    history = {
+        owner = ENG
+        add_core_of = MAL
+        buildings = {
+            infrastructure = 2
+            1208 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 1208 3 }
+    }
+    provinces = { 1208 2117 4216 4396 7443 8091 10285 12283 12905 }
+    local_supplies = 2.2
+}

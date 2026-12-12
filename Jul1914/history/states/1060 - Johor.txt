@@ -1,0 +1,25 @@
+state = {
+    id = 1060
+    name = STATE_1060
+    state_category = town
+    manpower = 1024378
+    resources = {
+        aluminium = 2
+        rubber = 40
+        steel = 2
+    }
+    history = {
+        owner = ENG
+        add_core_of = MAL
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            13376 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 13376 2 }
+    }
+    provinces = { 4424 7427 10313 13376 }
+    local_supplies = 2.1
+}

@@ -1,0 +1,19 @@
+state = {
+    id = 890
+    name = STATE_890
+    state_category = pastoral
+    manpower = 710922
+    resources = {
+        rubber = 3
+    }
+    history = {
+        owner = BEL
+        add_core_of = COG
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 4941 1 }
+    }
+    provinces = { 1181 4201 4941 7161 10766 12783 13176 }
+    local_supplies = 1.0
+}

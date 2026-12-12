@@ -1,0 +1,19 @@
+state = {
+    id = 947
+    name = STATE_947
+    state_category = rural
+    manpower = 130162
+    resources = {
+        tungsten = 2
+    }
+    history = {
+        owner = CHL
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+        victory_points = { 13086 2 }
+    }
+    provinces = { 13086 13287 }
+    local_supplies = 2.1
+}

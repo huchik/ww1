@@ -1,0 +1,22 @@
+state = {
+    id = 450
+    name = STATE_450
+    state_category = wasteland
+    manpower = 82638
+    history = {
+        owner = TUR
+        buildings = {
+            infrastructure = 2
+            air_base = 1
+            11954 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 11954 3 }
+        1914.1.1 = {
+            owner = ITA
+        }
+    }
+    provinces = { 1127 4120 10123 11954 }
+    local_supplies = 2.2
+}

@@ -1,0 +1,19 @@
+state = {
+    id = 624
+    name = STATE_624
+    state_category = town
+    manpower = 1119092
+    resources = {
+        steel = 7
+    }
+    history = {
+        owner = USA
+        add_core_of = PHI
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+    }
+    provinces = { 1372 4228 4377 7307 10306 12279 }
+    local_supplies = 1.8
+}

@@ -1,0 +1,31 @@
+state = {
+    id = 185
+    name = STATE_185
+    state_category = rural
+    manpower = 761851
+    resources = {
+        steel = 14
+        chromium = 14
+    }
+    history = {
+        owner = TUR
+        add_core_of = GRE
+        add_core_of = TUR
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            air_base = 3
+            9805 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 3914 3 }
+        victory_points = { 1205 1 }
+        victory_points = { 10203 1 }
+        1914.1.1 = {
+            owner = GRE
+        }
+    }
+    provinces = { 841 1106 1205 3914 3980 9805 9837 9916 10203 11786 11895 12001 }
+    local_supplies = 2.5
+}

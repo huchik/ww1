@@ -28,7 +28,7 @@ country_event = {
             else = {
                 clr_country_flag = jg_watch
                 clr_country_flag = jg_pending
-                log = "[July1914] [ROOT.GetTag] effect not confirmed. Kept reserve."
+                log = "July1914 [ROOT.GetTag] effect not confirmed. Kept reserve."
                 country_event = { id = july.4 }
             }
         }

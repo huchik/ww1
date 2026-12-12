@@ -1,0 +1,23 @@
+state = {
+    id = 622
+    name = STATE_622
+    state_category = town
+    manpower = 1279597
+    resources = {
+        tungsten = 3
+        steel = 3
+        coal = 12
+    }
+    history = {
+        owner = CHI
+        add_core_of = CHI
+        buildings = {
+            infrastructure = 1
+            arms_factory = 1
+            industrial_complex = 1
+        }
+        victory_points = { 12356 1 }
+    }
+    provinces = { 4939 10880 12356 }
+    local_supplies = 1.0
+}

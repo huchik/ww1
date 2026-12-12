@@ -1,0 +1,25 @@
+state = {
+    id = 293
+    name = STATE_293
+    state_category = rural
+    manpower = 2492611
+    resources = {
+        oil = 1
+    }
+    history = {
+        owner = TUR
+        add_core_of = TUR
+        add_core_of = YEM
+        buildings = {
+            infrastructure = 2
+            arms_factory = 1
+            industrial_complex = 1
+            10840 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 10840 3 }
+    }
+    provinces = { 1920 1973 4924 10752 10840 }
+    local_supplies = 2.2
+}

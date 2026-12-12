@@ -1,0 +1,19 @@
+state = {
+    id = 726
+    name = STATE_726
+    state_category = small_island
+    manpower = 113355
+    history = {
+        owner = GER
+        buildings = {
+            infrastructure = 2
+            7290 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 7290 2 }
+        victory_points = { 13412 1 }
+    }
+    provinces = { 7290 13412 }
+    local_supplies = 2.2
+}

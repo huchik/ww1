@@ -1,0 +1,21 @@
+state = {
+    id = 80
+    name = STATE_80
+    state_category = rural
+    manpower = 508534
+    resources = {
+        coal = 2
+    }
+    history = {
+        owner = AUS
+        add_core_of = AUS
+        add_core_of = ROM
+        buildings = {
+            infrastructure = 3
+            arms_factory = 1
+        }
+        victory_points = { 577 5 }
+    }
+    provinces = { 577 9548 }
+    local_supplies = 3.4
+}

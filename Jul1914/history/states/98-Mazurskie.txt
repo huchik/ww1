@@ -1,0 +1,17 @@
+state = {
+    id = 98
+    name = STATE_98
+    state_category = rural
+    manpower = 1413865
+    history = {
+        owner = SOV
+        add_core_of = POL
+        add_core_of = SOV
+        buildings = {
+            infrastructure = 3
+        }
+        victory_points = { 3230 5 }
+    }
+    provinces = { 548 3230 6259 6321 6401 6567 9290 9316 11385 }
+    local_supplies = 3.4
+}

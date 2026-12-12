@@ -1,0 +1,21 @@
+state = {
+    id = 71
+    name = STATE_71
+    state_category = rural
+    manpower = 1199297
+    resources = {
+        coal = 2
+    }
+    history = {
+        owner = AUS
+        add_core_of = AUS
+        add_core_of = CZE
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+        victory_points = { 3581 3 }
+    }
+    provinces = { 555 581 3550 3581 6586 6604 11554 }
+    local_supplies = 2.2
+}

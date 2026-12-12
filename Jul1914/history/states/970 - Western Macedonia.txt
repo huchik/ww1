@@ -1,0 +1,26 @@
+state = {
+    id = 970
+    name = STATE_970
+    state_category = pastoral
+    manpower = 343979
+    resources = {
+        aluminium = 6
+        chromium = 20
+    }
+    history = {
+        owner = TUR
+        add_core_of = TUR
+        buildings = {
+            infrastructure = 1
+            industrial_complex = 1
+        }
+        victory_points = { 833 2 }
+        victory_points = { 867 1 }
+        1914.1.1 = {
+            owner = SER
+            add_core_of = SER
+        }
+    }
+    provinces = { 833 867 11856 }
+    local_supplies = 1.3
+}

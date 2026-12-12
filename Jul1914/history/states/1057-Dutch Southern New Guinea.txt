@@ -1,0 +1,12 @@
+state = {
+    id = 1057
+    name = STATE_1057
+    state_category = rural
+    manpower = 110681
+    history = {
+        owner = HOL
+        victory_points = { 10505 1 }
+    }
+    provinces = { 1602 1617 1629 4593 7627 8235 8250 10505 12457 }
+    local_supplies = 0.1
+}

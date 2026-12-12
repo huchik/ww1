@@ -1,0 +1,17 @@
+state = {
+    id = 752
+    name = STATE_752
+    state_category = pastoral
+    manpower = 300375
+    history = {
+        owner = CHI
+        add_core_of = CHI
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 4999 1 }
+        victory_points = { 12724 1 }
+    }
+    provinces = { 1918 1999 4999 7988 8104 12724 12837 }
+    local_supplies = 1.2
+}

@@ -1,0 +1,18 @@
+state = {
+    id = 844
+    name = STATE_844
+    state_category = pastoral
+    manpower = 1030181
+    history = {
+        owner = ENG
+        buildings = {
+            infrastructure = 2
+            12941 = {
+                naval_base = 2
+            }
+        }
+        victory_points = { 12941 1 }
+    }
+    provinces = { 11014 12941 }
+    local_supplies = 1.9
+}

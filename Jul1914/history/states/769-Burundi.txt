@@ -1,0 +1,15 @@
+state = {
+    id = 769
+    name = STATE_769
+    state_category = pastoral
+    manpower = 2148413
+    history = {
+        owner = GER
+        buildings = {
+            infrastructure = 1
+        }
+        victory_points = { 2220 1 }
+    }
+    provinces = { 2220 13363 }
+    local_supplies = 1.0
+}

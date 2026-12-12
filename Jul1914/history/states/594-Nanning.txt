@@ -1,0 +1,23 @@
+state = {
+    id = 594
+    name = STATE_594
+    state_category = town
+    manpower = 3279093
+    resources = {
+        tungsten = 11
+        steel = 8
+        chromium = 3
+    }
+    history = {
+        owner = CHI
+        add_core_of = CHI
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+        victory_points = { 7137 10 }
+        victory_points = { 10459 1 }
+    }
+    provinces = { 1469 1625 4028 4077 4085 4121 4177 4628 4656 7044 7137 7650 10050 10459 11983 12023 }
+    local_supplies = 3.3
+}

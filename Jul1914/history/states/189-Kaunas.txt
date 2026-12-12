@@ -1,0 +1,24 @@
+state = {
+    id = 189
+    name = STATE_189
+    state_category = town
+    manpower = 697971
+    resources = {
+        steel = 2
+    }
+    history = {
+        owner = SOV
+        add_core_of = LIT
+        add_core_of = SOV
+        buildings = {
+            infrastructure = 3
+            6314 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 9483 3 }
+        victory_points = { 6314 1 }
+    }
+    provinces = { 3337 3354 6314 9483 9499 9731 }
+    local_supplies = 3.3
+}

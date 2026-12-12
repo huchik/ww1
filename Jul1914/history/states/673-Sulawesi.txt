@@ -1,0 +1,23 @@
+state = {
+    id = 673
+    name = STATE_673
+    state_category = rural
+    manpower = 3219456
+    resources = {
+        rubber = 16
+    }
+    history = {
+        owner = HOL
+        buildings = {
+            infrastructure = 1
+            air_base = 2
+            10263 = {
+                naval_base = 1
+            }
+        }
+        victory_points = { 10263 2 }
+        victory_points = { 4564 1 }
+    }
+    provinces = { 1589 4308 4349 4564 7336 7598 10222 10263 10450 10464 12330 12444 }
+    local_supplies = 1.3
+}

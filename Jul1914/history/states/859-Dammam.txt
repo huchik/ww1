@@ -1,0 +1,26 @@
+state = {
+    id = 859
+    name = STATE_859
+    state_category = rural
+    manpower = 440550
+    resources = {
+        oil = 3
+    }
+    history = {
+        owner = TUR
+        add_core_of = SAU
+        add_core_of = TUR
+        buildings = {
+            infrastructure = 1
+            12702 = {
+                naval_base = 6
+            }
+        }
+        victory_points = { 12702 1 }
+        1914.1.1 = {
+            owner = SAU
+        }
+    }
+    provinces = { 1955 10791 10850 12702 }
+    local_supplies = 1.0
+}
