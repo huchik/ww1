@@ -192,3 +192,9 @@ units = {
         start_manpower_factor = 1.0
     }
 }
+instant_effect = {
+    add_equipment_production = { equipment = { type = infantry_equipment_0 creator = TUR } requested_factories = 5 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2560 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 36 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 60 }
+}

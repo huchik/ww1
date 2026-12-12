@@ -1,0 +1,15 @@
+jg_compat = {
+    allowed = { always = no }
+    visible = { always = no }
+    icon = jg
+}
+AST_vichy_out_of_africa_cat = {
+    allowed = { always = no }
+    visible = { always = no }
+    icon = jg
+}
+lar_local_recruitment = {
+    allowed = { always = no }
+    visible = { always = no }
+    icon = jg
+}

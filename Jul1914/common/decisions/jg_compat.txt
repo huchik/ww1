@@ -1,0 +1,531 @@
+jg_compat = {
+    ETH_conquer_addis_ababa_mission = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    ETH_conquer_harar_mission = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    INS_militias_jakarta_pemuda_mission = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    INS_militias_kris_repayment = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    ITA_conquer_the_north_mission = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    ITA_conquer_the_south_mission = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_army_faction_demands_conscription_law_change = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_army_faction_demands_larger_army = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_army_faction_demands_military_factories = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_army_faction_demands_more_artillery = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_army_faction_demands_more_tanks = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_army_faction_demands_more_trucks = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_army_faction_demands_political_appointment = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_government_faction_demands_political_appointment = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_government_faction_demands_trade_law_change = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_naval_faction_demands_conscription_law_change = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_naval_faction_demands_dockyards = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_naval_faction_demands_political_appointment = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_zaibatsu_faction_demands_factories = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_zaibatsu_faction_demands_industrial_company_employment = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    JAP_zaibatsu_faction_demands_political_appointment = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SIA_limited_war_indochina = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SIA_war_fervor_coup = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SOV_northern_crackdown_timer = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SOV_siberian_crackdown_timer = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SOV_steppe_crackdown_timer = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SOV_ukraine_crackdown_timer = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SOV_urals_crackdown_timer = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SWI_country_angry_mission = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    SWI_recently_finished_president_initiative_mission = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    TUR_etatism_crisis_1 = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    TUR_etatism_crisis_2 = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    TUR_etatism_crisis_3 = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    TUR_etatism_crisis_4 = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        activation = { always = no }
+        days_mission_timeout = 1
+        timeout_effect = { }
+        complete_effect = { }
+    }
+    ITA_send_ultimatum_to_country_balkan = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_beijing = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_chahar = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_east_hebei = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_gansu = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_hebei = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_heilungkiang = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_henan = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_jehol = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_jiangsu = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_liaoning = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_ordos = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_shandong = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_shanxi = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_south_chahar = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_suiyuan = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    PRC_infiltrate_xian = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    institute_press_censorship_communist_state = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    institute_press_censorship_democratic_state = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    institute_press_censorship_fascist_state = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+    institute_press_censorship_neutrality_state = {
+        allowed = { always = no }
+        available = { always = no }
+        icon = jg_law
+        ai_will_do = { factor = 0 }
+        visible = { always = no }
+        cost = 0
+        complete_effect = { }
+    }
+}

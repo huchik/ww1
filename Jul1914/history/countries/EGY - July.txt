@@ -1,23 +1,4 @@
-add_state_core = 446
-transfer_state = 446
-add_state_core = 447
-transfer_state = 447
-add_state_core = 452
-transfer_state = 452
-add_state_core = 453
-transfer_state = 453
-add_state_core = 456
-transfer_state = 456
-add_state_core = 457
-transfer_state = 457
-add_state_core = 552
-transfer_state = 552
-add_state_core = 907
-transfer_state = 907
 capital = 907
-ENG = {
-    set_autonomy = { target = EGY autonomous_state = autonomy_colony }
-}
 if = {
     limit = { has_start_date < 1912.1.1 }
     recruit_character = jg_EGY_chief
@@ -40,5 +21,4 @@ set_political_power = 100
 set_research_slots = 2
 add_ideas = limited_conscription
 set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
-oob = "jg_EGY"
-1914.1.1 = { oob = "jg_EGY_1914" }
+oob = "jg_templates"

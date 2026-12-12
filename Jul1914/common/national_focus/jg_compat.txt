@@ -1,0 +1,40 @@
+style = {
+    name = jg_default_style
+    default = yes
+    unavailable = GFX_jg_tab
+    completed = GFX_jg_tab
+    available = GFX_jg_tab
+    current = GFX_jg_tab
+}
+focus_tree = {
+    id = italian_focus
+    country = { base = 0 factor = 0 }
+    default = no
+    focus = {
+        id = jg_hidden_italian_focus
+        icon = GFX_goal_generic_political_pressure
+        x = 0
+        y = 0
+        cost = 1
+        allow_branch = { always = no }
+        available = { always = no }
+        ai_will_do = { factor = 0 }
+        completion_reward = { }
+    }
+}
+focus_tree = {
+    id = soviet_focus
+    country = { base = 0 factor = 0 }
+    default = no
+    focus = {
+        id = jg_hidden_soviet_focus
+        icon = GFX_goal_generic_political_pressure
+        x = 0
+        y = 0
+        cost = 1
+        allow_branch = { always = no }
+        available = { always = no }
+        ai_will_do = { factor = 0 }
+        completion_reward = { }
+    }
+}

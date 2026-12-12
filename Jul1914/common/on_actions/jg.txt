@@ -9,6 +9,13 @@ on_actions = {
                 }
                 else = { jg_map_1914 = yes jg_deploy_1914 = yes }
             }
+            AUS = {
+                if = {
+                    limit = { exists = yes controls_province = 6626 }
+                    load_oob = "jg_AUS_navy"
+                }
+            }
+            GER = { log = "[July1914 0.9.2] start | setup complete" }
             every_country = {
                 limit = { exists = yes }
                 set_variable = { jg_reserve = 0 }
