@@ -1,0 +1,106 @@
+ideas = {
+    country = {
+        jg_sp_GER = {
+            picture = jg_sp_GER
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.09 political_power_gain = -0.08 }
+        }
+        jg_sp_AUS = {
+            picture = jg_sp_AUS
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { political_power_gain = -0.15 army_org_factor = -0.04 }
+        }
+        jg_sp_SOV = {
+            picture = jg_sp_SOV
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { supply_consumption_factor = 0.09 production_speed_infrastructure_factor = 0.15 }
+        }
+        jg_sp_FRA = {
+            picture = jg_sp_FRA
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { war_support_factor = 0.06 surrender_limit = 0.05 }
+        }
+        jg_sp_ENG = {
+            picture = jg_sp_ENG
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { industrial_capacity_dockyard = 0.15 }
+        }
+        jg_sp_ITA = {
+            picture = jg_sp_ITA
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = 0.04 production_speed_buildings_factor = -0.05 }
+        }
+        jg_sp_TUR = {
+            picture = jg_sp_TUR
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { army_morale_factor = 0.06 political_power_gain = -0.12 }
+        }
+        jg_sp_SER = {
+            picture = jg_sp_SER
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { army_morale_factor = 0.12 surrender_limit = 0.08 }
+        }
+        jg_sp_BEL = {
+            picture = jg_sp_BEL
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { stability_factor = 0.04 war_support_factor = -0.04 }
+        }
+        jg_sp_USA = {
+            picture = jg_sp_USA
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { production_speed_buildings_factor = 0.1 war_support_factor = -0.12 }
+        }
+        jg_sp_JAP = {
+            picture = jg_sp_JAP
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { industrial_capacity_dockyard = 0.08 industrial_capacity_factory = 0.04 }
+        }
+        jg_sp_CHI = {
+            picture = jg_sp_CHI
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { political_power_gain = -0.18 army_org_factor = -0.05 }
+        }
+        jg_sp_BUL = {
+            picture = jg_sp_BUL
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { war_support_factor = 0.07 }
+        }
+        jg_sp_neutral = {
+            picture = jg_sp_neutral
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { political_power_gain = 0.06 }
+        }
+        jg_sp_dem = {
+            picture = jg_sp_dem
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { production_speed_buildings_factor = 0.03 }
+        }
+        jg_sp_low = {
+            picture = jg_sp_low
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { political_power_gain = -0.25 industrial_capacity_factory = -0.08 }
+        }
+        jg_sp_high = {
+            picture = jg_sp_high
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { political_power_gain = 0.16 production_speed_buildings_factor = 0.06 }
+        }
+    }
+}

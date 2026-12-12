@@ -1,0 +1,12 @@
+continuous_focus_palette = {
+    id = jg_no_palette
+    country = { factor = 1 }
+    default = yes
+    focus = {
+        id = jg_hidden
+        icon = GFX_goal_generic_political_pressure
+        available = { always = no }
+        enable = { always = no }
+        modifier = { }
+    }
+}

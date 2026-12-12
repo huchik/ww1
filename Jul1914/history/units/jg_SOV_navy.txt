@@ -1,0 +1,35 @@
+units = {
+    fleet = {
+        name = "Главный флот"
+        naval_base = 3151
+        task_force = {
+            name = "Линейная эскадра"
+            location = 3151
+            ship = { name = "Линкор 1" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = SOV version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 2" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = SOV version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 3" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = SOV version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 4" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = SOV version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 5" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = SOV version_name = "Линкор 1909" } } }
+            ship = { name = "Эсминец 1" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 2" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 3" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 4" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 5" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 6" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 7" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 8" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 9" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 10" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 11" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 12" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 13" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 14" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 15" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 16" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 17" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 18" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 19" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 20" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = SOV version_name = "Эсминец 1909" } } }
+        }
+    }
+}

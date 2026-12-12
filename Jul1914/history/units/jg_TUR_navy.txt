@@ -1,0 +1,15 @@
+units = {
+    fleet = {
+        name = "Главный флот"
+        naval_base = 9833
+        task_force = {
+            name = "Линейная эскадра"
+            location = 9833
+            ship = { name = "Линкор 1" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = TUR version_name = "Линкор 1909" } } }
+            ship = { name = "Эсминец 1" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 2" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 3" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 4" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = TUR version_name = "Эсминец 1909" } } }
+        }
+    }
+}

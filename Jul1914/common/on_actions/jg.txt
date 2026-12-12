@@ -1,0 +1,41 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            if = {
+                limit = { has_start_date < 1912.1.1 }
+                jg_deploy_1910 = yes
+            }
+            else = { jg_deploy_1914 = yes }
+            every_country = {
+                limit = { exists = yes }
+                set_variable = { jg_reserve = 0 }
+                set_country_flag = jg_active
+                jg_social = yes
+                if = { limit = { is_ai = no } country_event = { id = july.2 days = 1 } }
+            }
+        }
+    }
+    on_monthly = {
+        effect = {
+            if = {
+                limit = { has_war = yes has_stability > 0.20 }
+                add_stability = -0.005
+            }
+            else_if = {
+                limit = { has_war = no has_stability < 0.70 }
+                add_stability = 0.005
+            }
+            if = {
+                limit = { is_ai = yes has_stability < 0.35 has_political_power > 49 }
+                add_political_power = -50
+                add_stability = 0.04
+            }
+            jg_social = yes
+        }
+    }
+    on_weekly = {
+        effect = {
+            jg_social = yes
+        }
+    }
+}

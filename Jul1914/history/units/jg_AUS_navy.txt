@@ -1,0 +1,20 @@
+units = {
+    fleet = {
+        name = "Главный флот"
+        naval_base = 6626
+        task_force = {
+            name = "Линейная эскадра"
+            location = 6626
+            ship = { name = "Линкор 1" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = AUS version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 2" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = AUS version_name = "Линкор 1909" } } }
+            ship = { name = "Эсминец 1" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AUS version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 2" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AUS version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 3" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AUS version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 4" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AUS version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 5" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AUS version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 6" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AUS version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 7" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AUS version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 8" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = AUS version_name = "Эсминец 1909" } } }
+        }
+    }
+}

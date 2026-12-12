@@ -1,0 +1,47 @@
+jg_crisis_ready = {
+    country_exists = GER
+    country_exists = AUS
+    country_exists = FRA
+    country_exists = SOV
+    country_exists = ENG
+    country_exists = SER
+    NOT = { has_global_flag = jg_war }
+    AUS = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    GER = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    SER = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    MNT = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    SOV = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    FRA = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    BEL = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+    ENG = { OR = { exists = no AND = { is_in_faction = no is_subject = no has_war = no } } }
+}
+jg_can_relief = {
+    is_ai = no
+    NOT = { has_country_flag = jg_wait_relief }
+    has_political_power > 49
+    has_stability < 0.96
+}
+jg_can_bargain = {
+    is_ai = no
+    NOT = { has_country_flag = jg_wait_bargain }
+    has_political_power > 79
+    has_stability < 0.93 has_war_support > 0.03
+}
+jg_can_levy = {
+    is_ai = no
+    NOT = { has_country_flag = jg_wait_levy }
+    has_stability > 0.40
+}
+jg_can_press = {
+    is_ai = no
+    NOT = { has_country_flag = jg_wait_press }
+    has_political_power > 34
+    has_war_support < 0.95
+}
+jg_stock = {
+    OR = { num_of_nukes > 0 check_variable = { jg_reserve > 0 } }
+}
+jg_enemy_state = {
+    controller = { has_war_with = ROOT }
+    ROOT = { is_ai = no jg_stock = yes }
+}

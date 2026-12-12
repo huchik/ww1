@@ -1,0 +1,192 @@
+jg_outbreak = {
+    set_global_flag = jg_war
+    GER = {
+        if = {
+            limit = { is_in_faction = no }
+            create_faction_from_template = {
+                template = faction_template_defensive_democratic
+                name = jg_central
+                icon = GFX_faction_logo_generic_2
+                color = { 146 90 58 }
+            }
+        }
+        if = {
+            limit = { country_exists = AUS AUS = { is_in_faction = no NOT = { has_war_with = GER } } }
+            add_to_faction = AUS
+        }
+    }
+    FRA = {
+        if = {
+            limit = { is_in_faction = no }
+            create_faction_from_template = {
+                template = faction_template_defensive_democratic
+                name = jg_allies
+                icon = GFX_faction_logo_generic_2
+                color = { 52 96 138 }
+            }
+        }
+        if = {
+            limit = { country_exists = SOV SOV = { is_in_faction = no NOT = { has_war_with = FRA } } }
+            add_to_faction = SOV
+        }
+        if = {
+            limit = { country_exists = ENG ENG = { is_in_faction = no NOT = { has_war_with = FRA } } }
+            add_to_faction = ENG
+        }
+        if = {
+            limit = { country_exists = SER SER = { is_in_faction = no NOT = { has_war_with = FRA } } }
+            add_to_faction = SER
+        }
+        if = {
+            limit = { country_exists = MNT MNT = { is_in_faction = no NOT = { has_war_with = FRA } } }
+            add_to_faction = MNT
+        }
+        if = {
+            limit = { country_exists = BEL BEL = { is_in_faction = no NOT = { has_war_with = FRA } } }
+            add_to_faction = BEL
+        }
+    }
+    if = {
+        limit = { country_exists = AUS country_exists = SER AUS = { NOT = { has_war_with = SER } NOT = { is_in_faction_with = SER } } }
+        AUS = { declare_war_on = { target = SER type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = AUS country_exists = MNT AUS = { NOT = { has_war_with = MNT } NOT = { is_in_faction_with = MNT } } }
+        AUS = { declare_war_on = { target = MNT type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = AUS country_exists = SOV AUS = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
+        AUS = { declare_war_on = { target = SOV type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = AUS country_exists = FRA AUS = { NOT = { has_war_with = FRA } NOT = { is_in_faction_with = FRA } } }
+        AUS = { declare_war_on = { target = FRA type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = AUS country_exists = BEL AUS = { NOT = { has_war_with = BEL } NOT = { is_in_faction_with = BEL } } }
+        AUS = { declare_war_on = { target = BEL type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = AUS country_exists = ENG AUS = { NOT = { has_war_with = ENG } NOT = { is_in_faction_with = ENG } } }
+        AUS = { declare_war_on = { target = ENG type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = GER country_exists = SER GER = { NOT = { has_war_with = SER } NOT = { is_in_faction_with = SER } } }
+        GER = { declare_war_on = { target = SER type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = GER country_exists = MNT GER = { NOT = { has_war_with = MNT } NOT = { is_in_faction_with = MNT } } }
+        GER = { declare_war_on = { target = MNT type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = GER country_exists = SOV GER = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
+        GER = { declare_war_on = { target = SOV type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = GER country_exists = FRA GER = { NOT = { has_war_with = FRA } NOT = { is_in_faction_with = FRA } } }
+        GER = { declare_war_on = { target = FRA type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = GER country_exists = BEL GER = { NOT = { has_war_with = BEL } NOT = { is_in_faction_with = BEL } } }
+        GER = { declare_war_on = { target = BEL type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = GER country_exists = ENG GER = { NOT = { has_war_with = ENG } NOT = { is_in_faction_with = ENG } } }
+        GER = { declare_war_on = { target = ENG type = annex_everything } }
+    }
+    if = {
+        limit = { country_exists = AUS } AUS = { add_war_support = 0.18 add_political_power = 35 }
+    }
+    if = {
+        limit = { country_exists = GER } GER = { add_war_support = 0.18 add_political_power = 35 }
+    }
+    if = {
+        limit = { country_exists = SER } SER = { add_war_support = 0.18 add_political_power = 35 }
+    }
+    if = {
+        limit = { country_exists = MNT } MNT = { add_war_support = 0.18 add_political_power = 35 }
+    }
+    if = {
+        limit = { country_exists = SOV } SOV = { add_war_support = 0.18 add_political_power = 35 }
+    }
+    if = {
+        limit = { country_exists = FRA } FRA = { add_war_support = 0.18 add_political_power = 35 }
+    }
+    if = {
+        limit = { country_exists = BEL } BEL = { add_war_support = 0.18 add_political_power = 35 }
+    }
+    if = {
+        limit = { country_exists = ENG } ENG = { add_war_support = 0.18 add_political_power = 35 }
+    }
+    every_country = { limit = { is_ai = no } country_event = { id = july.1 } }
+}
+jg_social = {
+    if = {
+        limit = { has_stability < 0.35 }
+        if = { limit = { has_idea = jg_sp_high } remove_ideas = jg_sp_high }
+        if = { limit = { NOT = { has_idea = jg_sp_low } } add_ideas = jg_sp_low }
+    }
+    else_if = {
+        limit = { NOT = { has_stability < 0.70 } }
+        if = { limit = { has_idea = jg_sp_low } remove_ideas = jg_sp_low }
+        if = { limit = { NOT = { has_idea = jg_sp_high } } add_ideas = jg_sp_high }
+    }
+    else = {
+        if = { limit = { has_idea = jg_sp_low } remove_ideas = jg_sp_low }
+        if = { limit = { has_idea = jg_sp_high } remove_ideas = jg_sp_high }
+    }
+}
+jg_do_relief = {
+    if = {
+        limit = { jg_can_relief = yes }
+        add_political_power = -50
+        add_stability = 0.04
+        set_country_flag = { flag = jg_wait_relief days = 60 }
+        jg_social = yes
+    }
+}
+jg_do_bargain = {
+    if = {
+        limit = { jg_can_bargain = yes }
+        add_political_power = -80
+        add_stability = 0.07 add_war_support = -0.03
+        set_country_flag = { flag = jg_wait_bargain days = 90 }
+        jg_social = yes
+    }
+}
+jg_do_levy = {
+    if = {
+        limit = { jg_can_levy = yes }
+        add_political_power = 60 add_stability = -0.05
+        set_country_flag = { flag = jg_wait_levy days = 90 }
+        jg_social = yes
+    }
+}
+jg_do_press = {
+    if = {
+        limit = { jg_can_press = yes }
+        add_political_power = -35
+        add_war_support = 0.05
+        set_country_flag = { flag = jg_wait_press days = 45 }
+        jg_social = yes
+    }
+}
+jg_gift = {
+    set_temp_variable = { jg_prior = num_of_nukes }
+    add_nuclear_bombs = 1
+    if = {
+        limit = { NOT = { check_variable = { num_of_nukes > jg_prior } } }
+        add_to_variable = { jg_reserve = 1 }
+    }
+}
+jg_fire = {
+    if = {
+        limit = { jg_enemy_state = yes }
+        if = {
+            limit = { ROOT = { check_variable = { jg_reserve > 0 } } }
+            jg_impact = { SPEND = no }
+            ROOT = { subtract_from_variable = { jg_reserve = 1 } }
+        }
+        else = { jg_impact = { SPEND = yes } }
+    }
+}

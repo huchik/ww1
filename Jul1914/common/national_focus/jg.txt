@@ -1,0 +1,16 @@
+focus_tree = {
+    id = jg_no_focus
+    default = yes
+    country = { factor = 1 }
+    focus = {
+        id = jg_empty
+        icon = GFX_goal_generic_political_pressure
+        x = 0
+        y = 0
+        cost = 1
+        allow_branch = { always = no }
+        available = { always = no }
+        ai_will_do = { factor = 0 }
+        completion_reward = { }
+    }
+}

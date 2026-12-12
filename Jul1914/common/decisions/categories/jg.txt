@@ -1,0 +1,10 @@
+jg_council = {
+    icon = jg
+    priority = 100
+    visible = { is_ai = no  }
+}
+jg_foreign = {
+    icon = jg
+    priority = 100
+    visible = { is_ai = no has_country_flag = jg_free }
+}

@@ -1,0 +1,24 @@
+capital = 37
+if = {
+    limit = { has_start_date < 1912.1.1 }
+    recruit_character = jg_DEN_chief
+    set_popularities = { democratic = 72 neutrality = 24 communism = 4 }
+    set_politics = { ruling_party = democratic elections_allowed = no }
+    set_party_name = { ideology = democratic name = jg_DEN_1910_party long_name = jg_DEN_1910_party }
+    add_ideas = jg_sp_dem
+}
+if = {
+    limit = { has_start_date > 1912.1.1 }
+    recruit_character = jg_DEN_chief_late
+    set_popularities = { democratic = 72 neutrality = 24 communism = 4 }
+    set_politics = { ruling_party = democratic elections_allowed = no }
+    set_party_name = { ideology = democratic name = jg_DEN_1914_party long_name = jg_DEN_1914_party }
+    add_ideas = jg_sp_dem
+}
+set_stability = 0.76
+set_war_support = 0.34
+set_political_power = 100
+set_research_slots = 2
+add_ideas = limited_conscription
+set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
+oob = "jg_DEN"

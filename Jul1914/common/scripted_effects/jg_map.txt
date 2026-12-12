@@ -1,0 +1,536 @@
+jg_map_1910 = {
+    9 = { add_core_of = AUS transfer_state_to = AUS }
+    10 = { add_core_of = SOV transfer_state_to = SOV }
+    11 = { add_core_of = SOV transfer_state_to = SOV }
+    12 = { add_core_of = SOV transfer_state_to = SOV }
+    13 = { add_core_of = SOV transfer_state_to = SOV }
+    28 = { add_core_of = GER transfer_state_to = GER }
+    39 = { add_core_of = AUS transfer_state_to = AUS }
+    43 = { add_core_of = AUS transfer_state_to = AUS }
+    44 = { add_core_of = TUR transfer_state_to = TUR }
+    45 = { add_core_of = AUS transfer_state_to = AUS }
+    69 = { add_core_of = AUS transfer_state_to = AUS }
+    70 = { add_core_of = AUS transfer_state_to = AUS }
+    71 = { add_core_of = AUS transfer_state_to = AUS }
+    72 = { add_core_of = AUS transfer_state_to = AUS }
+    73 = { add_core_of = AUS transfer_state_to = AUS }
+    74 = { add_core_of = AUS transfer_state_to = AUS }
+    75 = { add_core_of = AUS transfer_state_to = AUS }
+    76 = { add_core_of = AUS transfer_state_to = AUS }
+    77 = { add_core_of = BUL transfer_state_to = BUL }
+    78 = { add_core_of = SOV transfer_state_to = SOV }
+    80 = { add_core_of = AUS transfer_state_to = AUS }
+    82 = { add_core_of = AUS transfer_state_to = AUS }
+    83 = { add_core_of = AUS transfer_state_to = AUS }
+    84 = { add_core_of = AUS transfer_state_to = AUS }
+    85 = { add_core_of = GER transfer_state_to = GER }
+    86 = { add_core_of = GER transfer_state_to = GER }
+    87 = { add_core_of = SOV transfer_state_to = SOV }
+    88 = { add_core_of = AUS transfer_state_to = AUS }
+    89 = { add_core_of = AUS transfer_state_to = AUS }
+    90 = { add_core_of = SOV transfer_state_to = SOV }
+    91 = { add_core_of = AUS transfer_state_to = AUS }
+    92 = { add_core_of = SOV transfer_state_to = SOV }
+    93 = { add_core_of = SOV transfer_state_to = SOV }
+    94 = { add_core_of = SOV transfer_state_to = SOV }
+    95 = { add_core_of = SOV transfer_state_to = SOV }
+    96 = { add_core_of = SOV transfer_state_to = SOV }
+    97 = { add_core_of = SOV transfer_state_to = SOV }
+    98 = { add_core_of = SOV transfer_state_to = SOV }
+    100 = { transfer_state_to = DEN }
+    102 = { add_core_of = AUS transfer_state_to = AUS }
+    103 = { add_core_of = AUS transfer_state_to = AUS }
+    104 = { add_core_of = AUS transfer_state_to = AUS }
+    105 = { add_core_of = MNT transfer_state_to = MNT }
+    106 = { add_core_of = TUR transfer_state_to = TUR }
+    107 = { add_core_of = SER transfer_state_to = SER }
+    108 = { add_core_of = SER transfer_state_to = SER }
+    109 = { add_core_of = AUS transfer_state_to = AUS }
+    111 = { add_core_of = SOV transfer_state_to = SOV }
+    113 = { add_core_of = ENG transfer_state_to = ENG }
+    134 = { add_core_of = ENG transfer_state_to = ENG }
+    135 = { add_core_of = ENG transfer_state_to = ENG }
+    145 = { add_core_of = SOV transfer_state_to = SOV }
+    146 = { add_core_of = SOV transfer_state_to = SOV }
+    147 = { add_core_of = SOV transfer_state_to = SOV }
+    148 = { add_core_of = SOV transfer_state_to = SOV }
+    149 = { add_core_of = SOV transfer_state_to = SOV }
+    150 = { add_core_of = SOV transfer_state_to = SOV }
+    154 = { add_core_of = AUS transfer_state_to = AUS }
+    155 = { add_core_of = AUS transfer_state_to = AUS }
+    163 = { add_core_of = AUS transfer_state_to = AUS }
+    164 = { add_core_of = TUR transfer_state_to = TUR }
+    184 = { add_core_of = TUR transfer_state_to = TUR }
+    185 = { add_core_of = TUR transfer_state_to = TUR }
+    187 = { add_core_of = TUR transfer_state_to = TUR }
+    188 = { add_core_of = GER transfer_state_to = GER }
+    189 = { add_core_of = SOV transfer_state_to = SOV }
+    190 = { add_core_of = SOV transfer_state_to = SOV }
+    191 = { add_core_of = SOV transfer_state_to = SOV }
+    273 = { transfer_state_to = TUR }
+    283 = { add_core_of = CHI transfer_state_to = CHI }
+    287 = { add_core_of = CHI transfer_state_to = CHI }
+    288 = { transfer_state_to = RAJ }
+    291 = { add_core_of = TUR transfer_state_to = TUR }
+    293 = { add_core_of = TUR transfer_state_to = TUR }
+    295 = { transfer_state_to = BEL }
+    322 = { add_core_of = CHI transfer_state_to = CHI }
+    325 = { add_core_of = CHI transfer_state_to = CHI }
+    327 = { transfer_state_to = USA }
+    328 = { add_core_of = CHI transfer_state_to = CHI }
+    329 = { add_core_of = CHI transfer_state_to = CHI }
+    330 = { add_core_of = CHI transfer_state_to = CHI }
+    333 = { transfer_state_to = ENG }
+    334 = { transfer_state_to = HOL }
+    335 = { transfer_state_to = HOL }
+    336 = { transfer_state_to = ENG }
+    448 = { transfer_state_to = TUR }
+    449 = { transfer_state_to = TUR }
+    450 = { transfer_state_to = TUR }
+    451 = { transfer_state_to = TUR }
+    454 = { add_core_of = TUR transfer_state_to = TUR }
+    455 = { add_core_of = TUR transfer_state_to = TUR }
+    461 = { add_core_of = MOR transfer_state_to = MOR }
+    462 = { add_core_of = MOR transfer_state_to = MOR }
+    538 = { transfer_state_to = BEL }
+    541 = { transfer_state_to = GER }
+    546 = { transfer_state_to = GER }
+    553 = { add_core_of = TUR transfer_state_to = TUR }
+    554 = { add_core_of = TUR transfer_state_to = TUR }
+    591 = { add_core_of = CHI transfer_state_to = CHI }
+    592 = { add_core_of = CHI transfer_state_to = CHI }
+    593 = { add_core_of = CHI transfer_state_to = CHI }
+    594 = { add_core_of = CHI transfer_state_to = CHI }
+    597 = { add_core_of = CHI transfer_state_to = CHI }
+    599 = { add_core_of = CHI transfer_state_to = CHI }
+    601 = { add_core_of = CHI transfer_state_to = CHI }
+    604 = { add_core_of = CHI transfer_state_to = CHI }
+    605 = { add_core_of = CHI transfer_state_to = CHI }
+    608 = { add_core_of = CHI transfer_state_to = CHI }
+    609 = { add_core_of = CHI transfer_state_to = CHI }
+    610 = { add_core_of = CHI transfer_state_to = CHI }
+    611 = { add_core_of = CHI transfer_state_to = CHI }
+    612 = { add_core_of = CHI transfer_state_to = CHI }
+    614 = { add_core_of = CHI transfer_state_to = CHI }
+    615 = { add_core_of = CHI transfer_state_to = CHI }
+    616 = { add_core_of = CHI transfer_state_to = CHI }
+    617 = { add_core_of = CHI transfer_state_to = CHI }
+    618 = { add_core_of = CHI transfer_state_to = CHI }
+    619 = { add_core_of = CHI transfer_state_to = CHI }
+    621 = { add_core_of = CHI transfer_state_to = CHI }
+    622 = { add_core_of = CHI transfer_state_to = CHI }
+    623 = { transfer_state_to = USA }
+    624 = { transfer_state_to = USA }
+    625 = { transfer_state_to = USA }
+    626 = { transfer_state_to = USA }
+    627 = { transfer_state_to = USA }
+    628 = { transfer_state_to = USA }
+    633 = { transfer_state_to = GER }
+    640 = { transfer_state_to = RAJ }
+    646 = { transfer_state_to = GER }
+    647 = { transfer_state_to = GER }
+    656 = { transfer_state_to = ENG }
+    661 = { transfer_state_to = TUR }
+    662 = { transfer_state_to = TUR }
+    663 = { transfer_state_to = TUR }
+    664 = { add_core_of = AUS transfer_state_to = AUS }
+    667 = { transfer_state_to = HOL }
+    668 = { transfer_state_to = HOL }
+    669 = { transfer_state_to = HOL }
+    672 = { transfer_state_to = HOL }
+    673 = { transfer_state_to = HOL }
+    675 = { add_core_of = TUR transfer_state_to = TUR }
+    676 = { add_core_of = TUR transfer_state_to = TUR }
+    677 = { add_core_of = TUR transfer_state_to = TUR }
+    679 = { add_core_of = TUR transfer_state_to = TUR }
+    680 = { add_core_of = TUR transfer_state_to = TUR }
+    684 = { transfer_state_to = GER }
+    688 = { transfer_state_to = BOL }
+    714 = { add_core_of = CHI transfer_state_to = CHI }
+    715 = { add_core_of = CHI transfer_state_to = CHI }
+    716 = { add_core_of = CHI transfer_state_to = CHI }
+    717 = { add_core_of = CHI transfer_state_to = CHI }
+    718 = { transfer_state_to = BEL }
+    722 = { add_core_of = SOV transfer_state_to = SOV }
+    725 = { transfer_state_to = GER }
+    726 = { transfer_state_to = GER }
+    731 = { add_core_of = TUR transfer_state_to = TUR }
+    736 = { add_core_of = AUS transfer_state_to = AUS }
+    737 = { transfer_state_to = GER }
+    738 = { transfer_state_to = HOL }
+    743 = { transfer_state_to = GER }
+    744 = { add_core_of = CHI transfer_state_to = CHI }
+    746 = { add_core_of = CHI transfer_state_to = CHI }
+    747 = { add_core_of = CHI transfer_state_to = CHI }
+    751 = { add_core_of = CHI transfer_state_to = CHI }
+    752 = { add_core_of = CHI transfer_state_to = CHI }
+    753 = { add_core_of = CHI transfer_state_to = CHI }
+    754 = { add_core_of = CHI transfer_state_to = CHI }
+    755 = { add_core_of = CHI transfer_state_to = CHI }
+    756 = { add_core_of = CHI transfer_state_to = CHI }
+    757 = { add_core_of = CHI transfer_state_to = CHI }
+    758 = { add_core_of = CHI transfer_state_to = CHI }
+    759 = { add_core_of = CHI transfer_state_to = CHI }
+    760 = { add_core_of = CHI transfer_state_to = CHI }
+    761 = { add_core_of = CHI transfer_state_to = CHI }
+    762 = { add_core_of = GER transfer_state_to = GER }
+    764 = { add_core_of = AUS transfer_state_to = AUS }
+    766 = { add_core_of = SOV transfer_state_to = SOV }
+    768 = { transfer_state_to = GER }
+    769 = { transfer_state_to = GER }
+    773 = { transfer_state_to = GER }
+    777 = { transfer_state_to = GER }
+    783 = { add_core_of = MOR transfer_state_to = MOR }
+    784 = { add_core_of = SOV transfer_state_to = SOV }
+    799 = { add_core_of = TUR transfer_state_to = TUR }
+    802 = { add_core_of = TUR transfer_state_to = TUR }
+    803 = { add_core_of = SER transfer_state_to = SER }
+    804 = { add_core_of = AUS transfer_state_to = AUS }
+    805 = { add_core_of = TUR transfer_state_to = TUR }
+    807 = { add_core_of = GER transfer_state_to = GER }
+    808 = { add_core_of = SOV transfer_state_to = SOV }
+    809 = { add_core_of = SOV transfer_state_to = SOV }
+    810 = { add_core_of = SOV transfer_state_to = SOV }
+    811 = { add_core_of = SOV transfer_state_to = SOV }
+    812 = { add_core_of = SOV transfer_state_to = SOV }
+    813 = { add_core_of = SOV transfer_state_to = SOV }
+    814 = { add_core_of = SOV transfer_state_to = SOV }
+    815 = { add_core_of = SOV transfer_state_to = SOV }
+    817 = { add_core_of = CHI transfer_state_to = CHI }
+    818 = { add_core_of = CHI transfer_state_to = CHI }
+    819 = { add_core_of = CHI transfer_state_to = CHI }
+    820 = { add_core_of = CHI transfer_state_to = CHI }
+    844 = { transfer_state_to = ENG }
+    850 = { add_core_of = AUS transfer_state_to = AUS }
+    852 = { add_core_of = AUS transfer_state_to = AUS }
+    853 = { add_core_of = AUS transfer_state_to = AUS }
+    855 = { add_core_of = TUR transfer_state_to = TUR }
+    856 = { add_core_of = TUR transfer_state_to = TUR }
+    859 = { add_core_of = TUR transfer_state_to = TUR }
+    888 = { transfer_state_to = BEL }
+    889 = { transfer_state_to = BEL }
+    890 = { transfer_state_to = BEL }
+    893 = { transfer_state_to = GER }
+    894 = { transfer_state_to = GER }
+    895 = { transfer_state_to = GER }
+    912 = { add_core_of = GER transfer_state_to = GER }
+    926 = { add_core_of = SOV transfer_state_to = SOV }
+    927 = { add_core_of = SOV transfer_state_to = SOV }
+    928 = { add_core_of = SOV transfer_state_to = SOV }
+    929 = { add_core_of = SOV transfer_state_to = SOV }
+    930 = { add_core_of = SOV transfer_state_to = SOV }
+    934 = { add_core_of = TUR transfer_state_to = TUR }
+    970 = { add_core_of = TUR transfer_state_to = TUR }
+    972 = { add_core_of = AUS transfer_state_to = AUS }
+    973 = { add_core_of = AUS transfer_state_to = AUS }
+    974 = { add_core_of = AUS transfer_state_to = AUS }
+    979 = { transfer_state_to = GER }
+    993 = { transfer_state_to = RAJ }
+    994 = { transfer_state_to = RAJ }
+    995 = { transfer_state_to = RAJ }
+    996 = { transfer_state_to = RAJ }
+    997 = { transfer_state_to = RAJ }
+    998 = { transfer_state_to = RAJ }
+    999 = { transfer_state_to = RAJ }
+    1010 = { add_core_of = TUR transfer_state_to = TUR }
+    1011 = { add_core_of = TUR transfer_state_to = TUR }
+    1022 = { transfer_state_to = HOL }
+    1023 = { transfer_state_to = ENG }
+    1024 = { transfer_state_to = ENG }
+    1025 = { transfer_state_to = USA }
+    1026 = { transfer_state_to = USA }
+    1027 = { transfer_state_to = USA }
+    1032 = { add_core_of = CHI transfer_state_to = CHI }
+    1033 = { add_core_of = CHI transfer_state_to = CHI }
+    1037 = { add_core_of = CHI transfer_state_to = CHI }
+    1038 = { add_core_of = CHI transfer_state_to = CHI }
+    1039 = { add_core_of = CHI transfer_state_to = CHI }
+    1040 = { add_core_of = CHI transfer_state_to = CHI }
+    1041 = { add_core_of = CHI transfer_state_to = CHI }
+    1042 = { add_core_of = CHI transfer_state_to = CHI }
+    1043 = { add_core_of = CHI transfer_state_to = CHI }
+    1044 = { add_core_of = CHI transfer_state_to = CHI }
+    1045 = { add_core_of = CHI transfer_state_to = CHI }
+    1046 = { add_core_of = CHI transfer_state_to = CHI }
+    1047 = { transfer_state_to = HOL }
+    1048 = { transfer_state_to = HOL }
+    1049 = { transfer_state_to = HOL }
+    1050 = { transfer_state_to = HOL }
+    1051 = { transfer_state_to = HOL }
+    1052 = { transfer_state_to = HOL }
+    1053 = { transfer_state_to = HOL }
+    1054 = { transfer_state_to = HOL }
+    1055 = { transfer_state_to = HOL }
+    1056 = { transfer_state_to = HOL }
+    1057 = { transfer_state_to = HOL }
+    1058 = { transfer_state_to = HOL }
+    1059 = { transfer_state_to = ENG }
+    1060 = { transfer_state_to = ENG }
+    1061 = { transfer_state_to = ENG }
+    1062 = { transfer_state_to = ENG }
+    1063 = { transfer_state_to = ENG }
+    1064 = { transfer_state_to = ENG }
+    1070 = { transfer_state_to = GER }
+    42 = { set_demilitarized_zone = no }
+    51 = { set_demilitarized_zone = no }
+    AUS = { set_capital = { state = 4 remember_old_capital = no } }
+    CHI = { set_capital = { state = 608 remember_old_capital = no } }
+    MNT = { set_capital = { state = 105 remember_old_capital = no } }
+    MOR = { set_capital = { state = 461 remember_old_capital = no } }
+    SER = { set_capital = { state = 107 remember_old_capital = no } }
+    SOV = { set_capital = { state = 195 remember_old_capital = no } }
+    TUR = { set_capital = { state = 797 remember_old_capital = no } }
+}
+jg_map_1914 = {
+    9 = { add_core_of = AUS transfer_state_to = AUS }
+    10 = { add_core_of = SOV transfer_state_to = SOV }
+    11 = { add_core_of = SOV transfer_state_to = SOV }
+    12 = { add_core_of = SOV transfer_state_to = SOV }
+    13 = { add_core_of = SOV transfer_state_to = SOV }
+    28 = { add_core_of = GER transfer_state_to = GER }
+    39 = { add_core_of = AUS transfer_state_to = AUS }
+    43 = { add_core_of = AUS transfer_state_to = AUS }
+    45 = { add_core_of = AUS transfer_state_to = AUS }
+    69 = { add_core_of = AUS transfer_state_to = AUS }
+    70 = { add_core_of = AUS transfer_state_to = AUS }
+    71 = { add_core_of = AUS transfer_state_to = AUS }
+    72 = { add_core_of = AUS transfer_state_to = AUS }
+    73 = { add_core_of = AUS transfer_state_to = AUS }
+    74 = { add_core_of = AUS transfer_state_to = AUS }
+    75 = { add_core_of = AUS transfer_state_to = AUS }
+    76 = { add_core_of = AUS transfer_state_to = AUS }
+    78 = { add_core_of = SOV transfer_state_to = SOV }
+    80 = { add_core_of = AUS transfer_state_to = AUS }
+    82 = { add_core_of = AUS transfer_state_to = AUS }
+    83 = { add_core_of = AUS transfer_state_to = AUS }
+    84 = { add_core_of = AUS transfer_state_to = AUS }
+    85 = { add_core_of = GER transfer_state_to = GER }
+    86 = { add_core_of = GER transfer_state_to = GER }
+    87 = { add_core_of = SOV transfer_state_to = SOV }
+    88 = { add_core_of = AUS transfer_state_to = AUS }
+    89 = { add_core_of = AUS transfer_state_to = AUS }
+    90 = { add_core_of = SOV transfer_state_to = SOV }
+    91 = { add_core_of = AUS transfer_state_to = AUS }
+    92 = { add_core_of = SOV transfer_state_to = SOV }
+    93 = { add_core_of = SOV transfer_state_to = SOV }
+    94 = { add_core_of = SOV transfer_state_to = SOV }
+    95 = { add_core_of = SOV transfer_state_to = SOV }
+    96 = { add_core_of = SOV transfer_state_to = SOV }
+    97 = { add_core_of = SOV transfer_state_to = SOV }
+    98 = { add_core_of = SOV transfer_state_to = SOV }
+    100 = { transfer_state_to = DEN }
+    102 = { add_core_of = AUS transfer_state_to = AUS }
+    103 = { add_core_of = AUS transfer_state_to = AUS }
+    104 = { add_core_of = AUS transfer_state_to = AUS }
+    105 = { add_core_of = MNT transfer_state_to = MNT }
+    106 = { add_core_of = SER transfer_state_to = SER }
+    107 = { add_core_of = SER transfer_state_to = SER }
+    108 = { add_core_of = SER transfer_state_to = SER }
+    109 = { add_core_of = AUS transfer_state_to = AUS }
+    111 = { add_core_of = SOV transfer_state_to = SOV }
+    113 = { add_core_of = ENG transfer_state_to = ENG }
+    134 = { add_core_of = ENG transfer_state_to = ENG }
+    135 = { add_core_of = ENG transfer_state_to = ENG }
+    145 = { add_core_of = SOV transfer_state_to = SOV }
+    146 = { add_core_of = SOV transfer_state_to = SOV }
+    147 = { add_core_of = SOV transfer_state_to = SOV }
+    148 = { add_core_of = SOV transfer_state_to = SOV }
+    149 = { add_core_of = SOV transfer_state_to = SOV }
+    150 = { add_core_of = SOV transfer_state_to = SOV }
+    154 = { add_core_of = AUS transfer_state_to = AUS }
+    155 = { add_core_of = AUS transfer_state_to = AUS }
+    163 = { add_core_of = AUS transfer_state_to = AUS }
+    184 = { add_core_of = BUL transfer_state_to = BUL }
+    188 = { add_core_of = GER transfer_state_to = GER }
+    189 = { add_core_of = SOV transfer_state_to = SOV }
+    190 = { add_core_of = SOV transfer_state_to = SOV }
+    191 = { add_core_of = SOV transfer_state_to = SOV }
+    283 = { add_core_of = CHI transfer_state_to = CHI }
+    287 = { add_core_of = CHI transfer_state_to = CHI }
+    288 = { transfer_state_to = RAJ }
+    291 = { add_core_of = TUR transfer_state_to = TUR }
+    293 = { add_core_of = TUR transfer_state_to = TUR }
+    295 = { transfer_state_to = BEL }
+    325 = { add_core_of = CHI transfer_state_to = CHI }
+    327 = { transfer_state_to = USA }
+    328 = { add_core_of = CHI transfer_state_to = CHI }
+    329 = { add_core_of = SOV transfer_state_to = SOV }
+    333 = { transfer_state_to = ENG }
+    334 = { transfer_state_to = HOL }
+    335 = { transfer_state_to = HOL }
+    336 = { transfer_state_to = ENG }
+    454 = { add_core_of = TUR transfer_state_to = TUR }
+    455 = { add_core_of = TUR transfer_state_to = TUR }
+    538 = { transfer_state_to = BEL }
+    541 = { transfer_state_to = GER }
+    546 = { transfer_state_to = GER }
+    553 = { add_core_of = TUR transfer_state_to = TUR }
+    554 = { add_core_of = TUR transfer_state_to = TUR }
+    591 = { add_core_of = CHI transfer_state_to = CHI }
+    592 = { add_core_of = CHI transfer_state_to = CHI }
+    593 = { add_core_of = CHI transfer_state_to = CHI }
+    594 = { add_core_of = CHI transfer_state_to = CHI }
+    597 = { add_core_of = CHI transfer_state_to = CHI }
+    599 = { add_core_of = CHI transfer_state_to = CHI }
+    604 = { add_core_of = CHI transfer_state_to = CHI }
+    605 = { add_core_of = CHI transfer_state_to = CHI }
+    608 = { add_core_of = CHI transfer_state_to = CHI }
+    609 = { add_core_of = CHI transfer_state_to = CHI }
+    610 = { add_core_of = CHI transfer_state_to = CHI }
+    611 = { add_core_of = CHI transfer_state_to = CHI }
+    612 = { add_core_of = CHI transfer_state_to = CHI }
+    614 = { add_core_of = CHI transfer_state_to = CHI }
+    615 = { add_core_of = CHI transfer_state_to = CHI }
+    616 = { add_core_of = CHI transfer_state_to = CHI }
+    617 = { add_core_of = CHI transfer_state_to = CHI }
+    618 = { add_core_of = CHI transfer_state_to = CHI }
+    619 = { add_core_of = CHI transfer_state_to = CHI }
+    621 = { add_core_of = CHI transfer_state_to = CHI }
+    622 = { add_core_of = CHI transfer_state_to = CHI }
+    623 = { transfer_state_to = USA }
+    624 = { transfer_state_to = USA }
+    625 = { transfer_state_to = USA }
+    626 = { transfer_state_to = USA }
+    627 = { transfer_state_to = USA }
+    628 = { transfer_state_to = USA }
+    633 = { transfer_state_to = GER }
+    640 = { transfer_state_to = RAJ }
+    646 = { transfer_state_to = GER }
+    647 = { transfer_state_to = GER }
+    656 = { transfer_state_to = ENG }
+    664 = { add_core_of = AUS transfer_state_to = AUS }
+    667 = { transfer_state_to = HOL }
+    668 = { transfer_state_to = HOL }
+    669 = { transfer_state_to = HOL }
+    672 = { transfer_state_to = HOL }
+    673 = { transfer_state_to = HOL }
+    675 = { add_core_of = TUR transfer_state_to = TUR }
+    676 = { add_core_of = TUR transfer_state_to = TUR }
+    677 = { add_core_of = TUR transfer_state_to = TUR }
+    679 = { add_core_of = TUR transfer_state_to = TUR }
+    680 = { add_core_of = TUR transfer_state_to = TUR }
+    684 = { transfer_state_to = GER }
+    688 = { transfer_state_to = BOL }
+    714 = { add_core_of = CHI transfer_state_to = CHI }
+    715 = { add_core_of = CHI transfer_state_to = CHI }
+    716 = { add_core_of = CHI transfer_state_to = CHI }
+    717 = { add_core_of = CHI transfer_state_to = CHI }
+    718 = { transfer_state_to = BEL }
+    722 = { add_core_of = SOV transfer_state_to = SOV }
+    725 = { transfer_state_to = GER }
+    726 = { transfer_state_to = GER }
+    736 = { add_core_of = AUS transfer_state_to = AUS }
+    737 = { transfer_state_to = GER }
+    738 = { transfer_state_to = HOL }
+    743 = { transfer_state_to = GER }
+    744 = { add_core_of = CHI transfer_state_to = CHI }
+    746 = { add_core_of = CHI transfer_state_to = CHI }
+    747 = { add_core_of = CHI transfer_state_to = CHI }
+    751 = { add_core_of = CHI transfer_state_to = CHI }
+    752 = { add_core_of = CHI transfer_state_to = CHI }
+    753 = { add_core_of = CHI transfer_state_to = CHI }
+    754 = { add_core_of = CHI transfer_state_to = CHI }
+    755 = { add_core_of = CHI transfer_state_to = CHI }
+    756 = { add_core_of = CHI transfer_state_to = CHI }
+    759 = { add_core_of = CHI transfer_state_to = CHI }
+    760 = { add_core_of = CHI transfer_state_to = CHI }
+    761 = { add_core_of = CHI transfer_state_to = CHI }
+    762 = { add_core_of = GER transfer_state_to = GER }
+    764 = { add_core_of = AUS transfer_state_to = AUS }
+    766 = { add_core_of = SOV transfer_state_to = SOV }
+    768 = { transfer_state_to = GER }
+    769 = { transfer_state_to = GER }
+    773 = { transfer_state_to = GER }
+    777 = { transfer_state_to = GER }
+    784 = { add_core_of = SOV transfer_state_to = SOV }
+    799 = { add_core_of = TUR transfer_state_to = TUR }
+    802 = { add_core_of = SER transfer_state_to = SER }
+    803 = { add_core_of = SER transfer_state_to = SER }
+    804 = { add_core_of = AUS transfer_state_to = AUS }
+    807 = { add_core_of = GER transfer_state_to = GER }
+    808 = { add_core_of = SOV transfer_state_to = SOV }
+    809 = { add_core_of = SOV transfer_state_to = SOV }
+    810 = { add_core_of = SOV transfer_state_to = SOV }
+    811 = { add_core_of = SOV transfer_state_to = SOV }
+    812 = { add_core_of = SOV transfer_state_to = SOV }
+    813 = { add_core_of = SOV transfer_state_to = SOV }
+    814 = { add_core_of = SOV transfer_state_to = SOV }
+    815 = { add_core_of = SOV transfer_state_to = SOV }
+    844 = { transfer_state_to = ENG }
+    850 = { add_core_of = AUS transfer_state_to = AUS }
+    852 = { add_core_of = AUS transfer_state_to = AUS }
+    853 = { add_core_of = AUS transfer_state_to = AUS }
+    855 = { add_core_of = TUR transfer_state_to = TUR }
+    856 = { add_core_of = TUR transfer_state_to = TUR }
+    888 = { transfer_state_to = BEL }
+    889 = { transfer_state_to = BEL }
+    890 = { transfer_state_to = BEL }
+    893 = { transfer_state_to = GER }
+    894 = { transfer_state_to = GER }
+    895 = { transfer_state_to = GER }
+    912 = { add_core_of = GER transfer_state_to = GER }
+    926 = { add_core_of = SOV transfer_state_to = SOV }
+    927 = { add_core_of = SOV transfer_state_to = SOV }
+    928 = { add_core_of = SOV transfer_state_to = SOV }
+    929 = { add_core_of = SOV transfer_state_to = SOV }
+    930 = { add_core_of = SOV transfer_state_to = SOV }
+    970 = { add_core_of = SER transfer_state_to = SER }
+    972 = { add_core_of = AUS transfer_state_to = AUS }
+    973 = { add_core_of = AUS transfer_state_to = AUS }
+    974 = { add_core_of = AUS transfer_state_to = AUS }
+    979 = { transfer_state_to = GER }
+    993 = { transfer_state_to = RAJ }
+    994 = { transfer_state_to = RAJ }
+    995 = { transfer_state_to = RAJ }
+    996 = { transfer_state_to = RAJ }
+    997 = { transfer_state_to = RAJ }
+    998 = { transfer_state_to = RAJ }
+    999 = { transfer_state_to = RAJ }
+    1010 = { add_core_of = TUR transfer_state_to = TUR }
+    1011 = { add_core_of = TUR transfer_state_to = TUR }
+    1022 = { transfer_state_to = HOL }
+    1023 = { transfer_state_to = ENG }
+    1024 = { transfer_state_to = ENG }
+    1025 = { transfer_state_to = USA }
+    1026 = { transfer_state_to = USA }
+    1027 = { transfer_state_to = USA }
+    1032 = { add_core_of = CHI transfer_state_to = CHI }
+    1033 = { add_core_of = CHI transfer_state_to = CHI }
+    1037 = { add_core_of = CHI transfer_state_to = CHI }
+    1038 = { add_core_of = CHI transfer_state_to = CHI }
+    1039 = { add_core_of = CHI transfer_state_to = CHI }
+    1040 = { add_core_of = CHI transfer_state_to = CHI }
+    1041 = { add_core_of = CHI transfer_state_to = CHI }
+    1042 = { add_core_of = CHI transfer_state_to = CHI }
+    1043 = { add_core_of = CHI transfer_state_to = CHI }
+    1044 = { add_core_of = CHI transfer_state_to = CHI }
+    1045 = { add_core_of = CHI transfer_state_to = CHI }
+    1046 = { add_core_of = CHI transfer_state_to = CHI }
+    1047 = { transfer_state_to = HOL }
+    1048 = { transfer_state_to = HOL }
+    1049 = { transfer_state_to = HOL }
+    1050 = { transfer_state_to = HOL }
+    1051 = { transfer_state_to = HOL }
+    1052 = { transfer_state_to = HOL }
+    1053 = { transfer_state_to = HOL }
+    1054 = { transfer_state_to = HOL }
+    1055 = { transfer_state_to = HOL }
+    1056 = { transfer_state_to = HOL }
+    1057 = { transfer_state_to = HOL }
+    1058 = { transfer_state_to = HOL }
+    1059 = { transfer_state_to = ENG }
+    1060 = { transfer_state_to = ENG }
+    1061 = { transfer_state_to = ENG }
+    1062 = { transfer_state_to = ENG }
+    1063 = { transfer_state_to = ENG }
+    1064 = { transfer_state_to = ENG }
+    1070 = { transfer_state_to = GER }
+    42 = { set_demilitarized_zone = no }
+    51 = { set_demilitarized_zone = no }
+    AUS = { set_capital = { state = 4 remember_old_capital = no } }
+    CHI = { set_capital = { state = 608 remember_old_capital = no } }
+    MNT = { set_capital = { state = 105 remember_old_capital = no } }
+    SER = { set_capital = { state = 107 remember_old_capital = no } }
+    SOV = { set_capital = { state = 195 remember_old_capital = no } }
+    TUR = { set_capital = { state = 797 remember_old_capital = no } }
+}

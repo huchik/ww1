@@ -1,0 +1,95 @@
+units = {
+    fleet = {
+        name = "Главный флот"
+        naval_base = 9458
+        task_force = {
+            name = "Линейная эскадра"
+            location = 9458
+            ship = { name = "Линкор 1" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 2" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 3" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 4" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 5" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 6" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 7" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 8" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 9" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 10" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 11" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 12" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 13" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 14" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 15" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 16" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Линкор 17" definition = battleship equipment = { ship_hull_heavy_1 = { amount = 1 owner = ENG version_name = "Линкор 1909" } } }
+            ship = { name = "Эсминец 1" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 2" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 3" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 4" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 5" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 6" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 7" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 8" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 9" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 10" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 11" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 12" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 13" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 14" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 15" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 16" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 17" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 18" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 19" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 20" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 21" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 22" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 23" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 24" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 25" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 26" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 27" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 28" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 29" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 30" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 31" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 32" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 33" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 34" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 35" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 36" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 37" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 38" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 39" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 40" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 41" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 42" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 43" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 44" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 45" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 46" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 47" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 48" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 49" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 50" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 51" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 52" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 53" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 54" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 55" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 56" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 57" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 58" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 59" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 60" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 61" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 62" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 63" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 64" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 65" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 66" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 67" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+            ship = { name = "Эсминец 68" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = ENG version_name = "Эсминец 1909" } } }
+        }
+    }
+}

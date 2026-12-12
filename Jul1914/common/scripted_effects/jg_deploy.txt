@@ -1,0 +1,957 @@
+jg_deploy_1910 = {
+    908 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AFA count = 1 } }
+    AFA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    267 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AFG count = 3 } }
+    AFG = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    278 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ARG count = 6 } }
+    ARG = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 940 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 18 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 24 }
+    }
+    285 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AST count = 3 } }
+    AST = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    88 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    89 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    91 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    104 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    45 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    764 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    109 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    4 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    43 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 2 } }
+    9 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 2 } }
+    80 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 2 } }
+    153 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 2 } }
+    736 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 2 } }
+    AUS = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 3460 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 46 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 80 }
+    }
+    6 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BEL count = 2 } }
+    34 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BEL count = 2 } }
+    980 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BEL count = 2 } }
+    977 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BEL count = 1 } }
+    BEL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1030 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 19 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 26 }
+    }
+    324 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BHU count = 1 } }
+    BHU = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    302 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BOL count = 2 } }
+    BOL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    500 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BRA count = 3 } }
+    501 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BRA count = 2 } }
+    502 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BRA count = 2 } }
+    BRA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1030 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 19 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 26 }
+    }
+    48 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 3 } }
+    211 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 3 } }
+    212 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 2 } }
+    801 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 2 } }
+    BUL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1300 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 22 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 32 }
+    }
+    276 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CAN count = 3 } }
+    CAN = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    608 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    614 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    597 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    620 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    592 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    1035 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    605 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    618 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 2 } }
+    716 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 2 } }
+    CHI = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2650 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 37 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 62 }
+    }
+    279 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHL count = 4 } }
+    CHL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    306 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = COL count = 3 } }
+    COL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    316 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = COS count = 1 } }
+    COS = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    315 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CUB count = 1 } }
+    CUB = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    37 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = DEN count = 3 } }
+    DEN = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    319 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = DOM count = 1 } }
+    DOM = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    305 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ECU count = 1 } }
+    ECU = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    314 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ELS count = 1 } }
+    ELS = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    126 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    127 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    120 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    125 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    132 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    113 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    907 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    446 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    547 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    ENG = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2110 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 31 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 300 }
+    }
+    271 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ETH count = 6 } }
+    ETH = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 940 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 18 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 24 }
+    }
+    17 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 5 } }
+    18 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 5 } }
+    29 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 5 } }
+    785 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 5 } }
+    16 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 5 } }
+    14 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 5 } }
+    20 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 4 } }
+    21 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 4 } }
+    459 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 4 } }
+    24 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 4 } }
+    FRA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 4540 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 58 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 104 }
+    }
+    51 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 5 } }
+    42 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 5 } }
+    28 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 5 } }
+    5 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 5 } }
+    763 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 5 } }
+    67 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 4 } }
+    86 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 4 } }
+    64 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 4 } }
+    65 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 4 } }
+    58 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 4 } }
+    66 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 4 } }
+    57 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 4 } }
+    GER = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5170 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 65 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 118 }
+    }
+    47 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GRE count = 4 } }
+    186 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GRE count = 3 } }
+    GRE = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1030 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 19 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 26 }
+    }
+    313 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GUA count = 1 } }
+    GUA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    318 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HAI count = 1 } }
+    HAI = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    7 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HOL count = 6 } }
+    HOL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 940 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 18 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 24 }
+    }
+    312 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HON count = 1 } }
+    HON = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    2 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    158 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    159 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    160 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    161 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    162 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    117 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    115 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    ITA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2560 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 36 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 60 }
+    }
+    282 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 4 } }
+    528 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 3 } }
+    531 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 3 } }
+    536 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 3 } }
+    525 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 3 } }
+    745 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 3 } }
+    JAP = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2110 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 31 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 50 }
+    }
+    298 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = LIB count = 1 } }
+    LIB = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    8 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = LUX count = 1 } }
+    LUX = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    277 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = MEX count = 6 } }
+    MEX = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 940 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 18 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 24 }
+    }
+    105 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = MNT count = 2 } }
+    MNT = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    461 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = MOR count = 2 } }
+    MOR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    323 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = NEP count = 2 } }
+    NEP = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    317 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = NIC count = 1 } }
+    NIC = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    110 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = NOR count = 3 } }
+    NOR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    284 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = NZL count = 1 } }
+    NZL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    294 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = OMA count = 1 } }
+    OMA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    304 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = PAN count = 1 } }
+    PAN = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    301 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = PAR count = 1 } }
+    PAR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    266 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = PER count = 4 } }
+    PER = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    112 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = POR count = 4 } }
+    POR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    303 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = PRU count = 3 } }
+    PRU = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    439 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 3 } }
+    429 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 2 } }
+    431 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 2 } }
+    441 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 2 } }
+    640 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 2 } }
+    RAJ = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1390 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 23 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 34 }
+    }
+    46 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROM count = 4 } }
+    79 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROM count = 3 } }
+    81 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROM count = 3 } }
+    ROM = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1300 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 22 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 32 }
+    }
+    275 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SAF count = 2 } }
+    SAF = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    292 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SAU count = 2 } }
+    SAU = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    107 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SER count = 3 } }
+    108 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SER count = 3 } }
+    803 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SER count = 3 } }
+    SER = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1210 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 21 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 30 }
+    }
+    1076 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SIA count = 4 } }
+    SIA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    10 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    87 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    92 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    93 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    97 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    195 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    202 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    206 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    219 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 5 } }
+    192 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 4 } }
+    209 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 4 } }
+    221 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 4 } }
+    231 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 4 } }
+    408 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 4 } }
+    SOV = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 6250 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 77 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 142 }
+    }
+    41 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SPR count = 3 } }
+    165 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SPR count = 3 } }
+    169 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SPR count = 3 } }
+    172 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SPR count = 3 } }
+    SPR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1480 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 24 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 36 }
+    }
+    141 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SWE count = 6 } }
+    SWE = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 940 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 18 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 24 }
+    }
+    3 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SWI count = 7 } }
+    SWI = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1030 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 19 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 26 }
+    }
+    797 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    341 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    49 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    339 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    554 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    291 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    800 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    354 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    106 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    731 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    448 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    44 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 2 } }
+    TUR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2560 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 36 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 60 }
+    }
+    300 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = URG count = 1 } }
+    URG = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    361 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 2 } }
+    358 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 2 } }
+    378 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 2 } }
+    375 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 2 } }
+    395 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 2 } }
+    327 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 2 } }
+    USA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1480 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 24 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 36 }
+    }
+    307 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = VEN count = 2 } }
+    VEN = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+}
+jg_deploy_1914 = {
+    908 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AFA count = 1 } }
+    AFA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    267 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AFG count = 4 } }
+    AFG = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    44 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ALB count = 2 } }
+    ALB = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    278 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ARG count = 8 } }
+    ARG = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1120 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 28 }
+    }
+    285 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AST count = 4 } }
+    AST = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    88 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 4 } }
+    89 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 4 } }
+    91 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 4 } }
+    104 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 4 } }
+    45 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 4 } }
+    764 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 4 } }
+    109 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 4 } }
+    4 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    43 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    9 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    80 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    153 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    736 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = AUS count = 3 } }
+    AUS = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 4540 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 58 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 104 }
+    }
+    6 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BEL count = 3 } }
+    34 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BEL count = 3 } }
+    980 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BEL count = 2 } }
+    977 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BEL count = 2 } }
+    BEL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1300 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 22 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 32 }
+    }
+    324 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BHU count = 1 } }
+    BHU = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    302 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BOL count = 3 } }
+    BOL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    500 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BRA count = 4 } }
+    501 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BRA count = 3 } }
+    502 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BRA count = 3 } }
+    BRA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1300 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 22 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 32 }
+    }
+    48 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 3 } }
+    211 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 3 } }
+    212 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 3 } }
+    801 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 2 } }
+    184 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = BUL count = 2 } }
+    BUL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1570 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 25 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 38 }
+    }
+    276 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CAN count = 4 } }
+    CAN = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    608 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 4 } }
+    614 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 4 } }
+    597 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 4 } }
+    620 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 4 } }
+    592 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 4 } }
+    1035 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 4 } }
+    605 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 4 } }
+    618 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    716 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHI count = 3 } }
+    CHI = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 3460 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 46 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 80 }
+    }
+    279 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CHL count = 5 } }
+    CHL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 850 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 17 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 22 }
+    }
+    306 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = COL count = 4 } }
+    COL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    316 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = COS count = 1 } }
+    COS = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    315 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = CUB count = 2 } }
+    CUB = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    37 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = DEN count = 4 } }
+    DEN = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    319 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = DOM count = 1 } }
+    DOM = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    305 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ECU count = 2 } }
+    ECU = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    314 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ELS count = 1 } }
+    ELS = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    126 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    127 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    120 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    125 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    132 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    113 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    907 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    446 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 3 } }
+    547 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ENG count = 2 } }
+    ENG = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2740 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 38 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 300 }
+    }
+    271 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ETH count = 8 } }
+    ETH = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1120 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 28 }
+    }
+    17 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 7 } }
+    18 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 7 } }
+    29 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 6 } }
+    785 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 6 } }
+    16 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 6 } }
+    14 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 6 } }
+    20 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 6 } }
+    21 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 6 } }
+    459 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 6 } }
+    24 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = FRA count = 6 } }
+    FRA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5980 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 74 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 136 }
+    }
+    51 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    42 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    28 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    5 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    763 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    67 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    86 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    64 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    65 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    58 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    66 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    57 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GER count = 6 } }
+    GER = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 6880 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 84 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 156 }
+    }
+    47 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GRE count = 3 } }
+    186 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GRE count = 3 } }
+    731 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GRE count = 2 } }
+    185 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GRE count = 2 } }
+    GRE = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1300 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 22 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 32 }
+    }
+    313 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = GUA count = 2 } }
+    GUA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    318 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HAI count = 1 } }
+    HAI = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    7 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HOL count = 8 } }
+    HOL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1120 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 28 }
+    }
+    312 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HON count = 1 } }
+    HON = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    2 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 4 } }
+    158 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 4 } }
+    159 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    160 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    161 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    162 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    117 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    115 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    448 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    450 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ITA count = 3 } }
+    ITA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 3280 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 44 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 76 }
+    }
+    282 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 5 } }
+    528 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 5 } }
+    531 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 4 } }
+    536 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 4 } }
+    525 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 4 } }
+    745 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = JAP count = 4 } }
+    JAP = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2740 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 38 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 64 }
+    }
+    298 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = LIB count = 1 } }
+    LIB = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    8 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = LUX count = 1 } }
+    LUX = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    277 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = MEX count = 8 } }
+    MEX = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1120 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 28 }
+    }
+    105 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = MNT count = 3 } }
+    MNT = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    330 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = MON count = 2 } }
+    MON = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    323 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = NEP count = 3 } }
+    NEP = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    317 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = NIC count = 1 } }
+    NIC = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    110 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = NOR count = 4 } }
+    NOR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    284 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = NZL count = 2 } }
+    NZL = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    294 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = OMA count = 1 } }
+    OMA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    304 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = PAN count = 1 } }
+    PAN = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
+    }
+    301 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = PAR count = 2 } }
+    PAR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    266 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = PER count = 6 } }
+    PER = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 940 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 18 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 24 }
+    }
+    112 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = POR count = 6 } }
+    POR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 940 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 18 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 24 }
+    }
+    303 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = PRU count = 4 } }
+    PRU = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 760 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 16 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 20 }
+    }
+    439 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 3 } }
+    429 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 3 } }
+    431 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 3 } }
+    441 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 3 } }
+    640 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = RAJ count = 3 } }
+    RAJ = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1750 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 27 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 42 }
+    }
+    46 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROM count = 5 } }
+    79 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROM count = 5 } }
+    81 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROM count = 4 } }
+    ROM = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1660 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 26 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 40 }
+    }
+    275 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SAF count = 3 } }
+    SAF = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    292 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SAU count = 3 } }
+    SAU = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+    107 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SER count = 3 } }
+    108 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SER count = 3 } }
+    803 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SER count = 2 } }
+    106 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SER count = 2 } }
+    802 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SER count = 2 } }
+    SER = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1480 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 24 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 36 }
+    }
+    1076 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SIA count = 5 } }
+    SIA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 850 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 17 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 22 }
+    }
+    10 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 7 } }
+    87 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 7 } }
+    92 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 7 } }
+    93 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 7 } }
+    97 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    195 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    202 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    206 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    219 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    192 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    209 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    221 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    231 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    408 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SOV count = 6 } }
+    SOV = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 8320 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 100 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 188 }
+    }
+    41 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SPR count = 4 } }
+    165 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SPR count = 4 } }
+    169 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SPR count = 4 } }
+    172 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SPR count = 4 } }
+    SPR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1840 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 28 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 44 }
+    }
+    141 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SWE count = 8 } }
+    SWE = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1120 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 28 }
+    }
+    3 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = SWI count = 9 } }
+    SWI = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1210 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 21 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 30 }
+    }
+    322 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TIB count = 2 } }
+    TIB = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    797 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 4 } }
+    341 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 4 } }
+    49 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 4 } }
+    339 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 4 } }
+    554 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 4 } }
+    291 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 4 } }
+    800 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 4 } }
+    354 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = TUR count = 4 } }
+    TUR = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 3280 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 44 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 76 }
+    }
+    300 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = URG count = 2 } }
+    URG = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 580 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 14 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 16 }
+    }
+    361 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 3 } }
+    358 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 3 } }
+    378 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 3 } }
+    375 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 3 } }
+    395 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 2 } }
+    327 = { create_unit = { division = "division_template = \"Конная бригада\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = USA count = 2 } }
+    USA = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1840 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 28 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 44 }
+    }
+    307 = { create_unit = { division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = VEN count = 3 } }
+    VEN = {
+        add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 670 }
+        add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 }
+        add_equipment_to_stockpile = { type = convoy_1 amount = 18 }
+    }
+}

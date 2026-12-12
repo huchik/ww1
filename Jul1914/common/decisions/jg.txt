@@ -1,0 +1,310 @@
+jg_council = {
+    jg_show = {
+        icon = jg_law
+        visible = { is_ai = no NOT = { has_country_flag = jg_panel } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+
+        complete_effect = {
+            set_country_flag = jg_panel
+        }
+    }
+    jg_hide = {
+        icon = jg_law
+        visible = { is_ai = no has_country_flag = jg_panel }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+
+        complete_effect = {
+            clr_country_flag = jg_panel
+        }
+    }
+    jg_start = {
+        icon = jg_war
+        visible = { is_ai = no NOT = { has_global_flag = jg_war } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = jg_ready_tt jg_crisis_ready = yes } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = { if = { limit = { jg_crisis_ready = yes } jg_outbreak = yes } }
+        }
+    }
+    jg_give_all = {
+        icon = jg_atom
+        visible = { is_ai = no  }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+
+        complete_effect = {
+            hidden_effect = { every_country = { limit = { exists = yes } jg_gift = yes } }
+        }
+    }
+    jg_give = {
+        icon = jg_atom
+        visible = { is_ai = no  }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+
+        complete_effect = {
+            hidden_effect = { jg_gift = yes }
+        }
+    }
+    jg_enable = {
+        icon = jg_war
+        visible = { is_ai = no NOT = { has_country_flag = jg_free } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+
+        complete_effect = {
+            set_country_flag = jg_free
+        }
+    }
+    jg_disable = {
+        icon = jg_war
+        visible = { is_ai = no has_country_flag = jg_free }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+
+        complete_effect = {
+            clr_country_flag = jg_free
+        }
+    }
+    jg_join_TUR = {
+        icon = jg_war
+        visible = { is_ai = no has_global_flag = jg_war GER = { is_faction_leader = yes has_war_with = FRA } TUR = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_war GER = { is_faction_leader = yes has_war_with = FRA } TUR = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+                GER = { add_to_faction = TUR }
+                if = {
+                    limit = { country_exists = TUR country_exists = SER TUR = { NOT = { has_war_with = SER } NOT = { is_in_faction_with = SER } } }
+                    TUR = { declare_war_on = { target = SER type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = TUR country_exists = MNT TUR = { NOT = { has_war_with = MNT } NOT = { is_in_faction_with = MNT } } }
+                    TUR = { declare_war_on = { target = MNT type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = TUR country_exists = SOV TUR = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
+                    TUR = { declare_war_on = { target = SOV type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = TUR country_exists = FRA TUR = { NOT = { has_war_with = FRA } NOT = { is_in_faction_with = FRA } } }
+                    TUR = { declare_war_on = { target = FRA type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = TUR country_exists = BEL TUR = { NOT = { has_war_with = BEL } NOT = { is_in_faction_with = BEL } } }
+                    TUR = { declare_war_on = { target = BEL type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = TUR country_exists = ENG TUR = { NOT = { has_war_with = ENG } NOT = { is_in_faction_with = ENG } } }
+                    TUR = { declare_war_on = { target = ENG type = annex_everything } }
+                }
+            }
+        }
+
+        }
+    }
+    jg_join_BUL = {
+        icon = jg_war
+        visible = { is_ai = no has_global_flag = jg_war GER = { is_faction_leader = yes has_war_with = FRA } BUL = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_war GER = { is_faction_leader = yes has_war_with = FRA } BUL = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+                GER = { add_to_faction = BUL }
+                if = {
+                    limit = { country_exists = BUL country_exists = SER BUL = { NOT = { has_war_with = SER } NOT = { is_in_faction_with = SER } } }
+                    BUL = { declare_war_on = { target = SER type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = BUL country_exists = MNT BUL = { NOT = { has_war_with = MNT } NOT = { is_in_faction_with = MNT } } }
+                    BUL = { declare_war_on = { target = MNT type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = BUL country_exists = SOV BUL = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
+                    BUL = { declare_war_on = { target = SOV type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = BUL country_exists = FRA BUL = { NOT = { has_war_with = FRA } NOT = { is_in_faction_with = FRA } } }
+                    BUL = { declare_war_on = { target = FRA type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = BUL country_exists = BEL BUL = { NOT = { has_war_with = BEL } NOT = { is_in_faction_with = BEL } } }
+                    BUL = { declare_war_on = { target = BEL type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = BUL country_exists = ENG BUL = { NOT = { has_war_with = ENG } NOT = { is_in_faction_with = ENG } } }
+                    BUL = { declare_war_on = { target = ENG type = annex_everything } }
+                }
+            }
+        }
+
+        }
+    }
+    jg_join_ITA = {
+        icon = jg_war
+        visible = { is_ai = no has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } ITA = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } ITA = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+                FRA = { add_to_faction = ITA }
+                if = {
+                    limit = { country_exists = ITA country_exists = AUS ITA = { NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
+                    ITA = { declare_war_on = { target = AUS type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = ITA country_exists = GER ITA = { NOT = { has_war_with = GER } NOT = { is_in_faction_with = GER } } }
+                    ITA = { declare_war_on = { target = GER type = annex_everything } }
+                }
+            }
+        }
+
+        }
+    }
+    jg_join_JAP = {
+        icon = jg_war
+        visible = { is_ai = no has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } JAP = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } JAP = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+                FRA = { add_to_faction = JAP }
+                if = {
+                    limit = { country_exists = JAP country_exists = AUS JAP = { NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
+                    JAP = { declare_war_on = { target = AUS type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = JAP country_exists = GER JAP = { NOT = { has_war_with = GER } NOT = { is_in_faction_with = GER } } }
+                    JAP = { declare_war_on = { target = GER type = annex_everything } }
+                }
+            }
+        }
+
+        }
+    }
+    jg_join_USA = {
+        icon = jg_war
+        visible = { is_ai = no has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } USA = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } USA = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+                FRA = { add_to_faction = USA }
+                if = {
+                    limit = { country_exists = USA country_exists = AUS USA = { NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
+                    USA = { declare_war_on = { target = AUS type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = USA country_exists = GER USA = { NOT = { has_war_with = GER } NOT = { is_in_faction_with = GER } } }
+                    USA = { declare_war_on = { target = GER type = annex_everything } }
+                }
+            }
+        }
+
+        }
+    }
+    jg_join_ROM = {
+        icon = jg_war
+        visible = { is_ai = no has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } ROM = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } ROM = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+                FRA = { add_to_faction = ROM }
+                if = {
+                    limit = { country_exists = ROM country_exists = AUS ROM = { NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
+                    ROM = { declare_war_on = { target = AUS type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = ROM country_exists = GER ROM = { NOT = { has_war_with = GER } NOT = { is_in_faction_with = GER } } }
+                    ROM = { declare_war_on = { target = GER type = annex_everything } }
+                }
+            }
+        }
+
+        }
+    }
+    jg_join_GRE = {
+        icon = jg_war
+        visible = { is_ai = no has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } GRE = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_war FRA = { is_faction_leader = yes has_war_with = GER } GRE = { exists = yes is_subject = no is_in_faction = no has_war = no OR = { is_ai = yes tag = ROOT } } }
+                FRA = { add_to_faction = GRE }
+                if = {
+                    limit = { country_exists = GRE country_exists = AUS GRE = { NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
+                    GRE = { declare_war_on = { target = AUS type = annex_everything } }
+                }
+                if = {
+                    limit = { country_exists = GRE country_exists = GER GRE = { NOT = { has_war_with = GER } NOT = { is_in_faction_with = GER } } }
+                    GRE = { declare_war_on = { target = GER type = annex_everything } }
+                }
+            }
+        }
+
+        }
+    }
+}
+jg_foreign = {
+    jg_declare = {
+        icon = jg_war
+        visible = { is_ai = no has_country_flag = jg_free }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        target_root_trigger = { is_ai = no has_country_flag = jg_free }
+        target_trigger = {
+            FROM = {
+                exists = yes
+                NOT = { tag = ROOT }
+                NOT = { is_in_faction_with = ROOT }
+                NOT = { has_war_with = ROOT }
+                NOT = { is_subject_of = ROOT }
+            }
+            NOT = { is_subject_of = FROM }
+        }
+        war_with_target_on_complete = yes
+        complete_effect = {
+            declare_war_on = { target = FROM type = annex_everything }
+        }
+    }
+}

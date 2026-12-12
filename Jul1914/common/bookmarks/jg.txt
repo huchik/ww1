@@ -1,0 +1,97 @@
+bookmarks = {
+    bookmark = {
+        name = jg_date_1910
+        desc = jg_date_1910_desc
+        date = 1910.1.1.12
+        picture = GFX_jg_1910
+        default_country = SOV
+        GER = {
+            history = jg_story_GER_1910
+            ideology = neutrality
+            ideas = { jg_sp_GER }
+        }
+        AUS = {
+            history = jg_story_AUS_1910
+            ideology = neutrality
+            ideas = { jg_sp_AUS }
+        }
+        SOV = {
+            history = jg_story_SOV_1910
+            ideology = neutrality
+            ideas = { jg_sp_SOV }
+        }
+        FRA = {
+            history = jg_story_FRA_1910
+            ideology = democratic
+            ideas = { jg_sp_FRA }
+        }
+        ENG = {
+            history = jg_story_ENG_1910
+            ideology = democratic
+            ideas = { jg_sp_ENG }
+        }
+        TUR = {
+            history = jg_story_TUR_1910
+            ideology = neutrality
+            ideas = { jg_sp_TUR }
+        }
+        ITA = {
+            history = jg_story_ITA_1910
+            ideology = neutrality
+            ideas = { jg_sp_ITA }
+        }
+        "---" = { history = jg_others }
+        effect = {
+            randomize_weather = 1910
+            jg_map_1910 = yes
+        }
+    }
+    bookmark = {
+        name = jg_date_1914
+        desc = jg_date_1914_desc
+        date = 1914.7.27.12
+        picture = GFX_jg_1914
+        default_country = SOV
+        default = yes
+        GER = {
+            history = jg_story_GER_1914
+            ideology = neutrality
+            ideas = { jg_sp_GER }
+        }
+        AUS = {
+            history = jg_story_AUS_1914
+            ideology = neutrality
+            ideas = { jg_sp_AUS }
+        }
+        SOV = {
+            history = jg_story_SOV_1914
+            ideology = neutrality
+            ideas = { jg_sp_SOV }
+        }
+        FRA = {
+            history = jg_story_FRA_1914
+            ideology = democratic
+            ideas = { jg_sp_FRA }
+        }
+        ENG = {
+            history = jg_story_ENG_1914
+            ideology = democratic
+            ideas = { jg_sp_ENG }
+        }
+        TUR = {
+            history = jg_story_TUR_1914
+            ideology = neutrality
+            ideas = { jg_sp_TUR }
+        }
+        ITA = {
+            history = jg_story_ITA_1914
+            ideology = neutrality
+            ideas = { jg_sp_ITA }
+        }
+        "---" = { history = jg_others }
+        effect = {
+            randomize_weather = 1914
+            jg_map_1914 = yes
+        }
+    }
+}

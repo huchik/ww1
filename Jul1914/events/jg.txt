@@ -1,0 +1,15 @@
+add_namespace = july
+country_event = {
+    id = july.1
+    title = july.1.t
+    desc = july.1.d
+    is_triggered_only = yes
+    option = { name = july.1.a }
+}
+country_event = {
+    id = july.2
+    title = july.2.t
+    desc = july.2.d
+    is_triggered_only = yes
+    option = { name = july.2.a }
+}

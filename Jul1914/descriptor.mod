@@ -1,0 +1,18 @@
+version="0.9.0"
+tags={
+ "Alternative History"
+ "Historical"
+ "Gameplay"
+}
+name="July 1914 | 1910 & 1914 RU"
+supported_version="1.20.*"
+replace_path="common/bookmarks"
+replace_path="common/national_focus"
+replace_path="common/continuous_focus"
+replace_path="history/countries"
+replace_path="history/diplomacy"
+replace_path="common/on_actions"
+replace_path="common/decisions"
+replace_path="common/decisions/categories"
+replace_path="common/ai_strategy_plans"
+replace_path="events"

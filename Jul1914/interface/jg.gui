@@ -1,0 +1,271 @@
+guiTypes = {
+    containerWindowType = {
+        name = "jg_cabinet"
+        orientation = center
+        position = { x = -275 y = -273 }
+        size = { width = 550 height = 580 }
+        iconType = { name = "jg_bg" orientation = upper_left position = { x = 0 y = 0 } spriteType = "GFX_jg_paper" }
+        instantTextBoxType = {
+            name = "jg_title"
+            orientation = upper_left
+            position = { x = 20 y = 22 }
+            font = "hoi_24header"
+            text = "jg_title"
+            maxWidth = 510
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_x"
+            orientation = upper_left
+            position = { x = 498 y = 15 }
+            spriteType = "GFX_jg_x"
+            buttonText = "jg_cross"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_hide"
+        }
+        instantTextBoxType = {
+            name = "jg_country"
+            orientation = upper_left
+            position = { x = 14 y = 58 }
+            font = "hoi_18mbs"
+            text = "jg_country"
+            maxWidth = 522
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_values"
+            orientation = upper_left
+            position = { x = 10 y = 97 }
+            font = "hoi_18mbs"
+            text = "jg_values"
+            maxWidth = 530
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_tier_low"
+            orientation = upper_left
+            position = { x = 14 y = 130 }
+            font = "hoi_16mbs"
+            text = "jg_tier_low"
+            maxWidth = 522
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_tier_mid"
+            orientation = upper_left
+            position = { x = 14 y = 130 }
+            font = "hoi_16mbs"
+            text = "jg_tier_mid"
+            maxWidth = 522
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_tier_high"
+            orientation = upper_left
+            position = { x = 14 y = 130 }
+            font = "hoi_16mbs"
+            text = "jg_tier_high"
+            maxWidth = 522
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_month"
+            orientation = upper_left
+            position = { x = 18 y = 162 }
+            font = "hoi_16mbs"
+            text = "jg_month"
+            maxWidth = 514
+            maxHeight = 52
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_btn_relief"
+            orientation = upper_left
+            position = { x = 24 y = 222 }
+            spriteType = "GFX_jg_action"
+            buttonText = "jg_relief"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_relief"
+        }
+        instantTextBoxType = {
+            name = "jg_relief_info"
+            orientation = upper_left
+            position = { x = 18 y = 259 }
+            font = "hoi_16mbs"
+            text = "jg_relief_info"
+            maxWidth = 514
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_days_relief"
+            orientation = upper_left
+            position = { x = 371 y = 231 }
+            font = "hoi_16mbs"
+            text = "jg_days_relief"
+            maxWidth = 150
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_btn_bargain"
+            orientation = upper_left
+            position = { x = 24 y = 291 }
+            spriteType = "GFX_jg_action"
+            buttonText = "jg_bargain"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_bargain"
+        }
+        instantTextBoxType = {
+            name = "jg_bargain_info"
+            orientation = upper_left
+            position = { x = 18 y = 328 }
+            font = "hoi_16mbs"
+            text = "jg_bargain_info"
+            maxWidth = 514
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_days_bargain"
+            orientation = upper_left
+            position = { x = 371 y = 300 }
+            font = "hoi_16mbs"
+            text = "jg_days_bargain"
+            maxWidth = 150
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_btn_levy"
+            orientation = upper_left
+            position = { x = 24 y = 360 }
+            spriteType = "GFX_jg_action"
+            buttonText = "jg_levy"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_levy"
+        }
+        instantTextBoxType = {
+            name = "jg_levy_info"
+            orientation = upper_left
+            position = { x = 18 y = 397 }
+            font = "hoi_16mbs"
+            text = "jg_levy_info"
+            maxWidth = 514
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_days_levy"
+            orientation = upper_left
+            position = { x = 371 y = 369 }
+            font = "hoi_16mbs"
+            text = "jg_days_levy"
+            maxWidth = 150
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_btn_press"
+            orientation = upper_left
+            position = { x = 24 y = 429 }
+            spriteType = "GFX_jg_action"
+            buttonText = "jg_press"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_press"
+        }
+        instantTextBoxType = {
+            name = "jg_press_info"
+            orientation = upper_left
+            position = { x = 18 y = 466 }
+            font = "hoi_16mbs"
+            text = "jg_press_info"
+            maxWidth = 514
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_days_press"
+            orientation = upper_left
+            position = { x = 371 y = 438 }
+            font = "hoi_16mbs"
+            text = "jg_days_press"
+            maxWidth = 150
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_stock_text"
+            orientation = upper_left
+            position = { x = 14 y = 507 }
+            font = "hoi_18mbs"
+            text = "jg_stock_text"
+            maxWidth = 522
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_advice"
+            orientation = upper_left
+            position = { x = 12 y = 540 }
+            font = "hoi_16mbs"
+            text = "jg_advice"
+            maxWidth = 526
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+    }
+    containerWindowType = {
+        name = "jg_open"
+        orientation = upper_left
+        position = { x = 12 y = 115 }
+        size = { width = 137 height = 32 }
+        buttonType = {
+            name = "jg_toggle"
+            orientation = upper_left
+            position = { x = 0 y = 0 }
+            spriteType = "GFX_jg_tab"
+            buttonText = "jg_tab"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_show_desc"
+        }
+    }
+    containerWindowType = {
+        name = "jg_map_action"
+        orientation = center_up
+        position = { x = -134 y = 116 }
+        size = { width = 268 height = 38 }
+        buttonType = {
+            name = "jg_drop"
+            orientation = upper_left
+            position = { x = 0 y = 0 }
+            spriteType = "GFX_jg_drop"
+            buttonText = "jg_bomb"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_bomb_tip"
+        }
+    }
+}

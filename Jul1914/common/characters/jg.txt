@@ -1,0 +1,504 @@
+characters = {
+    jg_GER_chief = {
+        name = jg_GER_chief
+        portraits = { civilian = { large = GFX_jg_GER_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_AUS_chief = {
+        name = jg_AUS_chief
+        portraits = { civilian = { large = GFX_jg_AUS_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_SOV_chief = {
+        name = jg_SOV_chief
+        portraits = { civilian = { large = GFX_jg_SOV_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_ENG_chief = {
+        name = jg_ENG_chief
+        portraits = { civilian = { large = GFX_jg_ENG_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_ENG_chief_late = {
+        name = jg_ENG_chief_late
+        portraits = { civilian = { large = GFX_jg_ENG_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_FRA_chief = {
+        name = jg_FRA_chief
+        portraits = { civilian = { large = GFX_jg_FRA_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_FRA_chief_late = {
+        name = jg_FRA_chief_late
+        portraits = { civilian = { large = GFX_jg_FRA_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_ITA_chief = {
+        name = jg_ITA_chief
+        portraits = { civilian = { large = GFX_jg_ITA_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_TUR_chief = {
+        name = jg_TUR_chief
+        portraits = { civilian = { large = GFX_jg_TUR_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_SER_chief = {
+        name = jg_SER_chief
+        portraits = { civilian = { large = GFX_jg_SER_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_MNT_chief = {
+        name = jg_MNT_chief
+        portraits = { civilian = { large = GFX_jg_MNT_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_BEL_chief = {
+        name = jg_BEL_chief
+        portraits = { civilian = { large = GFX_jg_BEL_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_BUL_chief = {
+        name = jg_BUL_chief
+        portraits = { civilian = { large = GFX_jg_BUL_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_ROM_chief = {
+        name = jg_ROM_chief
+        portraits = { civilian = { large = GFX_jg_ROM_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_GRE_chief = {
+        name = jg_GRE_chief
+        portraits = { civilian = { large = GFX_jg_GRE_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_GRE_chief_late = {
+        name = jg_GRE_chief_late
+        portraits = { civilian = { large = GFX_jg_GRE_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_ALB_chief = {
+        name = jg_ALB_chief
+        portraits = { civilian = { large = GFX_jg_ALB_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_HOL_chief = {
+        name = jg_HOL_chief
+        gender = female
+        portraits = { civilian = { large = GFX_jg_HOL_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_LUX_chief = {
+        name = jg_LUX_chief
+        portraits = { civilian = { large = GFX_jg_LUX_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_LUX_chief_late = {
+        name = jg_LUX_chief_late
+        gender = female
+        portraits = { civilian = { large = GFX_jg_LUX_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_SWI_chief = {
+        name = jg_SWI_chief
+        portraits = { civilian = { large = GFX_jg_SWI_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_SWI_chief_late = {
+        name = jg_SWI_chief_late
+        portraits = { civilian = { large = GFX_jg_SWI_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_SPR_chief = {
+        name = jg_SPR_chief
+        portraits = { civilian = { large = GFX_jg_SPR_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_POR_chief = {
+        name = jg_POR_chief
+        portraits = { civilian = { large = GFX_jg_POR_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_POR_chief_late = {
+        name = jg_POR_chief_late
+        portraits = { civilian = { large = GFX_jg_POR_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_DEN_chief = {
+        name = jg_DEN_chief
+        portraits = { civilian = { large = GFX_jg_DEN_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_DEN_chief_late = {
+        name = jg_DEN_chief_late
+        portraits = { civilian = { large = GFX_jg_DEN_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_NOR_chief = {
+        name = jg_NOR_chief
+        portraits = { civilian = { large = GFX_jg_NOR_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_SWE_chief = {
+        name = jg_SWE_chief
+        portraits = { civilian = { large = GFX_jg_SWE_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_USA_chief = {
+        name = jg_USA_chief
+        portraits = { civilian = { large = GFX_jg_USA_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_USA_chief_late = {
+        name = jg_USA_chief_late
+        portraits = { civilian = { large = GFX_jg_USA_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_JAP_chief = {
+        name = jg_JAP_chief
+        portraits = { civilian = { large = GFX_jg_JAP_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_JAP_chief_late = {
+        name = jg_JAP_chief_late
+        portraits = { civilian = { large = GFX_jg_JAP_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_CHI_chief = {
+        name = jg_CHI_chief
+        portraits = { civilian = { large = GFX_jg_CHI_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_CHI_chief_late = {
+        name = jg_CHI_chief_late
+        portraits = { civilian = { large = GFX_jg_CHI_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_MON_chief = {
+        name = jg_MON_chief
+        portraits = { civilian = { large = GFX_jg_MON_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_TIB_chief = {
+        name = jg_TIB_chief
+        portraits = { civilian = { large = GFX_jg_TIB_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_PER_chief = {
+        name = jg_PER_chief
+        portraits = { civilian = { large = GFX_jg_PER_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_AFG_chief = {
+        name = jg_AFG_chief
+        portraits = { civilian = { large = GFX_jg_AFG_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_NEP_chief = {
+        name = jg_NEP_chief
+        portraits = { civilian = { large = GFX_jg_NEP_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_NEP_chief_late = {
+        name = jg_NEP_chief_late
+        portraits = { civilian = { large = GFX_jg_NEP_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_BHU_chief = {
+        name = jg_BHU_chief
+        portraits = { civilian = { large = GFX_jg_BHU_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_SIA_chief = {
+        name = jg_SIA_chief
+        portraits = { civilian = { large = GFX_jg_SIA_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_SIA_chief_late = {
+        name = jg_SIA_chief_late
+        portraits = { civilian = { large = GFX_jg_SIA_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_SAU_chief = {
+        name = jg_SAU_chief
+        portraits = { civilian = { large = GFX_jg_SAU_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_OMA_chief = {
+        name = jg_OMA_chief
+        portraits = { civilian = { large = GFX_jg_OMA_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_OMA_chief_late = {
+        name = jg_OMA_chief_late
+        portraits = { civilian = { large = GFX_jg_OMA_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_ETH_chief = {
+        name = jg_ETH_chief
+        portraits = { civilian = { large = GFX_jg_ETH_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_ETH_chief_late = {
+        name = jg_ETH_chief_late
+        portraits = { civilian = { large = GFX_jg_ETH_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_AFA_chief = {
+        name = jg_AFA_chief
+        portraits = { civilian = { large = GFX_jg_AFA_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_MOR_chief = {
+        name = jg_MOR_chief
+        portraits = { civilian = { large = GFX_jg_MOR_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_LIB_chief = {
+        name = jg_LIB_chief
+        portraits = { civilian = { large = GFX_jg_LIB_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_LIB_chief_late = {
+        name = jg_LIB_chief_late
+        portraits = { civilian = { large = GFX_jg_LIB_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_CAN_chief = {
+        name = jg_CAN_chief
+        portraits = { civilian = { large = GFX_jg_CAN_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_CAN_chief_late = {
+        name = jg_CAN_chief_late
+        portraits = { civilian = { large = GFX_jg_CAN_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_AST_chief = {
+        name = jg_AST_chief
+        portraits = { civilian = { large = GFX_jg_AST_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_AST_chief_late = {
+        name = jg_AST_chief_late
+        portraits = { civilian = { large = GFX_jg_AST_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_NZL_chief = {
+        name = jg_NZL_chief
+        portraits = { civilian = { large = GFX_jg_NZL_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_NZL_chief_late = {
+        name = jg_NZL_chief_late
+        portraits = { civilian = { large = GFX_jg_NZL_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_SAF_chief = {
+        name = jg_SAF_chief
+        portraits = { civilian = { large = GFX_jg_SAF_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_RAJ_chief = {
+        name = jg_RAJ_chief
+        portraits = { civilian = { large = GFX_jg_RAJ_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_RAJ_chief_late = {
+        name = jg_RAJ_chief_late
+        portraits = { civilian = { large = GFX_jg_RAJ_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_MEX_chief = {
+        name = jg_MEX_chief
+        portraits = { civilian = { large = GFX_jg_MEX_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_MEX_chief_late = {
+        name = jg_MEX_chief_late
+        portraits = { civilian = { large = GFX_jg_MEX_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_BRA_chief = {
+        name = jg_BRA_chief
+        portraits = { civilian = { large = GFX_jg_BRA_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_BRA_chief_late = {
+        name = jg_BRA_chief_late
+        portraits = { civilian = { large = GFX_jg_BRA_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_ARG_chief = {
+        name = jg_ARG_chief
+        portraits = { civilian = { large = GFX_jg_ARG_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_ARG_chief_late = {
+        name = jg_ARG_chief_late
+        portraits = { civilian = { large = GFX_jg_ARG_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_CHL_chief = {
+        name = jg_CHL_chief
+        portraits = { civilian = { large = GFX_jg_CHL_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_CHL_chief_late = {
+        name = jg_CHL_chief_late
+        portraits = { civilian = { large = GFX_jg_CHL_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_URG_chief = {
+        name = jg_URG_chief
+        portraits = { civilian = { large = GFX_jg_URG_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_URG_chief_late = {
+        name = jg_URG_chief_late
+        portraits = { civilian = { large = GFX_jg_URG_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_PAR_chief = {
+        name = jg_PAR_chief
+        portraits = { civilian = { large = GFX_jg_PAR_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_PAR_chief_late = {
+        name = jg_PAR_chief_late
+        portraits = { civilian = { large = GFX_jg_PAR_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_BOL_chief = {
+        name = jg_BOL_chief
+        portraits = { civilian = { large = GFX_jg_BOL_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_BOL_chief_late = {
+        name = jg_BOL_chief_late
+        portraits = { civilian = { large = GFX_jg_BOL_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_PRU_chief = {
+        name = jg_PRU_chief
+        portraits = { civilian = { large = GFX_jg_PRU_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_PRU_chief_late = {
+        name = jg_PRU_chief_late
+        portraits = { civilian = { large = GFX_jg_PRU_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_ECU_chief = {
+        name = jg_ECU_chief
+        portraits = { civilian = { large = GFX_jg_ECU_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_ECU_chief_late = {
+        name = jg_ECU_chief_late
+        portraits = { civilian = { large = GFX_jg_ECU_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_COL_chief = {
+        name = jg_COL_chief
+        portraits = { civilian = { large = GFX_jg_COL_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_COL_chief_late = {
+        name = jg_COL_chief_late
+        portraits = { civilian = { large = GFX_jg_COL_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_VEN_chief = {
+        name = jg_VEN_chief
+        portraits = { civilian = { large = GFX_jg_VEN_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_PAN_chief = {
+        name = jg_PAN_chief
+        portraits = { civilian = { large = GFX_jg_PAN_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_PAN_chief_late = {
+        name = jg_PAN_chief_late
+        portraits = { civilian = { large = GFX_jg_PAN_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_COS_chief = {
+        name = jg_COS_chief
+        portraits = { civilian = { large = GFX_jg_COS_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_COS_chief_late = {
+        name = jg_COS_chief_late
+        portraits = { civilian = { large = GFX_jg_COS_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_NIC_chief = {
+        name = jg_NIC_chief
+        portraits = { civilian = { large = GFX_jg_NIC_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_NIC_chief_late = {
+        name = jg_NIC_chief_late
+        portraits = { civilian = { large = GFX_jg_NIC_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_HON_chief = {
+        name = jg_HON_chief
+        portraits = { civilian = { large = GFX_jg_HON_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_HON_chief_late = {
+        name = jg_HON_chief_late
+        portraits = { civilian = { large = GFX_jg_HON_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_ELS_chief = {
+        name = jg_ELS_chief
+        portraits = { civilian = { large = GFX_jg_ELS_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_ELS_chief_late = {
+        name = jg_ELS_chief_late
+        portraits = { civilian = { large = GFX_jg_ELS_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_GUA_chief = {
+        name = jg_GUA_chief
+        portraits = { civilian = { large = GFX_jg_GUA_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_CUB_chief = {
+        name = jg_CUB_chief
+        portraits = { civilian = { large = GFX_jg_CUB_chief } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_CUB_chief_late = {
+        name = jg_CUB_chief_late
+        portraits = { civilian = { large = GFX_jg_CUB_chief_late } }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
+    }
+    jg_HAI_chief = {
+        name = jg_HAI_chief
+        portraits = { civilian = { large = GFX_jg_HAI_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_HAI_chief_late = {
+        name = jg_HAI_chief_late
+        portraits = { civilian = { large = GFX_jg_HAI_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_DOM_chief = {
+        name = jg_DOM_chief
+        portraits = { civilian = { large = GFX_jg_DOM_chief } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+    jg_DOM_chief_late = {
+        name = jg_DOM_chief_late
+        portraits = { civilian = { large = GFX_jg_DOM_chief_late } }
+        country_leader = { ideology = despotism expire = "1955.1.1" }
+    }
+}
