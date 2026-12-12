@@ -17,7 +17,7 @@ on_actions = {
                     load_oob = "jg_AUS_navy"
                 }
             }
-            GER = { log = "July1914 v1.0.1 start | setup complete" }
+            GER = { log = "July1914 v1.0.2 start | setup complete" }
             every_country = {
                 limit = { exists = yes }
                 set_variable = { jg_reserve = 0 }
@@ -75,7 +75,7 @@ on_actions = {
                 set_politics = { ruling_party = democratic elections_allowed = no } promote_character = jg_kerensky set_cosmetic_tag = JG_REPUBLIC
             }
             if = {
-                limit = { jg_civil_ready = yes NOT = { has_global_flag = jg_constitution } date > 1917.11.6 OR = { is_historical_focus_on = yes AND = { has_stability < 0.32 has_war = yes } } }
+                limit = { jg_civil_ready = yes has_game_rule = { rule = jg_october option = AUTO } NOT = { has_country_flag = jg_civil_prompt } NOT = { has_global_flag = jg_constitution } date > 1917.11.6 OR = { is_historical_focus_on = yes AND = { has_stability < 0.32 has_war = yes } } }
                 jg_revolt_red = yes
             }
             if = {

@@ -63,3 +63,19 @@ jg_fronts = {
         desc = jg_rule_fronts_FREE_desc
     }
 }
+
+jg_october = {
+    group = JG_GROUP
+    name = jg_rule_october
+    icon = GFX_decision_category_jg
+    default = {
+        name = AUTO
+        text = jg_rule_october_AUTO
+        desc = jg_rule_october_AUTO_desc
+    }
+    option = {
+        name = MANUAL
+        text = jg_rule_october_MANUAL
+        desc = jg_rule_october_MANUAL_desc
+    }
+}

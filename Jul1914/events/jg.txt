@@ -354,3 +354,40 @@ country_event = {
     is_triggered_only = yes
     option = { name = july.65.a }
 }
+
+country_event = {
+    id = july.70
+    title = july.70.t
+    desc = july.70.d
+    picture = GFX_jg_news_october
+    is_triggered_only = yes
+    timeout_days = 14
+    option = {
+        name = july.70.cancel
+        clr_country_flag = jg_civil_prompt
+    }
+    option = {
+        name = july.70.red
+        trigger = { tag = SOV is_ai = no jg_civil_ready = yes }
+        custom_effect_tooltip = jg_choose_red_tt
+        hidden_effect = {
+            clr_country_flag = jg_civil_prompt
+            if = {
+                limit = { tag = SOV is_ai = no jg_civil_ready = yes }
+                jg_revolt_red = yes
+            }
+        }
+    }
+    option = {
+        name = july.70.white
+        trigger = { tag = SOV is_ai = no jg_civil_ready = yes }
+        custom_effect_tooltip = jg_choose_white_tt
+        hidden_effect = {
+            clr_country_flag = jg_civil_prompt
+            if = {
+                limit = { tag = SOV is_ai = no jg_civil_ready = yes }
+                jg_revolt_white = yes
+            }
+        }
+    }
+}

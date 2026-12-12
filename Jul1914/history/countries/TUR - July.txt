@@ -37,3 +37,9 @@ set_naval_oob = "jg_TUR_navy"
 
 recruit_character = jg_enver
 recruit_character = jg_talaat
+
+recruit_character = jg_kemal
+recruit_character = jg_cemal
+recruit_character = jg_esad
+recruit_character = jg_halil
+recruit_character = jg_fevzi

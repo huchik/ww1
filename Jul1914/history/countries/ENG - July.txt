@@ -37,3 +37,10 @@ set_naval_oob = "jg_ENG_navy"
 
 recruit_character = jg_haig
 recruit_character = jg_grey
+
+recruit_character = jg_french
+recruit_character = jg_allenby
+recruit_character = jg_plumer
+recruit_character = jg_byng
+recruit_character = jg_rawlinson
+recruit_character = jg_kitchener

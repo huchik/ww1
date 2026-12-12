@@ -45,3 +45,18 @@ recruit_character = jg_lenin
 recruit_character = jg_kolchak
 
 promote_character = jg_SOV_chief
+
+recruit_character = jg_alekseyev
+recruit_character = jg_kornilov
+recruit_character = jg_yudenich
+recruit_character = jg_wrangel
+recruit_character = jg_kappel
+recruit_character = jg_miller
+recruit_character = jg_bonch
+recruit_character = jg_kamenev
+recruit_character = jg_samoilo
+recruit_character = jg_parsky
+recruit_character = jg_gutor
+recruit_character = jg_markov
+recruit_character = jg_klembovsky
+recruit_character = jg_polivanov

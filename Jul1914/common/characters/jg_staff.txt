@@ -350,4 +350,956 @@ characters = {
             ideology = liberalism expire = "1955.1.1"
         }
     }
+    jg_alekseyev = {
+        name = jg_alekseyev
+        portraits = {
+            army = { large = GFX_jg_alekseyev small = GFX_jg_alekseyev_s }
+            civilian = { large = GFX_jg_alekseyev small = GFX_jg_alekseyev_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 5
+            logistics_skill = 5
+        }
+    }
+    jg_kornilov = {
+        name = jg_kornilov
+        portraits = {
+            army = { large = GFX_jg_kornilov small = GFX_jg_kornilov_s }
+            civilian = { large = GFX_jg_kornilov small = GFX_jg_kornilov_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 5
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_yudenich = {
+        name = jg_yudenich
+        portraits = {
+            army = { large = GFX_jg_yudenich small = GFX_jg_yudenich_s }
+            civilian = { large = GFX_jg_yudenich small = GFX_jg_yudenich_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 5
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_wrangel = {
+        name = jg_wrangel
+        portraits = {
+            army = { large = GFX_jg_wrangel small = GFX_jg_wrangel_s }
+            civilian = { large = GFX_jg_wrangel small = GFX_jg_wrangel_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 5
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_kappel = {
+        name = jg_kappel
+        portraits = {
+            army = { large = GFX_jg_kappel small = GFX_jg_kappel_s }
+            civilian = { large = GFX_jg_kappel small = GFX_jg_kappel_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 5
+            defense_skill = 3
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_miller = {
+        name = jg_miller
+        portraits = {
+            army = { large = GFX_jg_miller small = GFX_jg_miller_s }
+            civilian = { large = GFX_jg_miller small = GFX_jg_miller_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_bonch = {
+        name = jg_bonch
+        portraits = {
+            army = { large = GFX_jg_bonch small = GFX_jg_bonch_s }
+            civilian = { large = GFX_jg_bonch small = GFX_jg_bonch_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_kamenev = {
+        name = jg_kamenev
+        portraits = {
+            army = { large = GFX_jg_kamenev small = GFX_jg_kamenev_s }
+            civilian = { large = GFX_jg_kamenev small = GFX_jg_kamenev_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_samoilo = {
+        name = jg_samoilo
+        portraits = {
+            army = { large = GFX_jg_samoilo small = GFX_jg_samoilo_s }
+            civilian = { large = GFX_jg_samoilo small = GFX_jg_samoilo_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_parsky = {
+        name = jg_parsky
+        portraits = {
+            army = { large = GFX_jg_parsky small = GFX_jg_parsky_s }
+            civilian = { large = GFX_jg_parsky small = GFX_jg_parsky_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 4
+        }
+    }
+    jg_gutor = {
+        name = jg_gutor
+        portraits = {
+            army = { large = GFX_jg_gutor small = GFX_jg_gutor_s }
+            civilian = { large = GFX_jg_gutor small = GFX_jg_gutor_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_markov = {
+        name = jg_markov
+        portraits = {
+            army = { large = GFX_jg_markov small = GFX_jg_markov_s }
+            civilian = { large = GFX_jg_markov small = GFX_jg_markov_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 5
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 4
+        }
+    }
+    jg_klembovsky = {
+        name = jg_klembovsky
+        portraits = {
+            army = { large = GFX_jg_klembovsky small = GFX_jg_klembovsky_s }
+            civilian = { large = GFX_jg_klembovsky small = GFX_jg_klembovsky_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_polivanov = {
+        name = jg_polivanov
+        portraits = {
+            army = { large = GFX_jg_polivanov small = GFX_jg_polivanov_s }
+            civilian = { large = GFX_jg_polivanov small = GFX_jg_polivanov_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 5
+        }
+    }
+    jg_moltke = {
+        name = jg_moltke
+        portraits = {
+            army = { large = GFX_jg_moltke small = GFX_jg_moltke_s }
+            civilian = { large = GFX_jg_moltke small = GFX_jg_moltke_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_falkenhayn = {
+        name = jg_falkenhayn
+        portraits = {
+            army = { large = GFX_jg_falkenhayn small = GFX_jg_falkenhayn_s }
+            civilian = { large = GFX_jg_falkenhayn small = GFX_jg_falkenhayn_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_mackensen = {
+        name = jg_mackensen
+        portraits = {
+            army = { large = GFX_jg_mackensen small = GFX_jg_mackensen_s }
+            civilian = { large = GFX_jg_mackensen small = GFX_jg_mackensen_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 5
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_kluck = {
+        name = jg_kluck
+        portraits = {
+            army = { large = GFX_jg_kluck small = GFX_jg_kluck_s }
+            civilian = { large = GFX_jg_kluck small = GFX_jg_kluck_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 5
+            defense_skill = 3
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_below = {
+        name = jg_below
+        portraits = {
+            army = { large = GFX_jg_below small = GFX_jg_below_s }
+            civilian = { large = GFX_jg_below small = GFX_jg_below_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_ruprecht = {
+        name = jg_ruprecht
+        portraits = {
+            army = { large = GFX_jg_ruprecht small = GFX_jg_ruprecht_s }
+            civilian = { large = GFX_jg_ruprecht small = GFX_jg_ruprecht_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_lettow = {
+        name = jg_lettow
+        portraits = {
+            army = { large = GFX_jg_lettow small = GFX_jg_lettow_s }
+            civilian = { large = GFX_jg_lettow small = GFX_jg_lettow_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 5
+        }
+    }
+    jg_petain = {
+        name = jg_petain
+        portraits = {
+            army = { large = GFX_jg_petain small = GFX_jg_petain_s }
+            civilian = { large = GFX_jg_petain small = GFX_jg_petain_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 5
+        }
+    }
+    jg_nivelle = {
+        name = jg_nivelle
+        portraits = {
+            army = { large = GFX_jg_nivelle small = GFX_jg_nivelle_s }
+            civilian = { large = GFX_jg_nivelle small = GFX_jg_nivelle_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 3
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_gallieni = {
+        name = jg_gallieni
+        portraits = {
+            army = { large = GFX_jg_gallieni small = GFX_jg_gallieni_s }
+            civilian = { large = GFX_jg_gallieni small = GFX_jg_gallieni_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_castelnau = {
+        name = jg_castelnau
+        portraits = {
+            army = { large = GFX_jg_castelnau small = GFX_jg_castelnau_s }
+            civilian = { large = GFX_jg_castelnau small = GFX_jg_castelnau_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_mangin = {
+        name = jg_mangin
+        portraits = {
+            army = { large = GFX_jg_mangin small = GFX_jg_mangin_s }
+            civilian = { large = GFX_jg_mangin small = GFX_jg_mangin_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 5
+            defense_skill = 3
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_dubail = {
+        name = jg_dubail
+        portraits = {
+            army = { large = GFX_jg_dubail small = GFX_jg_dubail_s }
+            civilian = { large = GFX_jg_dubail small = GFX_jg_dubail_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_french = {
+        name = jg_french
+        portraits = {
+            army = { large = GFX_jg_french small = GFX_jg_french_s }
+            civilian = { large = GFX_jg_french small = GFX_jg_french_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_allenby = {
+        name = jg_allenby
+        portraits = {
+            army = { large = GFX_jg_allenby small = GFX_jg_allenby_s }
+            civilian = { large = GFX_jg_allenby small = GFX_jg_allenby_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 5
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 5
+        }
+    }
+    jg_plumer = {
+        name = jg_plumer
+        portraits = {
+            army = { large = GFX_jg_plumer small = GFX_jg_plumer_s }
+            civilian = { large = GFX_jg_plumer small = GFX_jg_plumer_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 5
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_byng = {
+        name = jg_byng
+        portraits = {
+            army = { large = GFX_jg_byng small = GFX_jg_byng_s }
+            civilian = { large = GFX_jg_byng small = GFX_jg_byng_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_rawlinson = {
+        name = jg_rawlinson
+        portraits = {
+            army = { large = GFX_jg_rawlinson small = GFX_jg_rawlinson_s }
+            civilian = { large = GFX_jg_rawlinson small = GFX_jg_rawlinson_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_kitchener = {
+        name = jg_kitchener
+        portraits = {
+            army = { large = GFX_jg_kitchener small = GFX_jg_kitchener_s }
+            civilian = { large = GFX_jg_kitchener small = GFX_jg_kitchener_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 5
+        }
+    }
+    jg_boroevic = {
+        name = jg_boroevic
+        portraits = {
+            army = { large = GFX_jg_boroevic small = GFX_jg_boroevic_s }
+            civilian = { large = GFX_jg_boroevic small = GFX_jg_boroevic_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_arzh = {
+        name = jg_arzh
+        portraits = {
+            army = { large = GFX_jg_arzh small = GFX_jg_arzh_s }
+            civilian = { large = GFX_jg_arzh small = GFX_jg_arzh_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_bohm = {
+        name = jg_bohm
+        portraits = {
+            army = { large = GFX_jg_bohm small = GFX_jg_bohm_s }
+            civilian = { large = GFX_jg_bohm small = GFX_jg_bohm_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_dankl = {
+        name = jg_dankl
+        portraits = {
+            army = { large = GFX_jg_dankl small = GFX_jg_dankl_s }
+            civilian = { large = GFX_jg_dankl small = GFX_jg_dankl_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 3
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_pflug = {
+        name = jg_pflug
+        portraits = {
+            army = { large = GFX_jg_pflug small = GFX_jg_pflug_s }
+            civilian = { large = GFX_jg_pflug small = GFX_jg_pflug_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_diaz = {
+        name = jg_diaz
+        portraits = {
+            army = { large = GFX_jg_diaz small = GFX_jg_diaz_s }
+            civilian = { large = GFX_jg_diaz small = GFX_jg_diaz_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 5
+        }
+    }
+    jg_capello = {
+        name = jg_capello
+        portraits = {
+            army = { large = GFX_jg_capello small = GFX_jg_capello_s }
+            civilian = { large = GFX_jg_capello small = GFX_jg_capello_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 3
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_caviglia = {
+        name = jg_caviglia
+        portraits = {
+            army = { large = GFX_jg_caviglia small = GFX_jg_caviglia_s }
+            civilian = { large = GFX_jg_caviglia small = GFX_jg_caviglia_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_badoglio = {
+        name = jg_badoglio
+        portraits = {
+            army = { large = GFX_jg_badoglio small = GFX_jg_badoglio_s }
+            civilian = { large = GFX_jg_badoglio small = GFX_jg_badoglio_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_kemal = {
+        name = jg_kemal
+        portraits = {
+            army = { large = GFX_jg_kemal small = GFX_jg_kemal_s }
+            civilian = { large = GFX_jg_kemal small = GFX_jg_kemal_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 4
+            defense_skill = 5
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_cemal = {
+        name = jg_cemal
+        portraits = {
+            army = { large = GFX_jg_cemal small = GFX_jg_cemal_s }
+            civilian = { large = GFX_jg_cemal small = GFX_jg_cemal_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 3
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_esad = {
+        name = jg_esad
+        portraits = {
+            army = { large = GFX_jg_esad small = GFX_jg_esad_s }
+            civilian = { large = GFX_jg_esad small = GFX_jg_esad_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_halil = {
+        name = jg_halil
+        portraits = {
+            army = { large = GFX_jg_halil small = GFX_jg_halil_s }
+            civilian = { large = GFX_jg_halil small = GFX_jg_halil_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_fevzi = {
+        name = jg_fevzi
+        portraits = {
+            army = { large = GFX_jg_fevzi small = GFX_jg_fevzi_s }
+            civilian = { large = GFX_jg_fevzi small = GFX_jg_fevzi_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_misic = {
+        name = jg_misic
+        portraits = {
+            army = { large = GFX_jg_misic small = GFX_jg_misic_s }
+            civilian = { large = GFX_jg_misic small = GFX_jg_misic_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 5
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_stepa = {
+        name = jg_stepa
+        portraits = {
+            army = { large = GFX_jg_stepa small = GFX_jg_stepa_s }
+            civilian = { large = GFX_jg_stepa small = GFX_jg_stepa_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_bojovic = {
+        name = jg_bojovic
+        portraits = {
+            army = { large = GFX_jg_bojovic small = GFX_jg_bojovic_s }
+            civilian = { large = GFX_jg_bojovic small = GFX_jg_bojovic_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_wood = {
+        name = jg_wood
+        portraits = {
+            army = { large = GFX_jg_wood small = GFX_jg_wood_s }
+            civilian = { large = GFX_jg_wood small = GFX_jg_wood_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_liggett = {
+        name = jg_liggett
+        portraits = {
+            army = { large = GFX_jg_liggett small = GFX_jg_liggett_s }
+            civilian = { large = GFX_jg_liggett small = GFX_jg_liggett_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_bullard = {
+        name = jg_bullard
+        portraits = {
+            army = { large = GFX_jg_bullard small = GFX_jg_bullard_s }
+            civilian = { large = GFX_jg_bullard small = GFX_jg_bullard_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 3
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_hasegawa = {
+        name = jg_hasegawa
+        portraits = {
+            army = { large = GFX_jg_hasegawa small = GFX_jg_hasegawa_s }
+            civilian = { large = GFX_jg_hasegawa small = GFX_jg_hasegawa_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 4
+        }
+    }
+    jg_kamio = {
+        name = jg_kamio
+        portraits = {
+            army = { large = GFX_jg_kamio small = GFX_jg_kamio_s }
+            civilian = { large = GFX_jg_kamio small = GFX_jg_kamio_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_wielemans = {
+        name = jg_wielemans
+        portraits = {
+            army = { large = GFX_jg_wielemans small = GFX_jg_wielemans_s }
+            civilian = { large = GFX_jg_wielemans small = GFX_jg_wielemans_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_bernheim = {
+        name = jg_bernheim
+        portraits = {
+            army = { large = GFX_jg_bernheim small = GFX_jg_bernheim_s }
+            civilian = { large = GFX_jg_bernheim small = GFX_jg_bernheim_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_vazov = {
+        name = jg_vazov
+        portraits = {
+            army = { large = GFX_jg_vazov small = GFX_jg_vazov_s }
+            civilian = { large = GFX_jg_vazov small = GFX_jg_vazov_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_todorov = {
+        name = jg_todorov
+        portraits = {
+            army = { large = GFX_jg_todorov small = GFX_jg_todorov_s }
+            civilian = { large = GFX_jg_todorov small = GFX_jg_todorov_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 3
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_preza = {
+        name = jg_preza
+        portraits = {
+            army = { large = GFX_jg_preza small = GFX_jg_preza_s }
+            civilian = { large = GFX_jg_preza small = GFX_jg_preza_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_eremia = {
+        name = jg_eremia
+        portraits = {
+            army = { large = GFX_jg_eremia small = GFX_jg_eremia_s }
+            civilian = { large = GFX_jg_eremia small = GFX_jg_eremia_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_feng = {
+        name = jg_feng
+        portraits = {
+            army = { large = GFX_jg_feng small = GFX_jg_feng_s }
+            civilian = { large = GFX_jg_feng small = GFX_jg_feng_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_cao = {
+        name = jg_cao
+        portraits = {
+            army = { large = GFX_jg_cao small = GFX_jg_cao_s }
+            civilian = { large = GFX_jg_cao small = GFX_jg_cao_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 4
+            defense_skill = 3
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_currie = {
+        name = jg_currie
+        portraits = {
+            army = { large = GFX_jg_currie small = GFX_jg_currie_s }
+            civilian = { large = GFX_jg_currie small = GFX_jg_currie_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 4
+        }
+    }
+    jg_monash = {
+        name = jg_monash
+        portraits = {
+            army = { large = GFX_jg_monash small = GFX_jg_monash_s }
+            civilian = { large = GFX_jg_monash small = GFX_jg_monash_s }
+        }
+        corps_commander = {
+            skill = 5
+            attack_skill = 4
+            defense_skill = 4
+            planning_skill = 5
+            logistics_skill = 5
+        }
+    }
+    jg_vukotic = {
+        name = jg_vukotic
+        portraits = {
+            army = { large = GFX_jg_vukotic small = GFX_jg_vukotic_s }
+            civilian = { large = GFX_jg_vukotic small = GFX_jg_vukotic_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 5
+            planning_skill = 3
+            logistics_skill = 3
+        }
+    }
+    jg_danglis = {
+        name = jg_danglis
+        portraits = {
+            army = { large = GFX_jg_danglis small = GFX_jg_danglis_s }
+            civilian = { large = GFX_jg_danglis small = GFX_jg_danglis_s }
+        }
+        corps_commander = {
+            skill = 4
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
+    jg_gomes = {
+        name = jg_gomes
+        portraits = {
+            army = { large = GFX_jg_gomes small = GFX_jg_gomes_s }
+            civilian = { large = GFX_jg_gomes small = GFX_jg_gomes_s }
+        }
+        corps_commander = {
+            skill = 3
+            attack_skill = 3
+            defense_skill = 4
+            planning_skill = 4
+            logistics_skill = 3
+        }
+    }
 }

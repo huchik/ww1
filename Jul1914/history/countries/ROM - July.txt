@@ -25,3 +25,6 @@ oob = "jg_templates"
 
 recruit_character = jg_averescu
 recruit_character = jg_bratianu
+
+recruit_character = jg_preza
+recruit_character = jg_eremia

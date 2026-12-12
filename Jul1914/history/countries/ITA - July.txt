@@ -38,3 +38,8 @@ set_naval_oob = "jg_ITA_navy"
 recruit_character = jg_cadorna
 recruit_character = jg_salandra
 recruit_character = jg_mussolini
+
+recruit_character = jg_diaz
+recruit_character = jg_capello
+recruit_character = jg_caviglia
+recruit_character = jg_badoglio

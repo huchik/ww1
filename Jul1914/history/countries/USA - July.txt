@@ -37,3 +37,7 @@ set_naval_oob = "jg_USA_navy"
 
 recruit_character = jg_pershing
 recruit_character = jg_bryan
+
+recruit_character = jg_wood
+recruit_character = jg_liggett
+recruit_character = jg_bullard

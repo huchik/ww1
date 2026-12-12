@@ -38,3 +38,11 @@ set_naval_oob = "jg_GER_navy"
 recruit_character = jg_hindenburg
 recruit_character = jg_ludendorff
 recruit_character = jg_bethmann
+
+recruit_character = jg_moltke
+recruit_character = jg_falkenhayn
+recruit_character = jg_mackensen
+recruit_character = jg_kluck
+recruit_character = jg_below
+recruit_character = jg_ruprecht
+recruit_character = jg_lettow

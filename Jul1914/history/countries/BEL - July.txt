@@ -25,3 +25,6 @@ oob = "jg_templates"
 
 recruit_character = jg_leman
 recruit_character = jg_albert
+
+recruit_character = jg_wielemans
+recruit_character = jg_bernheim

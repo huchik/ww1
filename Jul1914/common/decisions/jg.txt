@@ -1,4 +1,27 @@
 jg_council = {
+    jg_manual_civil = {
+        icon = jg_war
+        allowed = { original_tag = SOV }
+        visible = {
+            is_ai = no
+            tag = SOV
+            NOT = { has_global_flag = jg_revolution }
+            NOT = { has_country_flag = jg_civil_prompt }
+        }
+        available = {
+            is_ai = no
+            custom_trigger_tooltip = { tooltip = jg_civil_requirements jg_civil_ready = yes }
+        }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            if = {
+                limit = { tag = SOV is_ai = no jg_civil_ready = yes NOT = { has_country_flag = jg_civil_prompt } }
+                set_country_flag = { flag = jg_civil_prompt days = 16 }
+                country_event = { id = july.70 }
+            }
+        }
+    }
     jg_show = {
         icon = jg_law
         visible = { is_ai = no NOT = { has_country_flag = jg_panel } }
@@ -356,17 +379,6 @@ jg_council = {
             }
         }
 
-        }
-    }
-    jg_whites = {
-        icon = jg_war
-        visible = { is_ai = no tag = SOV has_completed_focus = jg_path_white NOT = { has_global_flag = jg_revolution } }
-        available = { is_ai = no date > 1917.2.28 jg_civil_ready = yes }
-        cost = 0
-        ai_will_do = { factor = 0 }
-        fire_only_once = yes
-        complete_effect = {
-            jg_revolt_white = yes
         }
     }
     jg_autonomy = {

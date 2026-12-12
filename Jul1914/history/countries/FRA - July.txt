@@ -38,3 +38,10 @@ set_naval_oob = "jg_FRA_navy"
 recruit_character = jg_joffre
 recruit_character = jg_foch
 recruit_character = jg_clemenceau
+
+recruit_character = jg_petain
+recruit_character = jg_nivelle
+recruit_character = jg_gallieni
+recruit_character = jg_castelnau
+recruit_character = jg_mangin
+recruit_character = jg_dubail

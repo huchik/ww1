@@ -25,3 +25,6 @@ oob = "jg_templates"
 
 recruit_character = jg_jekov
 recruit_character = jg_vasil
+
+recruit_character = jg_vazov
+recruit_character = jg_todorov

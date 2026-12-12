@@ -27,3 +27,6 @@ oob = "jg_templates"
 
 recruit_character = jg_duan
 recruit_character = jg_li
+
+recruit_character = jg_feng
+recruit_character = jg_cao

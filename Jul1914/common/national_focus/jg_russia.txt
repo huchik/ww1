@@ -8,7 +8,7 @@ focus_tree = {
         x = 2 y = 0
         cost = 1
         mutually_exclusive = { focus = jg_path_white }
-        available = { jg_civil_ready = yes OR = { is_ai = no AND = { is_historical_focus_on = no date > 1917.2.28 } } }
+        available = { jg_civil_ready = yes OR = { is_ai = no AND = { has_game_rule = { rule = jg_october option = AUTO } is_historical_focus_on = no date > 1917.2.28 } } }
         cancel_if_invalid = yes
         ai_will_do = { factor = 6 modifier = { factor = 0 is_historical_focus_on = yes } }
         completion_reward = {
@@ -21,7 +21,7 @@ focus_tree = {
         x = 6 y = 0
         cost = 1
         mutually_exclusive = { focus = jg_path_red }
-        available = { jg_civil_ready = yes OR = { is_ai = no AND = { is_historical_focus_on = no date > 1917.2.28 } } }
+        available = { jg_civil_ready = yes OR = { is_ai = no AND = { has_game_rule = { rule = jg_october option = AUTO } is_historical_focus_on = no date > 1917.2.28 } } }
         cancel_if_invalid = yes
         ai_will_do = { factor = 4 modifier = { factor = 0 is_historical_focus_on = yes } }
         completion_reward = {

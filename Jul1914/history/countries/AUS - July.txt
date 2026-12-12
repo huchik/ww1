@@ -36,3 +36,9 @@ create_equipment_variant = {
 
 recruit_character = jg_conrad
 recruit_character = jg_berchtold
+
+recruit_character = jg_boroevic
+recruit_character = jg_arzh
+recruit_character = jg_bohm
+recruit_character = jg_dankl
+recruit_character = jg_pflug
