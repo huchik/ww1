@@ -1,3 +1,27 @@
+add_state_core = 113
+transfer_state = 113
+add_state_core = 134
+transfer_state = 134
+add_state_core = 135
+transfer_state = 135
+transfer_state = 333
+transfer_state = 336
+transfer_state = 656
+transfer_state = 844
+transfer_state = 1023
+transfer_state = 1024
+transfer_state = 1059
+transfer_state = 1060
+transfer_state = 1061
+transfer_state = 1062
+transfer_state = 1063
+transfer_state = 1064
+if = {
+    limit = { has_start_date < 1912.1.1 }
+    transfer_state = 275
+    transfer_state = 681
+    transfer_state = 719
+}
 capital = 126
 if = {
     limit = { has_start_date < 1912.1.1 }
@@ -22,6 +46,7 @@ set_research_slots = 4
 add_ideas = limited_conscription
 set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
 oob = "jg_ENG"
+1914.1.1 = { oob = "jg_ENG_1914" }
 set_technology = { early_ship_hull_light = 1 early_ship_hull_heavy = 1 basic_battery = 1 basic_torpedo = 1 }
 create_equipment_variant = {
     name = "Линкор 1909"

@@ -17,6 +17,19 @@ division_template = {
         cavalry = { x = 0 y = 2 }
     }
 }
+units = {
+    division = {
+        name = "1-я пехотная дивизия"
+        location = 12865
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
 instant_effect = {
     add_equipment_production = { equipment = { type = infantry_equipment_0 creator = HON } requested_factories = 1 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 490 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 13 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 14 }
 }

@@ -268,4 +268,38 @@ guiTypes = {
             pdx_tooltip = "jg_bomb_tip"
         }
     }
+    containerWindowType = {
+        name = "jg_feedback_pending"
+        orientation = center_up
+        position = { x = -230 y = 162 }
+        size = { width = 460 height = 36 }
+        instantTextBoxType = {
+            name = "jg_feedback_pending_text"
+            orientation = upper_left
+            position = { x = 0 y = 3 }
+            font = "hoi_18mbs"
+            text = "jg_feedback_pending_text"
+            maxWidth = 460
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+    }
+    containerWindowType = {
+        name = "jg_feedback_confirmed"
+        orientation = center_up
+        position = { x = -230 y = 162 }
+        size = { width = 460 height = 36 }
+        instantTextBoxType = {
+            name = "jg_feedback_confirmed_text"
+            orientation = upper_left
+            position = { x = 0 y = 3 }
+            font = "hoi_18mbs"
+            text = "jg_feedback_confirmed_text"
+            maxWidth = 460
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+    }
 }

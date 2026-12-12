@@ -1,3 +1,13 @@
+transfer_state = 327
+transfer_state = 623
+transfer_state = 624
+transfer_state = 625
+transfer_state = 626
+transfer_state = 627
+transfer_state = 628
+transfer_state = 1025
+transfer_state = 1026
+transfer_state = 1027
 capital = 361
 if = {
     limit = { has_start_date < 1912.1.1 }
@@ -22,6 +32,7 @@ set_research_slots = 4
 add_ideas = limited_conscription
 set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
 oob = "jg_USA"
+1914.1.1 = { oob = "jg_USA_1914" }
 set_technology = { early_ship_hull_light = 1 early_ship_hull_heavy = 1 basic_battery = 1 basic_torpedo = 1 }
 create_equipment_variant = {
     name = "Линкор 1909"

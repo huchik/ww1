@@ -172,21 +172,5 @@ jg_do_press = {
     }
 }
 jg_gift = {
-    set_temp_variable = { jg_prior = num_of_nukes }
-    add_nuclear_bombs = 1
-    if = {
-        limit = { NOT = { check_variable = { num_of_nukes > jg_prior } } }
-        add_to_variable = { jg_reserve = 1 }
-    }
-}
-jg_fire = {
-    if = {
-        limit = { jg_enemy_state = yes }
-        if = {
-            limit = { ROOT = { check_variable = { jg_reserve > 0 } } }
-            jg_impact = { SPEND = no }
-            ROOT = { subtract_from_variable = { jg_reserve = 1 } }
-        }
-        else = { jg_impact = { SPEND = yes } }
-    }
+    add_to_variable = { jg_reserve = 1 }
 }

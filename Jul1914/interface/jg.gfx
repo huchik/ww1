@@ -106,6 +106,8 @@ spriteTypes = {
     spriteType = { name = "GFX_jg_HAI_chief_late" texturefile = "gfx/interface/july/jg_HAI_chief_late.dds" }
     spriteType = { name = "GFX_jg_DOM_chief" texturefile = "gfx/interface/july/jg_DOM_chief.dds" }
     spriteType = { name = "GFX_jg_DOM_chief_late" texturefile = "gfx/interface/july/jg_DOM_chief_late.dds" }
+    spriteType = { name = "GFX_jg_EGY_chief" texturefile = "gfx/interface/july/jg_EGY_chief.dds" }
+    spriteType = { name = "GFX_jg_KOR_chief" texturefile = "gfx/interface/july/jg_KOR_chief.dds" }
     spriteType = { name = "GFX_idea_jg_sp_GER" texturefile = "gfx/interface/july/idea_jg_sp_GER.dds" }
     spriteType = { name = "GFX_idea_jg_sp_AUS" texturefile = "gfx/interface/july/idea_jg_sp_AUS.dds" }
     spriteType = { name = "GFX_idea_jg_sp_SOV" texturefile = "gfx/interface/july/idea_jg_sp_SOV.dds" }

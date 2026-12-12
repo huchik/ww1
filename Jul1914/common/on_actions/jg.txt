@@ -1,11 +1,14 @@
 on_actions = {
     on_startup = {
         effect = {
-            if = {
-                limit = { has_start_date < 1912.1.1 }
-                jg_deploy_1910 = yes
+            GER = {
+                if = {
+                    limit = { has_start_date < 1912.1.1 }
+                    jg_map_1910 = yes
+                    jg_deploy_1910 = yes
+                }
+                else = { jg_map_1914 = yes jg_deploy_1914 = yes }
             }
-            else = { jg_deploy_1914 = yes }
             every_country = {
                 limit = { exists = yes }
                 set_variable = { jg_reserve = 0 }
@@ -36,6 +39,21 @@ on_actions = {
     on_weekly = {
         effect = {
             jg_social = yes
+        }
+    }
+    on_nuke_drop = {
+        effect = {
+            if = {
+                limit = {
+                    has_country_flag = jg_pending
+                    FROM = { state = var:ROOT.jg_aim }
+                    check_variable = { jg_reserve > 0 }
+                }
+                clr_country_flag = jg_pending
+                subtract_from_variable = { jg_reserve = 1 }
+                set_country_flag = { flag = jg_confirmed days = 1 }
+                log = "[July1914] [ROOT.GetTag] confirmed effect in [FROM.GetName]"
+            }
         }
     }
 }

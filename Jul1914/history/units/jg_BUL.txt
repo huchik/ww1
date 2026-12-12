@@ -17,6 +17,91 @@ division_template = {
         cavalry = { x = 0 y = 2 }
     }
 }
+units = {
+    division = {
+        name = "1-я пехотная дивизия"
+        location = 949
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "2-я пехотная дивизия"
+        location = 9783
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "3-я пехотная дивизия"
+        location = 6923
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "4-я пехотная дивизия"
+        location = 9612
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "5-я пехотная дивизия"
+        location = 9771
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "6-я пехотная дивизия"
+        location = 9902
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "7-я пехотная дивизия"
+        location = 6814
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "8-я пехотная дивизия"
+        location = 3796
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "1-я конная бригада"
+        location = 11754
+        division_template = "Конная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "9-я пехотная дивизия"
+        location = 6967
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
 instant_effect = {
     add_equipment_production = { equipment = { type = infantry_equipment_0 creator = BUL } requested_factories = 2 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1300 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 22 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 32 }
 }

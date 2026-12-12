@@ -17,6 +17,435 @@ division_template = {
         cavalry = { x = 0 y = 2 }
     }
 }
+units = {
+    division = {
+        name = "1-я пехотная дивизия"
+        location = 6469
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "2-я пехотная дивизия"
+        location = 11531
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "3-я пехотная дивизия"
+        location = 9559
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "4-я пехотная дивизия"
+        location = 6375
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "5-я пехотная дивизия"
+        location = 6332
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "6-я пехотная дивизия"
+        location = 11467
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "7-я пехотная дивизия"
+        location = 6558
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "8-я пехотная дивизия"
+        location = 6521
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "1-я конная бригада"
+        location = 3535
+        division_template = "Конная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "9-я пехотная дивизия"
+        location = 9347
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "10-я пехотная дивизия"
+        location = 9570
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "11-я пехотная дивизия"
+        location = 495
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "12-я пехотная дивизия"
+        location = 3530
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "13-я пехотная дивизия"
+        location = 692
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "14-я пехотная дивизия"
+        location = 6488
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "15-я пехотная дивизия"
+        location = 6377
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "16-я пехотная дивизия"
+        location = 3473
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "2-я конная бригада"
+        location = 587
+        division_template = "Конная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "17-я пехотная дивизия"
+        location = 9575
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "18-я пехотная дивизия"
+        location = 9503
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "19-я пехотная дивизия"
+        location = 11386
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "20-я пехотная дивизия"
+        location = 11265
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "21-я пехотная дивизия"
+        location = 9511
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "22-я пехотная дивизия"
+        location = 11558
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "23-я пехотная дивизия"
+        location = 3522
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "24-я пехотная дивизия"
+        location = 514
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "3-я конная бригада"
+        location = 6389
+        division_template = "Конная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "25-я пехотная дивизия"
+        location = 552
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "26-я пехотная дивизия"
+        location = 11431
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "27-я пехотная дивизия"
+        location = 11640
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "28-я пехотная дивизия"
+        location = 708
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "29-я пехотная дивизия"
+        location = 564
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "30-я пехотная дивизия"
+        location = 3326
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "31-я пехотная дивизия"
+        location = 11478
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "32-я пехотная дивизия"
+        location = 9522
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "4-я конная бригада"
+        location = 11435
+        division_template = "Конная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "33-я пехотная дивизия"
+        location = 678
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "34-я пехотная дивизия"
+        location = 11245
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "35-я пехотная дивизия"
+        location = 3384
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "36-я пехотная дивизия"
+        location = 9457
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "37-я пехотная дивизия"
+        location = 11232
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "38-я пехотная дивизия"
+        location = 9496
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "39-я пехотная дивизия"
+        location = 9471
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "40-я пехотная дивизия"
+        location = 11331
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "5-я конная бригада"
+        location = 11517
+        division_template = "Конная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "41-я пехотная дивизия"
+        location = 11346
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "42-я пехотная дивизия"
+        location = 6712
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "43-я пехотная дивизия"
+        location = 11653
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "44-я пехотная дивизия"
+        location = 11560
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "45-я пехотная дивизия"
+        location = 374
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "46-я пехотная дивизия"
+        location = 9387
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "47-я пехотная дивизия"
+        location = 9482
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "48-я пехотная дивизия"
+        location = 11547
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
 instant_effect = {
     add_equipment_production = { equipment = { type = infantry_equipment_0 creator = GER } requested_factories = 9 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5170 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 65 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 118 }
 }

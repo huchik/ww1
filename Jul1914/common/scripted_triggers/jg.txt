@@ -39,7 +39,8 @@ jg_can_press = {
     has_war_support < 0.95
 }
 jg_stock = {
-    OR = { num_of_nukes > 0 check_variable = { jg_reserve > 0 } }
+    check_variable = { jg_reserve > 0 }
+    NOT = { has_country_flag = jg_pending }
 }
 jg_enemy_state = {
     controller = { has_war_with = ROOT }

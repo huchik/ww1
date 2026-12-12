@@ -17,6 +17,3 @@ division_template = {
         cavalry = { x = 0 y = 2 }
     }
 }
-instant_effect = {
-    add_equipment_production = { equipment = { type = infantry_equipment_0 creator = MON } requested_factories = 1 progress = 0.15 efficiency = 60 }
-}

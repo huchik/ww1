@@ -58,10 +58,55 @@ scripted_gui = {
         ai_enabled = { always = no }
         visible = { jg_enemy_state = yes ROOT = { NOT = { has_country_flag = jg_panel } } }
         effects = {
-            jg_drop_click = { jg_fire = yes }
+            jg_drop_click = {
+                if = {
+                    limit = { jg_enemy_state = yes }
+                    ROOT = {
+                        clr_country_flag = jg_confirmed
+                        set_variable = { jg_aim = PREV }
+                        set_country_flag = { flag = jg_pending days = 2 }
+                        log = "[July1914] [ROOT.GetTag] requested instant effect in [?jg_aim.GetName]"
+                        set_temp_variable = { jg_province_found = 0 }
+                    }
+                    jg_impact = yes
+                    ROOT = {
+                        if = {
+                            limit = { check_variable = { jg_province_found = 0 } }
+                            meta_effect = {
+                                text = { launch_nuke = { state = [REGION] use_nuke = no } }
+                                REGION = "[?jg_aim.GetID]"
+                            }
+                        }
+                        if = {
+                            limit = { has_country_flag = jg_pending }
+                            set_variable = { jg_wait_hours = 0 }
+                            if = {
+                                limit = { NOT = { has_country_flag = jg_watch } }
+                                set_country_flag = { flag = jg_watch days = 2 }
+                                country_event = { id = july.3 hours = 1 }
+                            }
+                        }
+                    }
+                }
+            }
         }
-        triggers = {
-            jg_drop_click_enabled = { jg_enemy_state = yes }
+    }
+    jg_feedback_pending_script = {
+        window_name = "jg_feedback_pending"
+        context_type = player_context
+        ai_enabled = { always = no }
+        visible = { is_ai = no has_country_flag = jg_pending }
+        effects = {
+
+        }
+    }
+    jg_feedback_confirmed_script = {
+        window_name = "jg_feedback_confirmed"
+        context_type = player_context
+        ai_enabled = { always = no }
+        visible = { is_ai = no has_country_flag = jg_confirmed }
+        effects = {
+
         }
     }
 }

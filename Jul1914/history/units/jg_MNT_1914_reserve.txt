@@ -1,0 +1,26 @@
+units = {
+    division = {
+        name = "1-я пехотная дивизия"
+        location = 9809
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "2-я пехотная дивизия"
+        location = 9821
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "3-я пехотная дивизия"
+        location = 11858
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}

@@ -1,3 +1,24 @@
+transfer_state = 334
+transfer_state = 335
+transfer_state = 667
+transfer_state = 668
+transfer_state = 669
+transfer_state = 672
+transfer_state = 673
+transfer_state = 738
+transfer_state = 1022
+transfer_state = 1047
+transfer_state = 1048
+transfer_state = 1049
+transfer_state = 1050
+transfer_state = 1051
+transfer_state = 1052
+transfer_state = 1053
+transfer_state = 1054
+transfer_state = 1055
+transfer_state = 1056
+transfer_state = 1057
+transfer_state = 1058
 capital = 7
 if = {
     limit = { has_start_date < 1912.1.1 }
@@ -22,3 +43,4 @@ set_research_slots = 3
 add_ideas = limited_conscription
 set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
 oob = "jg_HOL"
+1914.1.1 = { oob = "jg_HOL_1914" }

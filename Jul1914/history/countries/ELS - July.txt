@@ -22,3 +22,4 @@ set_research_slots = 2
 add_ideas = limited_conscription
 set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
 oob = "jg_ELS"
+1914.1.1 = { oob = "jg_ELS_1914" }

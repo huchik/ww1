@@ -1,3 +1,5 @@
+add_state_core = 105
+transfer_state = 105
 capital = 105
 if = {
     limit = { has_start_date < 1912.1.1 }
@@ -22,3 +24,4 @@ set_research_slots = 2
 add_ideas = limited_conscription
 set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
 oob = "jg_MNT"
+1914.1.1 = { oob = "jg_MNT_1914" }

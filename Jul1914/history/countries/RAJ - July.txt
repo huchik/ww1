@@ -1,5 +1,17 @@
-capital = 439
-ENG = { set_autonomy = { target = RAJ autonomous_state = autonomy_colony } }
+transfer_state = 288
+transfer_state = 640
+transfer_state = 993
+transfer_state = 994
+transfer_state = 995
+transfer_state = 996
+transfer_state = 997
+transfer_state = 998
+transfer_state = 999
+capital = 431
+1914.1.1 = { capital = 439 }
+ENG = {
+    set_autonomy = { target = RAJ autonomous_state = autonomy_colony }
+}
 if = {
     limit = { has_start_date < 1912.1.1 }
     recruit_character = jg_RAJ_chief
@@ -23,3 +35,4 @@ set_research_slots = 3
 add_ideas = limited_conscription
 set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
 oob = "jg_RAJ"
+1914.1.1 = { oob = "jg_RAJ_1914" }

@@ -1,0 +1,10 @@
+units = {
+    division = {
+        name = "1-я пехотная дивизия"
+        location = 12823
+        division_template = "Пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}

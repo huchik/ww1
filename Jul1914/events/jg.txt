@@ -13,3 +13,32 @@ country_event = {
     is_triggered_only = yes
     option = { name = july.2.a }
 }
+country_event = {
+    id = july.3
+    is_triggered_only = yes
+    hidden = yes
+    immediate = {
+        if = {
+            limit = { has_country_flag = jg_pending }
+            add_to_variable = { jg_wait_hours = 1 }
+            if = {
+                limit = { check_variable = { jg_wait_hours < 6 } }
+                country_event = { id = july.3 hours = 1 }
+            }
+            else = {
+                clr_country_flag = jg_watch
+                clr_country_flag = jg_pending
+                log = "[July1914] [ROOT.GetTag] effect not confirmed. Kept reserve."
+                country_event = { id = july.4 }
+            }
+        }
+        else = { clr_country_flag = jg_watch }
+    }
+}
+country_event = {
+    id = july.4
+    title = july.4.t
+    desc = july.4.d
+    is_triggered_only = yes
+    option = { name = july.4.a }
+}

@@ -1,0 +1,44 @@
+add_state_core = 446
+transfer_state = 446
+add_state_core = 447
+transfer_state = 447
+add_state_core = 452
+transfer_state = 452
+add_state_core = 453
+transfer_state = 453
+add_state_core = 456
+transfer_state = 456
+add_state_core = 457
+transfer_state = 457
+add_state_core = 552
+transfer_state = 552
+add_state_core = 907
+transfer_state = 907
+capital = 907
+ENG = {
+    set_autonomy = { target = EGY autonomous_state = autonomy_colony }
+}
+if = {
+    limit = { has_start_date < 1912.1.1 }
+    recruit_character = jg_EGY_chief
+    set_popularities = { neutrality = 71 democratic = 25 communism = 4 }
+    set_politics = { ruling_party = neutrality elections_allowed = no }
+    set_party_name = { ideology = neutrality name = jg_EGY_1910_party long_name = jg_EGY_1910_party }
+    add_ideas = jg_sp_neutral
+}
+if = {
+    limit = { has_start_date > 1912.1.1 }
+    recruit_character = jg_EGY_chief
+    set_popularities = { neutrality = 71 democratic = 25 communism = 4 }
+    set_politics = { ruling_party = neutrality elections_allowed = no }
+    set_party_name = { ideology = neutrality name = jg_EGY_1914_party long_name = jg_EGY_1914_party }
+    add_ideas = jg_sp_neutral
+}
+set_stability = 0.54
+set_war_support = 0.34
+set_political_power = 100
+set_research_slots = 2
+add_ideas = limited_conscription
+set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
+oob = "jg_EGY"
+1914.1.1 = { oob = "jg_EGY_1914" }

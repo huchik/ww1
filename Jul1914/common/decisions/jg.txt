@@ -283,6 +283,81 @@ jg_council = {
 
         }
     }
+    jg_repair = {
+        icon = jg_law
+        visible = { is_ai = no NOT = { has_global_flag = jg_repaired }
+        NOT = { has_global_flag = jg_war }
+        NOT = { any_country = { has_war = yes } }
+        OR = {
+            AND = { has_start_date < 1912.1.1 date < 1910.1.5 }
+            AND = { has_start_date > 1912.1.1 date < 1914.7.31 }
+        } }
+        available = { is_ai = no  }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        fire_only_once = yes
+        complete_effect = {
+            hidden_effect = {
+            if = {
+                limit = { NOT = { has_global_flag = jg_repaired }
+                NOT = { has_global_flag = jg_war }
+                NOT = { any_country = { has_war = yes } }
+                OR = {
+                    AND = { has_start_date < 1912.1.1 date < 1910.1.5 }
+                    AND = { has_start_date > 1912.1.1 date < 1914.7.31 }
+                } }
+                set_global_flag = jg_repaired
+                if = {
+                    limit = { has_start_date < 1912.1.1 }
+                    jg_map_1910 = yes
+                    jg_deploy_1910 = yes
+                }
+                else = { jg_map_1914 = yes jg_deploy_1914 = yes }
+            }
+        }
+
+        }
+    }
+    jg_map_drop = {
+        icon = jg_atom
+        visible = { is_ai = no jg_stock = yes has_war = yes }
+        available = { is_ai = no FROM = { jg_enemy_state = yes } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        state_target = yes
+        target_root_trigger = { is_ai = no has_war = yes jg_stock = yes }
+        target_trigger = { FROM = { controller = { has_war_with = ROOT } } }
+        on_map_mode = map_only
+        complete_effect = {
+            hidden_effect = {
+            FROM = {
+                if = {
+                    limit = { jg_enemy_state = yes }
+                    ROOT = {
+                        clr_country_flag = jg_confirmed
+                        set_variable = { jg_aim = PREV }
+                        set_country_flag = { flag = jg_pending days = 2 }
+                        log = "[July1914] [ROOT.GetTag] requested instant effect in [?jg_aim.GetName]"
+                        meta_effect = {
+                            text = { launch_nuke = { state = [REGION] use_nuke = no nuke_type = nuclear_bomb } }
+                            REGION = "[FROM.GetID]"
+                        }
+                        if = {
+                            limit = { has_country_flag = jg_pending }
+                            set_variable = { jg_wait_hours = 0 }
+                            if = {
+                                limit = { NOT = { has_country_flag = jg_watch } }
+                                set_country_flag = { flag = jg_watch days = 2 }
+                                country_event = { id = july.3 hours = 1 }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        }
+    }
 }
 jg_foreign = {
     jg_declare = {
