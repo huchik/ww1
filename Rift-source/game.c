@@ -5,8 +5,8 @@
 #include <stdlib.h>
 #include <string.h>
 #define V(x,y,z) (Vector3){x,y,z}
-#define N 56
-#define H 24
+#define N 112
+#define H 48
 #define ALL (N*N*H)
 typedef struct{int x,y,z;} Cell;
 unsigned char b[N][H][N],seen[N][H][N];
@@ -42,6 +42,8 @@ void indexWorld(){
  }
  score=100*(total-left)/(total?total:1);
 }
+typedef struct {Vector3 p;float angle,time,panic;} Bot;
+Bot bots[12];
 void load(int l){
  level=l;memset(b,0,sizeof b);memset(chips,0,sizeof chips);
  switch(l){
@@ -58,11 +60,14 @@ void load(int l){
  case 9:for(int i=0;i<64;i++){float a=i*.098175f;if(sinf(a)>.95)continue;int x=27+19*cosf(a),z=25+19*sinf(a);box(x,0,z,2,10,2,2);box(x-1,10,z-1,4,2,4,6);if(i%2)box(x,0,z,2,7,2,0);}house(21,17,13,8,4,7);
  }
  for(int i=0;i<5;i++)tree(3+i*12,3);
+ for(int x=55;x>=0;x--)for(int y=23;y>=0;y--)for(int z=55;z>=0;z--)
+ box(x*2,y*2,z*2,2,2,2,b[x][y][z]);
+ for(int i=0;i<12;i++)bots[i]=(Bot){V(6+i*4,0,46+i%3),i*1.7f,2,0};
  indexWorld();total=left;score=0;
 }
 int solid(int x,int y,int z){return x>=0&&x<N&&y>=0&&y<H&&z>=0&&z<N&&b[x][y][z];}
 void erase(int x,int y,int z){
- Chip *c=&chips[cursor++%1100];*c=(Chip){V(x+.5,y+.5,z+.5),V(rand()%11-5,rand()%9,rand()%11-5),1.4,color(x,y,z)};b[x][y][z]=0;
+ Chip *c=&chips[cursor++%1100];*c=(Chip){V(x*.5+.25,y*.5+.25,z*.5+.25),V(rand()%11-5,rand()%9,rand()%11-5),1.4,color(x,y,z)};b[x][y][z]=0;
 }
 void smash(Cell p,int r){
  int t=0;memset(seen,0,sizeof seen);
@@ -77,13 +82,40 @@ void smash(Cell p,int r){
 }
 int blocked(Vector3 p){
  if(p.x<.4||p.z<.4||p.x>55.6||p.z>55.6||p.y<0)return 1;
- for(int i=0;i<4;i++)for(int j=0;j<4;j++)if(solid(p.x+(i%2?.34:-.34),p.y+j*.87,p.z+(i/2?.34:-.34)))return 1;
+ for(int i=0;i<4;i++)for(int j=0;j<7;j++)if(solid(2*(p.x+(i%2?.34:-.34)),2*(p.y+j*.435),2*(p.z+(i/2?.34:-.34))))return 1;
  return 0;
+}
+void patrol(float dt){
+ for(int i=0;i<12;i++){
+ Bot *a=bots+i;
+ a->panic-=dt;
+ if((a->time-=dt)<0){a->angle+=(rand()%301-150)*.01f;a->time=1+rand()%4;}
+ float step=dt*(a->panic>0?6:1.75);
+ Vector3 p=Vector3Add(a->p,V(step*sinf(a->angle),0,step*cosf(a->angle)));
+ if(blocked(p))a->angle+=2.32f;else a->p=p;
+ }
 }
 #ifdef TEST
 #include <assert.h>
-int main(){for(int i=0;i<10;i++){load(i);assert(!blocked(V(28,0,50)));int hits=0;while(score<65){int prev=left;smash(list[n/2],5);assert(left<prev);hits++;}printf("%d %d %d\n",i,total,hits);}}
+int main(){for(int i=0;i<10;i++){load(i);assert(!blocked(V(28,0,50)));for(int k=0;k<600;k++){patrol(.02);for(int j=0;j<12;j++)assert(!blocked(bots[j].p));}int hits=0;while(score<65){int prev=left;smash(list[n/2],10);assert(left<prev);hits++;}printf("%d %d %d\n",i,total,hits);}}
 #else
+#include "rlgl.h"
+void robots(void){
+ for(int i=0;i<12;i++){
+ Bot a=bots[i];float t=GetTime()*(a.panic>0?17:8)+i;
+ Color c=a.panic>0?ORANGE:(i%2?SKYBLUE:GOLD);
+ rlPushMatrix();rlTranslatef(a.p.x,0,a.p.z);rlRotatef(a.angle*RAD2DEG,0,1,0);
+ DrawCube(V(0,.02,0),1,.03,.75,DARKGRAY);
+ for(int j=-1;j<=1;j+=2){
+ DrawCube(V(j*.19,.39+.12*j*cosf(t),j*.22*sinf(t)),.28,.68,.32,DARKBLUE);
+ DrawCube(V(j*.51,1.08,-j*.24*sinf(t)),.21,.66,.28,c);}
+ DrawCube(V(0,1.1,0),.78,.85,.51,c);
+ DrawCube(V(0,1.82+.05*sinf(t),0),.93,.64,.72,RAYWHITE);
+ DrawCube(V(0,1.82,.38),.83,.32,.07,BLACK);
+ for(int j=-1;j<=1;j+=2)DrawCube(V(j*.2,1.82,.43),.12,.16,.05,c);
+ DrawCube(V(0,2.22,0),.28,.2,.28,c);
+ rlPopMatrix();}
+}
 Font font;
 void label(const char*s,int x,int y,int h,Color c){DrawTextEx(font,s,(Vector2){x,y},h,1,c);}
 #define ink (Color){17,27,40,239}
@@ -95,6 +127,8 @@ int main(){
  font=LoadFontEx("C:/Windows/Fonts/arialbd.ttf",64,cp,400);SetTextureFilter(font.texture,TEXTURE_FILTER_BILINEAR);
  InitAudioDevice();short data[15000];for(int i=0;i<15000;i++)data[i]=(sin(i*.019)*11000+rand()%13000-6500)*exp(-i*.00028);
  Sound pop={0};if(IsAudioDeviceReady())pop=LoadSoundFromWave((Wave){15000,44100,16,1,data});
+ int mode=0;float flash=0;Vector3 end={0};
+ Color neon[]={SKYBLUE,ORANGE,PINK};char *gear[]={"ЛУЧ","ИМПУЛЬС","СФЕРА"};
  int menu=1,sel=0,fly=0;float yaw=0,pitch=0,vy=0,cool=0;
  Vector3 pos=V(28,0,50);load(0);
  while(!WindowShouldClose()){
@@ -124,12 +158,19 @@ int main(){
  Vector3 eye=Vector3Add(pos,V(0,2.38,0)),dir=V(sinf(yaw)*cosf(pitch),sinf(pitch),-cosf(yaw)*cosf(pitch));
  Camera3D cam={eye,Vector3Add(eye,dir),V(0,1,0),75,CAMERA_PERSPECTIVE};
  if(menu){float t=GetTime()*.105;cam.position=V(28+43*sinf(t),29,26+43*cosf(t));cam.target=V(28-9*cosf(t),4,26+9*sinf(t));cam.fovy=54;}
+ flash-=dt;
+ if(!menu){patrol(dt);for(int i=0;i<3;i++)if(IsKeyPressed(KEY_ONE+i))mode=i;
+ mode=(mode+3+(int)Clamp(GetMouseWheelMove(),-1,1))%3;}
  Cell hit={-1};cool-=dt;
  if(!menu)for(float t=0;t<80;t+=.08){
  Vector3 v=Vector3Add(eye,Vector3Scale(dir,t));if(v.y<0)break;
- if(solid(floorf(v.x),floorf(v.y),floorf(v.z))){
+ v=Vector3Scale(v,2);if(solid(floorf(v.x),floorf(v.y),floorf(v.z))){
  hit=(Cell){v.x,v.y,v.z};if(cool<=0&&(IsMouseButtonDown(0)||IsMouseButtonDown(1))){
- int big=IsMouseButtonDown(1);smash(hit,big?5:2);cool=big?.66:.15;
+ int big=IsMouseButtonDown(1);int r=big?10:(int[]){2,6,13}[mode];
+ cool=big?.66:(float[]){.075,.32,1.1}[mode];end=Vector3Scale(v,.5);flash=.1;
+ for(int i=0;i<12;i++){Vector3 delta=Vector3Subtract(bots[i].p,end);
+ if(Vector3Length(delta)<14){bots[i].panic=bots[i].time=2;bots[i].angle=atan2f(delta.x,delta.z);}}
+ smash(hit,r);
  if(IsAudioDeviceReady()){SetSoundPitch(pop,big?.67:1.55);PlaySound(pop);}hit.x=-1;}break;}}
  Color sky=level%3==1?GetColor(0xffcc9aff):GetColor(0x9dd8edff);
  BeginDrawing();ClearBackground(sky);DrawRectangleGradientV(0,0,w,h/2,ColorBrightness(sky,-.29),sky);
@@ -145,10 +186,18 @@ int main(){
  Color c=color(x,y,z);
  if(solid(x,y+1,z))c=ColorBrightness(c,-.16);
  if(solid(x+1,y,z)&&solid(x-1,y,z))c=ColorBrightness(c,-.09);
- if(!y)DrawPlane(V(x+.85,.025,z+.85),(Vector2){1.7,1.7},GetColor(0x40505aff));
- DrawCube(V(x+.5,y+.5,z+.5),1,1,1,c);}
- if(hit.x>=0)DrawCubeWires(V(hit.x+.5,hit.y+.5,hit.z+.5),1.03,1.03,1.03,lime);
+ if(!y)DrawPlane(V(x*.5+.45,.025,z*.5+.45),(Vector2){.85,.85},GetColor(0x40505aff));
+ DrawCube(V(x*.5+.25,y*.5+.25,z*.5+.25),.5,.5,.5,c);}
+ if(hit.x>=0)DrawCubeWires(V(hit.x*.5+.25,hit.y*.5+.25,hit.z*.5+.25),.52,.52,.52,lime);
  for(int i=0;i<1100;i++){Chip*c=chips+i;if(c->t<=0)continue;c->t-=dt;c->v.y-=23*dt;c->p=Vector3Add(c->p,Vector3Scale(c->v,dt));if(c->p.y<.15){c->p.y=.15;c->v.y*=-.36;}float s=Clamp(c->t,.01,.34);DrawCube(c->p,s,s,s,c->c);}
+ robots();
+ if(!menu){
+ Vector3 right=Vector3Normalize(Vector3CrossProduct(dir,V(0,1,0))),up=Vector3CrossProduct(right,dir);
+ Vector3 orb=Vector3Add(eye,Vector3Add(Vector3Scale(dir,.47),Vector3Add(Vector3Scale(right,.25),Vector3Scale(up,-.2))));
+ DrawSphere(orb,.049+mode*.009,neon[mode]);
+ for(int i=0;i<6;i++){float a=i*PI/3+GetTime()*2;
+ DrawCube(Vector3Add(orb,Vector3Add(Vector3Scale(right,.098*cosf(a)),Vector3Scale(up,.098*sinf(a)))),.042,.042,.042,i%2?neon[mode]:DARKGRAY);}
+ if(flash>0)DrawCylinderEx(orb,end,.012,.04,8,neon[mode]);}
  EndMode3D();
  if(menu){
  DrawRectangle(0,0,380,h,ink);label("RIFT",28,16,66,lime);label("ВЫБЕРИ ПЛОЩАДКУ",32,87,18,WHITE);
@@ -158,10 +207,13 @@ int main(){
  label("ENTER   Начать     ESC   Выход",28,h-54,19,WHITE);
  DrawRectangle(401,h-83,425,57,ink);label("ЦЕЛЬ    Снести 65% блоков",421,h-70,25,lime);
  }else{
+ DrawRectangle(w-310,h-110,290,48,ink);
+ label(TextFormat("1 / 2 / 3    %s",gear[mode]),w-295,h-100,22,neon[mode]);
+ DrawRectangle(w-310,h-65,290*(1-Clamp(cool/1.1,0,1)),4,neon[mode]);
  DrawRectangle(15,15,330,84,ink);label(names[level],30,23,23,WHITE);
  label(score>=65?"ГОТОВО  /  Свободная игра":TextFormat("СНЕСЕНО    %d%%  /  65%%",score),30,53,18,lime);
  DrawRectangle(30,81,300,5,GRAY);DrawRectangle(30,81,300*score/100,5,lime);
- DrawRectangle(0,h-46,w,46,ink);label("WASD   Ход    SHIFT   Бег    ЛКМ / ПКМ   Малый / большой снос    F   Полёт    R   Сброс    ESC   Карты",16,h-33,16,WHITE);
+ DrawRectangle(0,h-46,w,46,ink);label("WASD   Ход    SHIFT   Бег    ЛКМ / ПКМ   Оружие / мощный снос    F   Полёт    R   Сброс    ESC   Карты",16,h-33,16,WHITE);
  if(fly)label("SPACE  +     CTRL  -",w-230,28,21,ink);
  DrawCircle(w/2,h/2,5,ink);DrawCircle(w/2,h/2,3,cool>0?ORANGE:lime);}
  EndDrawing();}
