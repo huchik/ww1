@@ -1,0 +1,3 @@
+spriteTypes = {
+    spriteType = { name = "GFX_jg_record" texturefile = "gfx/interface/july/jg_record.dds" noOfFrames = 2 }
+}

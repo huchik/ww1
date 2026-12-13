@@ -1,0 +1,3 @@
+music_station = "jg_radio"
+music = { song = "jg_hymn" chance = { base = 1 } }
+music = { song = "jg_path_song" chance = { base = 1 } }
