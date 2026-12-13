@@ -1,3 +1,92 @@
 music_station = "jg_radio"
-music = { song = "jg_hymn" chance = { base = 1 } }
-music = { song = "jg_path_song" chance = { base = 1 } }
+music = {
+    song = "jg_hymn"
+    chance = {
+        base = 1
+        modifier = { factor = 3 original_tag = SOV }
+    }
+}
+music = {
+    song = "jg_path_song"
+    chance = {
+        base = 1
+        modifier = { factor = 2 has_war = no }
+    }
+}
+music = {
+    song = "jg_disc_ger"
+    chance = {
+        base = 1
+        modifier = { factor = 3 original_tag = GER }
+    }
+}
+music = {
+    song = "jg_disc_at"
+    chance = {
+        base = 1
+        modifier = { factor = 3 original_tag = AUS }
+    }
+}
+music = {
+    song = "jg_disc_fr"
+    chance = {
+        base = 1
+        modifier = { factor = 3 original_tag = FRA }
+    }
+}
+music = {
+    song = "jg_disc_ser"
+    chance = {
+        base = 1
+        modifier = { factor = 3 original_tag = SER }
+    }
+}
+music = {
+    song = "jg_disc_it"
+    chance = {
+        base = 1
+        modifier = { factor = 3 original_tag = ITA }
+    }
+}
+music = {
+    song = "jg_disc_slava"
+    chance = {
+        base = 1
+        modifier = { factor = 3 original_tag = SOV }
+    }
+}
+music = {
+    song = "jg_disc_ot"
+    chance = {
+        base = 1
+        modifier = { factor = 2 has_war = no }
+    }
+}
+music = {
+    song = "jg_disc_ave"
+    chance = {
+        base = 1
+        modifier = { factor = 2 has_war = no }
+    }
+}
+music = {
+    song = "jg_disc_christ"
+    chance = {
+        base = 1
+        modifier = { factor = 2 has_war = no }
+    }
+}
+music = {
+    song = "jg_disc_silent"
+    chance = {
+        base = 1
+        modifier = { factor = 6 date > 1914.12.19 date < 1915.1.8 }
+    }
+}
+music = {
+    song = "jg_disc_tip"
+    chance = {
+        base = 1
+        modifier = { factor = 2 has_war = yes }
+    }
+}

@@ -1,2 +1,13 @@
 music = { name = "jg_hymn" file = "jg_hymn.ogg" volume = 0.65 }
 music = { name = "jg_path_song" file = "jg_path_song.ogg" volume = 0.65 }
+music = { name = "jg_disc_ger" file = "jg_disc_ger.ogg" volume = 0.65 }
+music = { name = "jg_disc_at" file = "jg_disc_at.ogg" volume = 0.65 }
+music = { name = "jg_disc_fr" file = "jg_disc_fr.ogg" volume = 0.65 }
+music = { name = "jg_disc_ser" file = "jg_disc_ser.ogg" volume = 0.65 }
+music = { name = "jg_disc_it" file = "jg_disc_it.ogg" volume = 0.65 }
+music = { name = "jg_disc_slava" file = "jg_disc_slava.ogg" volume = 0.65 }
+music = { name = "jg_disc_ot" file = "jg_disc_ot.ogg" volume = 0.65 }
+music = { name = "jg_disc_ave" file = "jg_disc_ave.ogg" volume = 0.65 }
+music = { name = "jg_disc_christ" file = "jg_disc_christ.ogg" volume = 0.65 }
+music = { name = "jg_disc_silent" file = "jg_disc_silent.ogg" volume = 0.65 }
+music = { name = "jg_disc_tip" file = "jg_disc_tip.ogg" volume = 0.65 }

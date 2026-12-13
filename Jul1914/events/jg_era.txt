@@ -477,3 +477,23 @@ news_event = {
         name = era.57.a
     }
 }
+
+country_event = {
+    id = era.60
+    is_triggered_only = yes
+    title = era.60.t
+    desc = era.60.d
+    picture = GFX_jg_christmas
+    option = {
+        name = era.60.a
+        hidden_effect = { scoped_play_song = "jg_disc_silent" }
+    }
+    option = {
+        name = era.60.b
+        hidden_effect = { scoped_play_song = "jg_disc_ot" }
+    }
+    option = {
+        name = era.60.c
+        ai_chance = { factor = 100 }
+    }
+}

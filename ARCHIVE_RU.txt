@@ -1384,3 +1384,72 @@ https://commons.wikimedia.org/wiki/File:Karl_Renner_1-E-901_(cropped).jpg
 «Боже, Царя храни!» — исполнитель в названии файла не указан.
 «Ой, счастливый этот путь» — хор братии Свято-Успенского мужского монастыря.
 Громкость обеих фонограмм выровнена при переводе из MP3 в Ogg Vorbis.
+
+ГРАММОФОН   •   1.2.1
+
+christmas  •  Christmas_Truce_1914_IWM_Q_50719.jpg
+Гарольд Бёрдж Робсон (Harold Burge Robson), 1914. Imperial War Museums, Q 50719.
+Общественное достояние. Фотография подготовлена под формат окна события.
+https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg
+
+Новые фонограммы получены из Wikimedia Commons. В игровом издании каждая
+запись преобразована в Ogg Vorbis, стерео, 44,1 кГц, с выравниванием громкости.
+Для старых записей Германии, Австро-Венгрии, Италии и «Типперэри» также
+отфильтрован низкочастотный гул. Указанная под каждой записью лицензия
+распространяется и на её обработанную версию. Условия разных фонограмм
+применяются отдельно. Исполнители и архивы не связаны с проектом.
+
+jg_disc_ger.ogg  •  Германия • Славься в венце победы  •  2:53
+Heil dir im Siegerkranz. Генрих Ахляйтнер (Heinrich Achleitner), до 1917 года.
+Общественное достояние по данным Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Heil_Dir_Im_Siegerkranz_(old_recording).ogg
+
+jg_disc_at.ogg  •  Австро-Венгрия • Боже, храни императора  •  2:58
+Gott erhalte, Gott beschütze. Музыка Йозефа Гайдна. Запись 1910-х годов, исполнитель неизвестен.
+Общественное достояние по данным Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Gott_erhalte,_Gott_besch%C3%BCtze_--_Kaiserhymne_(1910's_recording).ogg
+
+jg_disc_fr.ogg  •  Франция • Марсельеза  •  1:19
+La Marseillaise. Клод Жозеф Руже де Лиль. Оркестр ВМС США (United States Navy Band).
+Общественное достояние по данным Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:La_Marseillaise.ogg
+
+jg_disc_ser.ogg  •  Сербия • Боже правде  •  1:45
+Боже правде. Музыка Даворина Енко. Оркестр ВМС США (United States Navy Band). Версия от 1 ноября 2017 года.
+Общественное достояние по данным Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:National_anthem_of_Serbia,_performed_by_the_United_States_Navy_Band.wav
+
+jg_disc_it.ogg  •  Италия • Королевский марш  •  3:12
+Marcia Reale. Джузеппе Габетти. Историческая запись из личного архива Vanzanten, версия от 17 июля 2015 года.
+Общественное достояние по данным Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Marcia_Reale.ogg
+
+jg_disc_slava.ogg  •  Коль славен наш Господь в Сионе  •  1:33
+Дмитрий Бортнянский. Переложение Мишеля Рондо (Michel Rondeau) для двух труб и двух тромбонов. Цифровое исполнение, IMSLP № 341240.
+CC BY 4.0 • https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:How_Glorious_Is_Our_Lord_in_Zion_-_For_2_Trumpets_and_2_Trombones_(Synthesized).ogg
+
+jg_disc_ot.ogg  •  Отче наш • Григорианский хорал  •  1:15
+Pater Noster. Schola Gregoriana, семинария в Олтажеве (Ołtarzew), Польша. Дирижёр о. Дариуш Смолярек (Dariusz Smolarek).
+CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Pater_Noster.ogg
+
+jg_disc_ave.ogg  •  Франц Шуберт • Аве Мария  •  6:06
+Ellens dritter Gesang. Франц Шуберт, D 839. Доротея Файне (Dorothea Fayne), вокал. Уве Штрайбель (Uwe Streibel), фортепиано.
+CC BY 3.0 • https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Franz_Schubert_-_Ellens_dritter_Gesang.oga
+
+jg_disc_christ.ogg  •  Христос воскрес сегодня • Пасхальный гимн  •  2:22
+Jesus Christ Is Risen Today. Аранжировка и инструментальное исполнение Richard MS Irwin, Hymns Without Words, 2008. https://www.hymnswithoutwords.com/
+CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:HWW_Jesus_Christ_is_risen_today.ogg
+
+jg_disc_silent.ogg  •  Тихая ночь • Рождественский хор  •  2:30
+Silent Night. Франц Ксавер Грубер, Йозеф Мор. United States Army Chorus, Christmas With The Chorus, 2010. Аранжировка Samuel R. Loboda и Dwayne S. Milburn.
+Общественное достояние по данным Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Silent_Night_(choral).ogg
+
+jg_disc_tip.ogg  •  Долог путь до Типперэри • 1915  •  3:50
+It’s a Long Way to Tipperary. Джек Джадж и Гарри Уильямс. Альберт Фаррингтон (Albert Farrington), 1915. Версия с удалением статического шума.
+Общественное достояние по данным Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Albert_Farrington_-_It's_a_Long_Long_Way_to_Tipperary_-_1915_-_remastered.oga
