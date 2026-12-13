@@ -232,7 +232,7 @@ characters = {
             idea_token = jg_trotsky
             cost = 100
             traits = { communist_revolutionary }
-            available = { date > 1917.4.30 }
+            available = { OR = { date > 1917.4.30 has_country_flag = jg_red_side } }
         }
     }
     jg_bethmann = {

@@ -392,6 +392,51 @@ jg_revolt_red = {
             keep_all_characters = yes
             PREV = {
                 if = {
+                    limit = { has_character = jg_stolypin }
+                    if = { limit = { has_idea = jg_stolypin } remove_ideas = jg_stolypin }
+                    jg_stolypin = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_sazonov }
+                    if = { limit = { has_idea = jg_sazonov } remove_ideas = jg_sazonov }
+                    jg_sazonov = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_witte }
+                    if = { limit = { has_idea = jg_min_witte } remove_ideas = jg_min_witte }
+                    jg_min_witte = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_kokov }
+                    if = { limit = { has_idea = jg_min_kokov } remove_ideas = jg_min_kokov }
+                    jg_min_kokov = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_milyukov }
+                    if = { limit = { has_idea = jg_min_milyukov } remove_ideas = jg_min_milyukov }
+                    jg_min_milyukov = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_guchkov }
+                    if = { limit = { has_idea = jg_min_guchkov } remove_ideas = jg_min_guchkov }
+                    jg_min_guchkov = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_lvov }
+                    if = { limit = { has_idea = jg_min_lvov } remove_ideas = jg_min_lvov }
+                    jg_min_lvov = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_rodzianko }
+                    if = { limit = { has_idea = jg_min_rodzianko } remove_ideas = jg_min_rodzianko }
+                    jg_min_rodzianko = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_krivo }
+                    if = { limit = { has_idea = jg_min_krivo } remove_ideas = jg_min_krivo }
+                    jg_min_krivo = { set_nationality = PREV.PREV }
+                }
+                if = {
                     limit = { has_character = jg_kolchak }
                     jg_kolchak = { set_nationality = PREV.PREV }
                 }
@@ -478,11 +523,52 @@ jg_revolt_white = {
             keep_all_characters = yes
             PREV = {
                 if = {
+                    limit = { has_character = jg_min_sverdlov }
+                    if = { limit = { has_idea = jg_min_sverdlov } remove_ideas = jg_min_sverdlov }
+                    jg_min_sverdlov = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_kollontai }
+                    if = { limit = { has_idea = jg_min_kollontai } remove_ideas = jg_min_kollontai }
+                    jg_min_kollontai = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_lunach }
+                    if = { limit = { has_idea = jg_min_lunach } remove_ideas = jg_min_lunach }
+                    jg_min_lunach = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_bukharin }
+                    if = { limit = { has_idea = jg_min_bukharin } remove_ideas = jg_min_bukharin }
+                    jg_min_bukharin = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_dzerzh }
+                    if = { limit = { has_idea = jg_min_dzerzh } remove_ideas = jg_min_dzerzh }
+                    jg_min_dzerzh = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_krasin }
+                    if = { limit = { has_idea = jg_min_krasin } remove_ideas = jg_min_krasin }
+                    jg_min_krasin = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_chicherin }
+                    if = { limit = { has_idea = jg_min_chicherin } remove_ideas = jg_min_chicherin }
+                    jg_min_chicherin = { set_nationality = PREV.PREV }
+                }
+                if = {
+                    limit = { has_character = jg_min_stalin }
+                    if = { limit = { has_idea = jg_min_stalin } remove_ideas = jg_min_stalin }
+                    jg_min_stalin = { set_nationality = PREV.PREV }
+                }
+                if = {
                     limit = { has_character = jg_lenin }
                     jg_lenin = { set_nationality = PREV.PREV }
                 }
                 if = {
                     limit = { has_character = jg_trotsky }
+                    if = { limit = { has_idea = jg_trotsky } remove_ideas = jg_trotsky }
                     jg_trotsky = { set_nationality = PREV.PREV }
                 }
                 if = {

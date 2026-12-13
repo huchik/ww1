@@ -65,3 +65,19 @@ if = {
     limit = { has_start_date > 1912.1.1 }
     set_technology = { jg_res_care0 = 1 jg_res_plant0 = 1 jg_res_phone0 = 1 jg_res_foot0 = 1 jg_res_engineer0 = 1 jg_res_build0 = 1 jg_res_drill1 = 1 jg_res_foot1 = 1 jg_res_plant1 = 1 jg_res_math0 = 1 jg_res_science0 = 1 jg_res_engineer1 = 1 jg_res_motor0 = 1 jg_res_motor1 = 1 jg_res_train1 = 1 jg_res_pilots0 = 1 jg_res_care1 = 1 jg_res_fort0 = 1 jg_res_scout0 = 1 }
 }
+
+recruit_character = jg_min_witte
+recruit_character = jg_min_kokov
+recruit_character = jg_min_milyukov
+recruit_character = jg_min_guchkov
+recruit_character = jg_min_lvov
+recruit_character = jg_min_rodzianko
+recruit_character = jg_min_krivo
+recruit_character = jg_min_sverdlov
+recruit_character = jg_min_kollontai
+recruit_character = jg_min_lunach
+recruit_character = jg_min_bukharin
+recruit_character = jg_min_dzerzh
+recruit_character = jg_min_krasin
+recruit_character = jg_min_chicherin
+recruit_character = jg_min_stalin

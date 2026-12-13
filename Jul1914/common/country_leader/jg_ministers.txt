@@ -1,0 +1,122 @@
+leader_traits = {
+    jg_office_rail = {
+        random = no
+        production_speed_infrastructure_factor = 0.15 supply_factor = 0.06
+        ai_will_do = { base = 1 }
+    }
+    jg_office_treasury = {
+        random = no
+        consumer_goods_factor = -0.07 political_power_gain = 0.05
+        ai_will_do = { base = 1 }
+    }
+    jg_office_diplomacy = {
+        random = no
+        improve_relations_maintain_cost_factor = -0.35 political_power_gain = 0.08
+        ai_will_do = { base = 1 }
+    }
+    jg_office_mobilise = {
+        random = no
+        mobilization_speed = 0.15 training_time_army_factor = -0.05
+        ai_will_do = { base = 1 }
+    }
+    jg_office_relief = {
+        random = no
+        stability_factor = 0.04 supply_consumption_factor = -0.04
+        ai_will_do = { base = 1 }
+    }
+    jg_office_chair = {
+        random = no
+        political_power_gain = 0.18 stability_factor = 0.02
+        ai_will_do = { base = 1 }
+    }
+    jg_office_rural = {
+        random = no
+        local_resources_factor = 0.06 monthly_population = 0.08
+        ai_will_do = { base = 1 }
+    }
+    jg_office_party = {
+        random = no
+        political_power_factor = 0.10 drift_defence_factor = 0.15
+        ai_will_do = { base = 1 }
+    }
+    jg_office_welfare = {
+        random = no
+        stability_factor = 0.06 monthly_population = 0.05
+        ai_will_do = { base = 1 }
+    }
+    jg_office_education = {
+        random = no
+        research_speed_factor = 0.035 stability_factor = 0.025
+        ai_will_do = { base = 1 }
+    }
+    jg_office_editor = {
+        random = no
+        political_power_gain = 0.12 drift_defence_factor = 0.10
+        ai_will_do = { base = 1 }
+    }
+    jg_office_internal = {
+        random = no
+        drift_defence_factor = 0.20 stability_factor = 0.045
+        ai_will_do = { base = 1 }
+    }
+    jg_office_trade = {
+        random = no
+        trade_opinion_factor = 0.20 local_resources_factor = 0.07
+        ai_will_do = { base = 1 }
+    }
+    jg_office_national = {
+        random = no
+        stability_factor = 0.04 political_power_factor = 0.05
+        ai_will_do = { base = 1 }
+    }
+    jg_office_materials = {
+        random = no
+        local_resources_factor = 0.08 industrial_capacity_factory = 0.05
+        ai_will_do = { base = 1 }
+    }
+    jg_office_union = {
+        random = no
+        stability_factor = 0.035 production_factory_efficiency_gain_factor = 0.08
+        ai_will_do = { base = 1 }
+    }
+    jg_office_fleet = {
+        random = no
+        industrial_capacity_dockyard = 0.12
+        ai_will_do = { base = 1 }
+    }
+    jg_office_foreign = {
+        random = no
+        trade_opinion_factor = 0.15 improve_relations_maintain_cost_factor = -0.25 political_power_gain = 0.05
+        ai_will_do = { base = 1 }
+    }
+    jg_office_labour = {
+        random = no
+        production_factory_max_efficiency_factor = 0.035 stability_factor = 0.025
+        ai_will_do = { base = 1 }
+    }
+    jg_office_peace = {
+        random = no
+        stability_factor = 0.08 war_support_factor = -0.04
+        ai_will_do = { base = 1 }
+    }
+    jg_office_industry = {
+        random = no
+        industrial_capacity_factory = 0.08 production_factory_efficiency_gain_factor = 0.04
+        ai_will_do = { base = 1 }
+    }
+    jg_office_science = {
+        random = no
+        research_speed_factor = 0.065
+        ai_will_do = { base = 1 }
+    }
+    jg_office_law = {
+        random = no
+        political_power_gain = 0.08 stability_factor = 0.04
+        ai_will_do = { base = 1 }
+    }
+    jg_office_local = {
+        random = no
+        production_speed_buildings_factor = 0.065 stability_factor = 0.02
+        ai_will_do = { base = 1 }
+    }
+}

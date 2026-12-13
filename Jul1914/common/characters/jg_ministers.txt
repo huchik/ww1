@@ -1,0 +1,1474 @@
+characters = {
+    jg_min_witte = {
+        name = jg_min_witte
+        portraits = {
+            civilian = { large = GFX_jg_min_witte small = GFX_jg_min_witte_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_witte
+            cost = 125
+            traits = { jg_office_rail }
+            available = { NOT = { has_country_flag = jg_red_side } date < 1915.3.13 }
+        }
+    }
+    jg_min_kokov = {
+        name = jg_min_kokov
+        portraits = {
+            civilian = { large = GFX_jg_min_kokov small = GFX_jg_min_kokov_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_kokov
+            cost = 125
+            traits = { jg_office_treasury }
+            available = { NOT = { has_country_flag = jg_red_side } }
+        }
+    }
+    jg_min_milyukov = {
+        name = jg_min_milyukov
+        portraits = {
+            civilian = { large = GFX_jg_min_milyukov small = GFX_jg_min_milyukov_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_milyukov
+            cost = 75
+            traits = { jg_office_diplomacy }
+            available = { NOT = { has_country_flag = jg_red_side } }
+        }
+    }
+    jg_min_guchkov = {
+        name = jg_min_guchkov
+        portraits = {
+            civilian = { large = GFX_jg_min_guchkov small = GFX_jg_min_guchkov_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_guchkov
+            cost = 100
+            traits = { jg_office_mobilise }
+            available = { NOT = { has_country_flag = jg_red_side } }
+        }
+    }
+    jg_min_lvov = {
+        name = jg_min_lvov
+        portraits = {
+            civilian = { large = GFX_jg_min_lvov small = GFX_jg_min_lvov_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_lvov
+            cost = 100
+            traits = { jg_office_relief }
+            available = { NOT = { has_country_flag = jg_red_side } }
+        }
+    }
+    jg_min_rodzianko = {
+        name = jg_min_rodzianko
+        portraits = {
+            civilian = { large = GFX_jg_min_rodzianko small = GFX_jg_min_rodzianko_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_rodzianko
+            cost = 125
+            traits = { jg_office_chair }
+            available = { NOT = { has_country_flag = jg_red_side } }
+        }
+    }
+    jg_min_krivo = {
+        name = jg_min_krivo
+        portraits = {
+            civilian = { large = GFX_jg_min_krivo small = GFX_jg_min_krivo_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_krivo
+            cost = 100
+            traits = { jg_office_rural }
+            available = { NOT = { has_country_flag = jg_red_side } date < 1921.10.28 }
+        }
+    }
+    jg_min_sverdlov = {
+        name = jg_min_sverdlov
+        portraits = {
+            civilian = { large = GFX_jg_min_sverdlov small = GFX_jg_min_sverdlov_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_sverdlov
+            cost = 100
+            traits = { jg_office_party }
+            available = { has_country_flag = jg_red_side }
+        }
+    }
+    jg_min_kollontai = {
+        name = jg_min_kollontai
+        gender = female
+        portraits = {
+            civilian = { large = GFX_jg_min_kollontai small = GFX_jg_min_kollontai_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_kollontai
+            cost = 100
+            traits = { jg_office_welfare }
+            available = { has_country_flag = jg_red_side }
+        }
+    }
+    jg_min_lunach = {
+        name = jg_min_lunach
+        portraits = {
+            civilian = { large = GFX_jg_min_lunach small = GFX_jg_min_lunach_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_lunach
+            cost = 100
+            traits = { jg_office_education }
+            available = { has_country_flag = jg_red_side }
+        }
+    }
+    jg_min_bukharin = {
+        name = jg_min_bukharin
+        portraits = {
+            civilian = { large = GFX_jg_min_bukharin small = GFX_jg_min_bukharin_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_bukharin
+            cost = 75
+            traits = { jg_office_editor }
+            available = { has_country_flag = jg_red_side }
+        }
+    }
+    jg_min_dzerzh = {
+        name = jg_min_dzerzh
+        portraits = {
+            civilian = { large = GFX_jg_min_dzerzh small = GFX_jg_min_dzerzh_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_dzerzh
+            cost = 100
+            traits = { jg_office_internal }
+            available = { has_country_flag = jg_red_side }
+        }
+    }
+    jg_min_krasin = {
+        name = jg_min_krasin
+        portraits = {
+            civilian = { large = GFX_jg_min_krasin small = GFX_jg_min_krasin_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_krasin
+            cost = 100
+            traits = { jg_office_trade }
+            available = { has_country_flag = jg_red_side }
+        }
+    }
+    jg_min_chicherin = {
+        name = jg_min_chicherin
+        portraits = {
+            civilian = { large = GFX_jg_min_chicherin small = GFX_jg_min_chicherin_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_chicherin
+            cost = 75
+            traits = { jg_office_diplomacy }
+            available = { has_country_flag = jg_red_side }
+        }
+    }
+    jg_min_stalin = {
+        name = jg_min_stalin
+        portraits = {
+            civilian = { large = GFX_jg_min_stalin small = GFX_jg_min_stalin_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_stalin
+            cost = 100
+            traits = { jg_office_national }
+            available = { has_country_flag = jg_red_side }
+        }
+    }
+    jg_min_rathenau = {
+        name = jg_min_rathenau
+        portraits = {
+            civilian = { large = GFX_jg_min_rathenau small = GFX_jg_min_rathenau_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_rathenau
+            cost = 125
+            traits = { jg_office_materials }
+            available = { date < 1922.6.24 }
+        }
+    }
+    jg_min_erzberger = {
+        name = jg_min_erzberger
+        portraits = {
+            civilian = { large = GFX_jg_min_erzberger small = GFX_jg_min_erzberger_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_erzberger
+            cost = 125
+            traits = { jg_office_treasury }
+            available = { date < 1921.8.26 }
+        }
+    }
+    jg_min_ebert = {
+        name = jg_min_ebert
+        portraits = {
+            civilian = { large = GFX_jg_min_ebert small = GFX_jg_min_ebert_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_ebert
+            cost = 100
+            traits = { jg_office_union }
+            available = { date < 1925.2.28 }
+        }
+    }
+    jg_min_stresemann = {
+        name = jg_min_stresemann
+        portraits = {
+            civilian = { large = GFX_jg_min_stresemann small = GFX_jg_min_stresemann_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_stresemann
+            cost = 100
+            traits = { jg_office_trade }
+        }
+    }
+    jg_min_tirpitz = {
+        name = jg_min_tirpitz
+        portraits = {
+            civilian = { large = GFX_jg_min_tirpitz small = GFX_jg_min_tirpitz_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_tirpitz
+            cost = 100
+            traits = { jg_office_fleet }
+        }
+    }
+    jg_min_luxemburg = {
+        name = jg_min_luxemburg
+        gender = female
+        portraits = {
+            civilian = { large = GFX_jg_min_luxemburg small = GFX_jg_min_luxemburg_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_luxemburg
+            cost = 75
+            traits = { jg_office_editor }
+            available = { date < 1919.1.15 }
+        }
+    }
+    jg_min_delbruck = {
+        name = jg_min_delbruck
+        portraits = {
+            civilian = { large = GFX_jg_min_delbruck small = GFX_jg_min_delbruck_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_delbruck
+            cost = 100
+            traits = { jg_office_internal }
+            available = { date < 1921.12.17 }
+        }
+    }
+    jg_min_tisza = {
+        name = jg_min_tisza
+        portraits = {
+            civilian = { large = GFX_jg_min_tisza small = GFX_jg_min_tisza_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_tisza
+            cost = 125
+            traits = { jg_office_chair }
+            available = { date < 1918.10.31 }
+        }
+    }
+    jg_min_stur = {
+        name = jg_min_stur
+        portraits = {
+            civilian = { large = GFX_jg_min_stur small = GFX_jg_min_stur_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_stur
+            cost = 100
+            traits = { jg_office_internal }
+            available = { date < 1916.10.21 }
+        }
+    }
+    jg_min_czernin = {
+        name = jg_min_czernin
+        portraits = {
+            civilian = { large = GFX_jg_min_czernin small = GFX_jg_min_czernin_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_czernin
+            cost = 75
+            traits = { jg_office_diplomacy }
+        }
+    }
+    jg_min_adl = {
+        name = jg_min_adl
+        portraits = {
+            civilian = { large = GFX_jg_min_adl small = GFX_jg_min_adl_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_adl
+            cost = 100
+            traits = { jg_office_union }
+            available = { date < 1918.11.11 }
+        }
+    }
+    jg_min_bilinski = {
+        name = jg_min_bilinski
+        portraits = {
+            civilian = { large = GFX_jg_min_bilinski small = GFX_jg_min_bilinski_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_bilinski
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_aeh = {
+        name = jg_min_aeh
+        portraits = {
+            civilian = { large = GFX_jg_min_aeh small = GFX_jg_min_aeh_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_aeh
+            cost = 75
+            traits = { jg_office_foreign }
+            available = { date < 1912.2.17 }
+        }
+    }
+    jg_min_briand = {
+        name = jg_min_briand
+        portraits = {
+            civilian = { large = GFX_jg_min_briand small = GFX_jg_min_briand_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_briand
+            cost = 75
+            traits = { jg_office_diplomacy }
+        }
+    }
+    jg_min_viviani = {
+        name = jg_min_viviani
+        portraits = {
+            civilian = { large = GFX_jg_min_viviani small = GFX_jg_min_viviani_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_viviani
+            cost = 100
+            traits = { jg_office_labour }
+        }
+    }
+    jg_min_caillaux = {
+        name = jg_min_caillaux
+        portraits = {
+            civilian = { large = GFX_jg_min_caillaux small = GFX_jg_min_caillaux_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_caillaux
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_jaures = {
+        name = jg_min_jaures
+        portraits = {
+            civilian = { large = GFX_jg_min_jaures small = GFX_jg_min_jaures_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_jaures
+            cost = 75
+            traits = { jg_office_peace }
+            available = { date < 1914.7.31 }
+        }
+    }
+    jg_min_thomas = {
+        name = jg_min_thomas
+        portraits = {
+            civilian = { large = GFX_jg_min_thomas small = GFX_jg_min_thomas_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_thomas
+            cost = 125
+            traits = { jg_office_industry }
+            available = { date > 1914.8.25 }
+        }
+    }
+    jg_min_ribot = {
+        name = jg_min_ribot
+        portraits = {
+            civilian = { large = GFX_jg_min_ribot small = GFX_jg_min_ribot_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_ribot
+            cost = 125
+            traits = { jg_office_chair }
+            available = { date < 1923.1.13 }
+        }
+    }
+    jg_min_curie = {
+        name = jg_min_curie
+        gender = female
+        portraits = {
+            civilian = { large = GFX_jg_min_curie small = GFX_jg_min_curie_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_curie
+            cost = 125
+            traits = { jg_office_science }
+        }
+    }
+    jg_min_asquith = {
+        name = jg_min_asquith
+        portraits = {
+            civilian = { large = GFX_jg_min_asquith small = GFX_jg_min_asquith_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_asquith
+            cost = 125
+            traits = { jg_office_chair }
+        }
+    }
+    jg_min_lloyd = {
+        name = jg_min_lloyd
+        portraits = {
+            civilian = { large = GFX_jg_min_lloyd small = GFX_jg_min_lloyd_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_lloyd
+            cost = 125
+            traits = { jg_office_industry }
+        }
+    }
+    jg_min_churchill = {
+        name = jg_min_churchill
+        portraits = {
+            civilian = { large = GFX_jg_min_churchill small = GFX_jg_min_churchill_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_churchill
+            cost = 100
+            traits = { jg_office_fleet }
+        }
+    }
+    jg_min_bonarlaw = {
+        name = jg_min_bonarlaw
+        portraits = {
+            civilian = { large = GFX_jg_min_bonarlaw small = GFX_jg_min_bonarlaw_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_bonarlaw
+            cost = 100
+            traits = { jg_office_trade }
+            available = { date < 1923.10.30 }
+        }
+    }
+    jg_min_henderson = {
+        name = jg_min_henderson
+        portraits = {
+            civilian = { large = GFX_jg_min_henderson small = GFX_jg_min_henderson_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_henderson
+            cost = 100
+            traits = { jg_office_union }
+        }
+    }
+    jg_min_webb = {
+        name = jg_min_webb
+        gender = female
+        portraits = {
+            civilian = { large = GFX_jg_min_webb small = GFX_jg_min_webb_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_webb
+            cost = 100
+            traits = { jg_office_welfare }
+        }
+    }
+    jg_min_balfour = {
+        name = jg_min_balfour
+        portraits = {
+            civilian = { large = GFX_jg_min_balfour small = GFX_jg_min_balfour_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_balfour
+            cost = 75
+            traits = { jg_office_foreign }
+        }
+    }
+    jg_min_giolitti = {
+        name = jg_min_giolitti
+        portraits = {
+            civilian = { large = GFX_jg_min_giolitti small = GFX_jg_min_giolitti_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_giolitti
+            cost = 125
+            traits = { jg_office_chair }
+        }
+    }
+    jg_min_sonnino = {
+        name = jg_min_sonnino
+        portraits = {
+            civilian = { large = GFX_jg_min_sonnino small = GFX_jg_min_sonnino_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_sonnino
+            cost = 75
+            traits = { jg_office_diplomacy }
+            available = { date < 1922.11.24 }
+        }
+    }
+    jg_min_nitti = {
+        name = jg_min_nitti
+        portraits = {
+            civilian = { large = GFX_jg_min_nitti small = GFX_jg_min_nitti_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_nitti
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_orlando = {
+        name = jg_min_orlando
+        portraits = {
+            civilian = { large = GFX_jg_min_orlando small = GFX_jg_min_orlando_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_orlando
+            cost = 100
+            traits = { jg_office_law }
+        }
+    }
+    jg_min_turati = {
+        name = jg_min_turati
+        portraits = {
+            civilian = { large = GFX_jg_min_turati small = GFX_jg_min_turati_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_turati
+            cost = 100
+            traits = { jg_office_union }
+        }
+    }
+    jg_min_marconi = {
+        name = jg_min_marconi
+        portraits = {
+            civilian = { large = GFX_jg_min_marconi small = GFX_jg_min_marconi_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_marconi
+            cost = 125
+            traits = { jg_office_science }
+        }
+    }
+    jg_min_galli = {
+        name = jg_min_galli
+        portraits = {
+            civilian = { large = GFX_jg_min_galli small = GFX_jg_min_galli_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_galli
+            cost = 100
+            traits = { jg_office_education }
+        }
+    }
+    jg_min_said = {
+        name = jg_min_said
+        portraits = {
+            civilian = { large = GFX_jg_min_said small = GFX_jg_min_said_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_said
+            cost = 75
+            traits = { jg_office_foreign }
+        }
+    }
+    jg_min_ziya = {
+        name = jg_min_ziya
+        portraits = {
+            civilian = { large = GFX_jg_min_ziya small = GFX_jg_min_ziya_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_ziya
+            cost = 100
+            traits = { jg_office_national }
+            available = { date < 1924.10.25 }
+        }
+    }
+    jg_min_halide = {
+        name = jg_min_halide
+        gender = female
+        portraits = {
+            civilian = { large = GFX_jg_min_halide small = GFX_jg_min_halide_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_halide
+            cost = 100
+            traits = { jg_office_education }
+        }
+    }
+    jg_min_ahmed = {
+        name = jg_min_ahmed
+        portraits = {
+            civilian = { large = GFX_jg_min_ahmed small = GFX_jg_min_ahmed_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_ahmed
+            cost = 125
+            traits = { jg_office_chair }
+        }
+    }
+    jg_min_sinan = {
+        name = jg_min_sinan
+        portraits = {
+            civilian = { large = GFX_jg_min_sinan small = GFX_jg_min_sinan_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_sinan
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_kamil = {
+        name = jg_min_kamil
+        portraits = {
+            civilian = { large = GFX_jg_min_kamil small = GFX_jg_min_kamil_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_kamil
+            cost = 75
+            traits = { jg_office_diplomacy }
+            available = { date < 1913.11.14 }
+        }
+    }
+    jg_min_prince = {
+        name = jg_min_prince
+        portraits = {
+            civilian = { large = GFX_jg_min_prince small = GFX_jg_min_prince_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_prince
+            cost = 125
+            traits = { jg_office_local }
+        }
+    }
+    jg_min_mca = {
+        name = jg_min_mca
+        portraits = {
+            civilian = { large = GFX_jg_min_mca small = GFX_jg_min_mca_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_mca
+            cost = 125
+            traits = { jg_office_rail }
+        }
+    }
+    jg_min_lansing = {
+        name = jg_min_lansing
+        portraits = {
+            civilian = { large = GFX_jg_min_lansing small = GFX_jg_min_lansing_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_lansing
+            cost = 75
+            traits = { jg_office_foreign }
+        }
+    }
+    jg_min_house = {
+        name = jg_min_house
+        portraits = {
+            civilian = { large = GFX_jg_min_house small = GFX_jg_min_house_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_house
+            cost = 75
+            traits = { jg_office_diplomacy }
+        }
+    }
+    jg_min_houston = {
+        name = jg_min_houston
+        portraits = {
+            civilian = { large = GFX_jg_min_houston small = GFX_jg_min_houston_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_houston
+            cost = 100
+            traits = { jg_office_rural }
+        }
+    }
+    jg_min_hoover = {
+        name = jg_min_hoover
+        portraits = {
+            civilian = { large = GFX_jg_min_hoover small = GFX_jg_min_hoover_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_hoover
+            cost = 100
+            traits = { jg_office_relief }
+            available = { date > 1914.10.21 }
+        }
+    }
+    jg_min_baker = {
+        name = jg_min_baker
+        portraits = {
+            civilian = { large = GFX_jg_min_baker small = GFX_jg_min_baker_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_baker
+            cost = 100
+            traits = { jg_office_mobilise }
+            available = { date > 1916.3.8 }
+        }
+    }
+    jg_min_addams = {
+        name = jg_min_addams
+        gender = female
+        portraits = {
+            civilian = { large = GFX_jg_min_addams small = GFX_jg_min_addams_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_addams
+            cost = 100
+            traits = { jg_office_welfare }
+        }
+    }
+    jg_min_hara = {
+        name = jg_min_hara
+        portraits = {
+            civilian = { large = GFX_jg_min_hara small = GFX_jg_min_hara_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_hara
+            cost = 100
+            traits = { jg_office_party }
+            available = { date < 1921.11.4 }
+        }
+    }
+    jg_min_kato = {
+        name = jg_min_kato
+        portraits = {
+            civilian = { large = GFX_jg_min_kato small = GFX_jg_min_kato_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_kato
+            cost = 75
+            traits = { jg_office_diplomacy }
+        }
+    }
+    jg_min_takahashi = {
+        name = jg_min_takahashi
+        portraits = {
+            civilian = { large = GFX_jg_min_takahashi small = GFX_jg_min_takahashi_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_takahashi
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_yamamoto = {
+        name = jg_min_yamamoto
+        portraits = {
+            civilian = { large = GFX_jg_min_yamamoto small = GFX_jg_min_yamamoto_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_yamamoto
+            cost = 100
+            traits = { jg_office_fleet }
+        }
+    }
+    jg_min_inukai = {
+        name = jg_min_inukai
+        portraits = {
+            civilian = { large = GFX_jg_min_inukai small = GFX_jg_min_inukai_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_inukai
+            cost = 125
+            traits = { jg_office_chair }
+        }
+    }
+    jg_min_protic = {
+        name = jg_min_protic
+        portraits = {
+            civilian = { large = GFX_jg_min_protic small = GFX_jg_min_protic_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_protic
+            cost = 100
+            traits = { jg_office_internal }
+        }
+    }
+    jg_min_trumbic = {
+        name = jg_min_trumbic
+        portraits = {
+            civilian = { large = GFX_jg_min_trumbic small = GFX_jg_min_trumbic_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_trumbic
+            cost = 100
+            traits = { jg_office_national }
+            available = { date > 1915.4.29 }
+        }
+    }
+    jg_min_jovan = {
+        name = jg_min_jovan
+        portraits = {
+            civilian = { large = GFX_jg_min_jovan small = GFX_jg_min_jovan_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_jovan
+            cost = 100
+            traits = { jg_office_education }
+        }
+    }
+    jg_min_vesnic = {
+        name = jg_min_vesnic
+        portraits = {
+            civilian = { large = GFX_jg_min_vesnic small = GFX_jg_min_vesnic_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_vesnic
+            cost = 75
+            traits = { jg_office_diplomacy }
+            available = { date < 1921.5.15 }
+        }
+    }
+    jg_min_pasza = {
+        name = jg_min_pasza
+        portraits = {
+            civilian = { large = GFX_jg_min_pasza small = GFX_jg_min_pasza_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_pasza
+            cost = 75
+            traits = { jg_office_foreign }
+            available = { date < 1912.7.1 }
+        }
+    }
+    jg_min_vandervelde = {
+        name = jg_min_vandervelde
+        portraits = {
+            civilian = { large = GFX_jg_min_vandervelde small = GFX_jg_min_vandervelde_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_vandervelde
+            cost = 100
+            traits = { jg_office_union }
+        }
+    }
+    jg_min_hymans = {
+        name = jg_min_hymans
+        portraits = {
+            civilian = { large = GFX_jg_min_hymans small = GFX_jg_min_hymans_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_hymans
+            cost = 75
+            traits = { jg_office_diplomacy }
+        }
+    }
+    jg_min_francqui = {
+        name = jg_min_francqui
+        portraits = {
+            civilian = { large = GFX_jg_min_francqui small = GFX_jg_min_francqui_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_francqui
+            cost = 100
+            traits = { jg_office_relief }
+        }
+    }
+    jg_min_venizelos = {
+        name = jg_min_venizelos
+        portraits = {
+            civilian = { large = GFX_jg_min_venizelos small = GFX_jg_min_venizelos_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_venizelos
+            cost = 125
+            traits = { jg_office_chair }
+        }
+    }
+    jg_min_gounaris = {
+        name = jg_min_gounaris
+        portraits = {
+            civilian = { large = GFX_jg_min_gounaris small = GFX_jg_min_gounaris_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_gounaris
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_drag = {
+        name = jg_min_drag
+        portraits = {
+            civilian = { large = GFX_jg_min_drag small = GFX_jg_min_drag_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_drag
+            cost = 75
+            traits = { jg_office_foreign }
+            available = { date < 1920.7.31 }
+        }
+    }
+    jg_min_lion = {
+        name = jg_min_lion
+        portraits = {
+            civilian = { large = GFX_jg_min_lion small = GFX_jg_min_lion_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_lion
+            cost = 100
+            traits = { jg_office_rural }
+        }
+    }
+    jg_min_iorescu = {
+        name = jg_min_iorescu
+        portraits = {
+            civilian = { large = GFX_jg_min_iorescu small = GFX_jg_min_iorescu_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_iorescu
+            cost = 75
+            traits = { jg_office_diplomacy }
+        }
+    }
+    jg_min_tit = {
+        name = jg_min_tit
+        portraits = {
+            civilian = { large = GFX_jg_min_tit small = GFX_jg_min_tit_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_tit
+            cost = 125
+            traits = { jg_office_treasury }
+            available = { date > 1912.1.1 }
+        }
+    }
+    jg_min_maior = {
+        name = jg_min_maior
+        portraits = {
+            civilian = { large = GFX_jg_min_maior small = GFX_jg_min_maior_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_maior
+            cost = 100
+            traits = { jg_office_education }
+            available = { date < 1917.6.18 }
+        }
+    }
+    jg_min_carp = {
+        name = jg_min_carp
+        portraits = {
+            civilian = { large = GFX_jg_min_carp small = GFX_jg_min_carp_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_carp
+            cost = 125
+            traits = { jg_office_chair }
+            available = { date < 1919.6.19 }
+        }
+    }
+    jg_min_ivan = {
+        name = jg_min_ivan
+        portraits = {
+            civilian = { large = GFX_jg_min_ivan small = GFX_jg_min_ivan_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_ivan
+            cost = 100
+            traits = { jg_office_rural }
+            available = { date > 1918.11.30 }
+        }
+    }
+    jg_min_malin = {
+        name = jg_min_malin
+        portraits = {
+            civilian = { large = GFX_jg_min_malin small = GFX_jg_min_malin_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_malin
+            cost = 100
+            traits = { jg_office_law }
+        }
+    }
+    jg_min_stamb = {
+        name = jg_min_stamb
+        portraits = {
+            civilian = { large = GFX_jg_min_stamb small = GFX_jg_min_stamb_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_stamb
+            cost = 100
+            traits = { jg_office_rural }
+            available = { date < 1923.6.14 }
+        }
+    }
+    jg_min_geshov = {
+        name = jg_min_geshov
+        portraits = {
+            civilian = { large = GFX_jg_min_geshov small = GFX_jg_min_geshov_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_geshov
+            cost = 125
+            traits = { jg_office_treasury }
+            available = { date < 1924.3.11 }
+        }
+    }
+    jg_min_sun = {
+        name = jg_min_sun
+        portraits = {
+            civilian = { large = GFX_jg_min_sun small = GFX_jg_min_sun_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_sun
+            cost = 100
+            traits = { jg_office_national }
+            available = { date < 1925.3.12 }
+        }
+    }
+    jg_min_liang = {
+        name = jg_min_liang
+        portraits = {
+            civilian = { large = GFX_jg_min_liang small = GFX_jg_min_liang_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_liang
+            cost = 100
+            traits = { jg_office_education }
+        }
+    }
+    jg_min_gu = {
+        name = jg_min_gu
+        portraits = {
+            civilian = { large = GFX_jg_min_gu small = GFX_jg_min_gu_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_gu
+            cost = 75
+            traits = { jg_office_diplomacy }
+            available = { date > 1912.1.1 }
+        }
+    }
+    jg_min_tang = {
+        name = jg_min_tang
+        portraits = {
+            civilian = { large = GFX_jg_min_tang small = GFX_jg_min_tang_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_tang
+            cost = 125
+            traits = { jg_office_chair }
+        }
+    }
+    jg_min_fisher = {
+        name = jg_min_fisher
+        portraits = {
+            civilian = { large = GFX_jg_min_fisher small = GFX_jg_min_fisher_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_fisher
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_hughes = {
+        name = jg_min_hughes
+        portraits = {
+            civilian = { large = GFX_jg_min_hughes small = GFX_jg_min_hughes_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_hughes
+            cost = 100
+            traits = { jg_office_labour }
+        }
+    }
+    jg_min_pearce = {
+        name = jg_min_pearce
+        portraits = {
+            civilian = { large = GFX_jg_min_pearce small = GFX_jg_min_pearce_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_pearce
+            cost = 100
+            traits = { jg_office_mobilise }
+        }
+    }
+    jg_min_sifton = {
+        name = jg_min_sifton
+        portraits = {
+            civilian = { large = GFX_jg_min_sifton small = GFX_jg_min_sifton_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_sifton
+            cost = 125
+            traits = { jg_office_local }
+        }
+    }
+    jg_min_whiteca = {
+        name = jg_min_whiteca
+        portraits = {
+            civilian = { large = GFX_jg_min_whiteca small = GFX_jg_min_whiteca_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_whiteca
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_borden2 = {
+        name = jg_min_borden2
+        portraits = {
+            civilian = { large = GFX_jg_min_borden2 small = GFX_jg_min_borden2_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_borden2
+            cost = 75
+            traits = { jg_office_editor }
+        }
+    }
+    jg_min_canada = {
+        name = jg_min_canada
+        portraits = {
+            civilian = { large = GFX_jg_min_canada small = GFX_jg_min_canada_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_canada
+            cost = 100
+            traits = { jg_office_labour }
+        }
+    }
+    jg_min_costa = {
+        name = jg_min_costa
+        portraits = {
+            civilian = { large = GFX_jg_min_costa small = GFX_jg_min_costa_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_costa
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_machado = {
+        name = jg_min_machado
+        portraits = {
+            civilian = { large = GFX_jg_min_machado small = GFX_jg_min_machado_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_machado
+            cost = 75
+            traits = { jg_office_diplomacy }
+        }
+    }
+    jg_min_ortiz = {
+        name = jg_min_ortiz
+        portraits = {
+            civilian = { large = GFX_jg_min_ortiz small = GFX_jg_min_ortiz_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_ortiz
+            cost = 100
+            traits = { jg_office_internal }
+        }
+    }
+    jg_min_tomano = {
+        name = jg_min_tomano
+        portraits = {
+            civilian = { large = GFX_jg_min_tomano small = GFX_jg_min_tomano_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_tomano
+            cost = 125
+            traits = { jg_office_chair }
+        }
+    }
+    jg_min_lukic = {
+        name = jg_min_lukic
+        portraits = {
+            civilian = { large = GFX_jg_min_lukic small = GFX_jg_min_lukic_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_lukic
+            cost = 125
+            traits = { jg_office_treasury }
+        }
+    }
+    jg_min_vuk = {
+        name = jg_min_vuk
+        portraits = {
+            civilian = { large = GFX_jg_min_vuk small = GFX_jg_min_vuk_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_vuk
+            cost = 75
+            traits = { jg_office_diplomacy }
+        }
+    }
+    jg_min_erik = {
+        name = jg_min_erik
+        portraits = {
+            civilian = { large = GFX_jg_min_erik small = GFX_jg_min_erik_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_erik
+            cost = 100
+            traits = { jg_office_union }
+            available = { date < 1925.2.24 }
+        }
+    }
+    jg_min_lind = {
+        name = jg_min_lind
+        portraits = {
+            civilian = { large = GFX_jg_min_lind small = GFX_jg_min_lind_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_lind
+            cost = 100
+            traits = { jg_office_fleet }
+        }
+    }
+    jg_min_wallen = {
+        name = jg_min_wallen
+        portraits = {
+            civilian = { large = GFX_jg_min_wallen small = GFX_jg_min_wallen_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_wallen
+            cost = 100
+            traits = { jg_office_trade }
+        }
+    }
+    jg_min_cort = {
+        name = jg_min_cort
+        portraits = {
+            civilian = { large = GFX_jg_min_cort small = GFX_jg_min_cort_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_cort
+            cost = 100
+            traits = { jg_office_law }
+        }
+    }
+    jg_min_kuyper = {
+        name = jg_min_kuyper
+        portraits = {
+            civilian = { large = GFX_jg_min_kuyper small = GFX_jg_min_kuyper_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_kuyper
+            cost = 100
+            traits = { jg_office_education }
+            available = { date < 1920.11.8 }
+        }
+    }
+    jg_min_troel = {
+        name = jg_min_troel
+        portraits = {
+            civilian = { large = GFX_jg_min_troel small = GFX_jg_min_troel_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_troel
+            cost = 100
+            traits = { jg_office_union }
+        }
+    }
+    jg_min_dutch = {
+        name = jg_min_dutch
+        portraits = {
+            civilian = { large = GFX_jg_min_dutch small = GFX_jg_min_dutch_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_dutch
+            cost = 100
+            traits = { jg_office_internal }
+        }
+    }
+    jg_min_mitre = {
+        name = jg_min_mitre
+        portraits = {
+            civilian = { large = GFX_jg_min_mitre small = GFX_jg_min_mitre_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_mitre
+            cost = 100
+            traits = { jg_office_law }
+        }
+    }
+    jg_min_kla = {
+        name = jg_min_kla
+        portraits = {
+            civilian = { large = GFX_jg_min_kla small = GFX_jg_min_kla_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_kla
+            cost = 125
+            traits = { jg_office_local }
+        }
+    }
+    jg_min_pedro = {
+        name = jg_min_pedro
+        portraits = {
+            civilian = { large = GFX_jg_min_pedro small = GFX_jg_min_pedro_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_pedro
+            cost = 75
+            traits = { jg_office_foreign }
+        }
+    }
+    jg_min_car = {
+        name = jg_min_car
+        portraits = {
+            civilian = { large = GFX_jg_min_car small = GFX_jg_min_car_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_car
+            cost = 100
+            traits = { jg_office_welfare }
+            available = { date < 1921.3.8 }
+        }
+    }
+    jg_min_romano = {
+        name = jg_min_romano
+        portraits = {
+            civilian = { large = GFX_jg_min_romano small = GFX_jg_min_romano_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_romano
+            cost = 100
+            traits = { jg_office_education }
+        }
+    }
+    jg_min_maura = {
+        name = jg_min_maura
+        portraits = {
+            civilian = { large = GFX_jg_min_maura small = GFX_jg_min_maura_s }
+        }
+        advisor = {
+            slot = political_advisor
+            idea_token = jg_min_maura
+            cost = 125
+            traits = { jg_office_local }
+            available = { date < 1925.12.13 }
+        }
+    }
+}
