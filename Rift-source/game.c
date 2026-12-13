@@ -1,0 +1,169 @@
+#include "raylib.h"
+#include "raymath.h"
+#include <math.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#define V(x,y,z) (Vector3){x,y,z}
+#define N 56
+#define H 24
+#define ALL (N*N*H)
+typedef struct{int x,y,z;} Cell;
+unsigned char b[N][H][N],seen[N][H][N];
+Cell q[ALL],list[ALL],dirs[]={{1,0,0},{-1,0,0},{0,1,0},{0,-1,0},{0,0,1},{0,0,-1}};
+int n,total,left,level,score,done[10];
+unsigned pal[]={0,0xe77851,0xffdb94,0x324359,0x74d9ed,0x499080,0xf5f2d8,0xda4548,0x946041,0x65ac59,0xffb629};
+char *names[]={"Дачный посёлок","Грузовой порт","Близнецы","Старый форт","Виадук","Лесопилка","Рынок","Маяк","Завод","Амфитеатр"};
+typedef struct{Vector3 p,v;float t;Color c;} Chip;
+Chip chips[1100];int cursor;
+Color color(int x,int y,int z){
+ Color c=GetColor((pal[b[x][y][z]]<<8)|255);
+ return ColorBrightness(c,((x*43+y*17+z*79+x*z)%11-6)*.014f);
+}
+void box(int x,int y,int z,int w,int h,int d,int m){
+ for(int i=x;i<x+w;i++)for(int j=y;j<y+h;j++)for(int k=z;k<z+d;k++) b[i][j][k]=m;
+}
+void house(int x,int z,int w,int d,int h,int m){
+ for(int i=0;i<w;i++)for(int k=0;k<d;k++)for(int j=0;j<h;j++)
+ if(!i||!k||i==w-1||k==d-1)
+ b[x+i][j][z+k]=j%5==4?3:(j%5==2||j%5==3)&&i%4!=1&&k%4!=1?4:m;
+ box(x-1,h,z-1,w+2,1,d+2,3);
+ box(x,h+1,z,w,1,d,m);
+ box(x+w/2-1,0,z+d-1,2,3,1,0);
+}
+void tree(int x,int z){
+ box(x,0,z,1,5,1,8);box(x-2,4,z-2,5,2,5,9);box(x-1,6,z-1,3,2,3,5);
+}
+int solid(int,int,int);
+void indexWorld(){
+ n=left=0;
+ for(int x=0;x<N;x++)for(int y=0;y<H;y++)for(int z=0;z<N;z++)if(b[x][y][z]){
+ left++;for(int i=0;i<6;i++)if(!solid(x+dirs[i].x,y+dirs[i].y,z+dirs[i].z)){list[n++]=(Cell){x,y,z};break;}
+ }
+ score=100*(total-left)/(total?total:1);
+}
+void load(int l){
+ level=l;memset(b,0,sizeof b);memset(chips,0,sizeof chips);
+ switch(l){
+ case 0:for(int i=0;i<6;i++)house(6+i%3*17,7+i/3*20,10,10,4,i%2+1);break;
+ case 1:for(int i=0;i<12;i++)box(6+i%4*12,0,5+i/4*13,7,3+i%3*3,10,5+i%3);
+ box(4,0,30,2,16,2,10);box(4,15,30,25,2,2,10);box(28,11,30,1,4,1,3);break;
+ case 2:house(8,19,14,14,19,6);house(34,19,14,14,19,5);box(22,11,24,12,2,5,4);break;
+ case 3:for(int i=0;i<4;i++){house(6+i%2*34,6+i/2*30,9,9,12,2);box(14,0,9+i%2*30,27,6,2,8);box(9+i%2*34,0,15,2,6,21,8);}box(25,0,39,6,5,2,0);break;
+ case 4:for(int i=4;i<55;i+=9)box(i,0,21,2,10,9,6);box(2,10,19,52,2,13,3);for(int i=2;i<54;i+=4)box(i,12,25,2,1,1,10);break;
+ case 5:house(18,9,20,15,8,8);for(int i=0;i<8;i++)tree(6+i%2*43,5+i/2*11);for(int i=0;i<3;i++)box(10+i*13,0,32,10,4,4,2);break;
+ case 6:for(int i=0;i<16;i++){int x=5+i%4*13,z=5+i/4*10;for(int a=0;a<4;a++)box(x+a%2*6,0,z+a/2*4,1,4,1,8);box(x-1,4,z-1,9,1,7,i%3+5);box(x,0,z+4,7,2,1,2);}break;
+ case 7:for(int y=0;y<19;y++){int r=6-y/5;box(28-r,y,20-r,2*r,1,2*r,y/4%2?7:6);}box(23,19,15,10,1,10,3);box(26,20,18,4,2,4,10);house(8,29,12,9,5,6);break;
+ case 8:house(7,8,38,16,9,5);for(int i=0;i<4;i++){box(10+10*i,0,12,4,21,4,1);box(10+10*i,18,12,4,2,4,6);box(10+10*i,0,30,4,6,6,10);}break;
+ case 9:for(int i=0;i<64;i++){float a=i*.098175f;if(sinf(a)>.95)continue;int x=27+19*cosf(a),z=25+19*sinf(a);box(x,0,z,2,10,2,2);box(x-1,10,z-1,4,2,4,6);if(i%2)box(x,0,z,2,7,2,0);}house(21,17,13,8,4,7);
+ }
+ for(int i=0;i<5;i++)tree(3+i*12,3);
+ indexWorld();total=left;score=0;
+}
+int solid(int x,int y,int z){return x>=0&&x<N&&y>=0&&y<H&&z>=0&&z<N&&b[x][y][z];}
+void erase(int x,int y,int z){
+ Chip *c=&chips[cursor++%1100];*c=(Chip){V(x+.5,y+.5,z+.5),V(rand()%11-5,rand()%9,rand()%11-5),1.4,color(x,y,z)};b[x][y][z]=0;
+}
+void smash(Cell p,int r){
+ int t=0;memset(seen,0,sizeof seen);
+ for(int x=0;x<N;x++)for(int z=0;z<N;z++){
+ for(int y=0;y<H;y++)if(b[x][y][z]&&(x-p.x)*(x-p.x)+(y-p.y)*(y-p.y)+(z-p.z)*(z-p.z)<=r*r)erase(x,y,z);
+ if(b[x][0][z]){seen[x][0][z]=1;q[t++]=(Cell){x,0,z};}}
+ for(int i=0;i<t;i++)for(int j=0;j<6;j++){
+ int x=q[i].x+dirs[j].x,y=q[i].y+dirs[j].y,z=q[i].z+dirs[j].z;
+ if(solid(x,y,z)&&!seen[x][y][z]){seen[x][y][z]=1;q[t++]=(Cell){x,y,z};}}
+ for(int x=0;x<N;x++)for(int z=0;z<N;z++)for(int y=0;y<H;y++)if(b[x][y][z]&&!seen[x][y][z])erase(x,y,z);
+ indexWorld();if(score>=65)done[level]=1;
+}
+int blocked(Vector3 p){
+ if(p.x<.4||p.z<.4||p.x>55.6||p.z>55.6||p.y<0)return 1;
+ for(int i=0;i<4;i++)for(int j=0;j<4;j++)if(solid(p.x+(i%2?.34:-.34),p.y+j*.87,p.z+(i/2?.34:-.34)))return 1;
+ return 0;
+}
+#ifdef TEST
+#include <assert.h>
+int main(){for(int i=0;i<10;i++){load(i);assert(!blocked(V(28,0,50)));int hits=0;while(score<65){int prev=left;smash(list[n/2],5);assert(left<prev);hits++;}printf("%d %d %d\n",i,total,hits);}}
+#else
+Font font;
+void label(const char*s,int x,int y,int h,Color c){DrawTextEx(font,s,(Vector2){x,y},h,1,c);}
+#define ink (Color){17,27,40,239}
+#define lime (Color){199,249,84,255}
+int main(){
+ SetConfigFlags(FLAG_WINDOW_RESIZABLE|FLAG_MSAA_4X_HINT);
+ InitWindow(1280,720,"RIFT / 10");SetWindowMinSize(960,600);SetExitKey(0);SetTargetFPS(90);
+ int cp[400];for(int i=0;i<400;i++)cp[i]=i<96?32+i:1024+i-96;
+ font=LoadFontEx("C:/Windows/Fonts/arialbd.ttf",64,cp,400);SetTextureFilter(font.texture,TEXTURE_FILTER_BILINEAR);
+ InitAudioDevice();short data[15000];for(int i=0;i<15000;i++)data[i]=(sin(i*.019)*11000+rand()%13000-6500)*exp(-i*.00028);
+ Sound pop={0};if(IsAudioDeviceReady())pop=LoadSoundFromWave((Wave){15000,44100,16,1,data});
+ int menu=1,sel=0,fly=0;float yaw=0,pitch=0,vy=0,cool=0;
+ Vector3 pos=V(28,0,50);load(0);
+ while(!WindowShouldClose()){
+ int w=GetScreenWidth(),h=GetScreenHeight();float dt=fminf(GetFrameTime(),.033);
+ if(IsKeyPressed(KEY_F11))ToggleBorderlessWindowed();
+ if(IsKeyPressed(KEY_ESCAPE)){if(menu)break;menu=1;EnableCursor();}
+ if(menu){
+ int old=sel;sel=(sel+10+IsKeyPressed(KEY_DOWN)-IsKeyPressed(KEY_UP)-(int)GetMouseWheelMove())%10;
+ int row=(GetMouseY()-125)/37;
+ int hover=GetMouseX()<380&&GetMouseY()>=125&&row<10;
+ if(hover&&Vector2Length(GetMouseDelta())>0)sel=row;
+ int click=hover&&IsMouseButtonPressed(0);if(click)sel=row;
+ if(old!=sel)load(sel);
+ if(click||IsKeyPressed(KEY_ENTER)){menu=0;DisableCursor();load(sel);pos=V(28,0,50);yaw=0;pitch=.12;vy=fly=0;cool=.35;}
+ }else{
+ if(IsKeyPressed(KEY_R)){load(sel);pos=V(28,0,50);vy=yaw=0;pitch=.12;}
+ if(IsKeyPressed(KEY_F)){fly=!fly;vy=0;}
+ Vector2 m=GetMouseDelta();yaw+=m.x*.0024;pitch=Clamp(pitch-m.y*.0024,-1.54,1.54);
+ float a=IsKeyDown(KEY_W)-IsKeyDown(KEY_S),d=IsKeyDown(KEY_D)-IsKeyDown(KEY_A),speed=dt*(IsKeyDown(KEY_LEFT_SHIFT)?18:9);
+ Vector3 tmp=pos;tmp.x+=speed*(a*sinf(yaw)+d*cosf(yaw));if(!blocked(tmp))pos=tmp;
+ tmp=pos;tmp.z+=speed*(-a*cosf(yaw)+d*sinf(yaw));if(!blocked(tmp))pos=tmp;
+ tmp=pos;tmp.y-=.06;
+ if(fly)vy=10*(IsKeyDown(KEY_SPACE)-IsKeyDown(KEY_LEFT_CONTROL));
+ else if(blocked(tmp)&&IsKeyDown(KEY_SPACE))vy=11;else vy=fmaxf(-24,vy-27*dt);
+ for(int i=0;i<10;i++){tmp=pos;tmp.y=fminf(37,pos.y+vy*dt/10);if(!blocked(tmp))pos=tmp;else vy=0;}
+ }
+ Vector3 eye=Vector3Add(pos,V(0,2.38,0)),dir=V(sinf(yaw)*cosf(pitch),sinf(pitch),-cosf(yaw)*cosf(pitch));
+ Camera3D cam={eye,Vector3Add(eye,dir),V(0,1,0),75,CAMERA_PERSPECTIVE};
+ if(menu){float t=GetTime()*.105;cam.position=V(28+43*sinf(t),29,26+43*cosf(t));cam.target=V(28-9*cosf(t),4,26+9*sinf(t));cam.fovy=54;}
+ Cell hit={-1};cool-=dt;
+ if(!menu)for(float t=0;t<80;t+=.08){
+ Vector3 v=Vector3Add(eye,Vector3Scale(dir,t));if(v.y<0)break;
+ if(solid(floorf(v.x),floorf(v.y),floorf(v.z))){
+ hit=(Cell){v.x,v.y,v.z};if(cool<=0&&(IsMouseButtonDown(0)||IsMouseButtonDown(1))){
+ int big=IsMouseButtonDown(1);smash(hit,big?5:2);cool=big?.66:.15;
+ if(IsAudioDeviceReady()){SetSoundPitch(pop,big?.67:1.55);PlaySound(pop);}hit.x=-1;}break;}}
+ Color sky=level%3==1?GetColor(0xffcc9aff):GetColor(0x9dd8edff);
+ BeginDrawing();ClearBackground(sky);DrawRectangleGradientV(0,0,w,h/2,ColorBrightness(sky,-.29),sky);
+ BeginMode3D(cam);
+ DrawPlane(V(28,-.06,28),(Vector2){500,500},ColorBrightness(sky,-.18));
+ for(int i=0;i<56;i+=2)for(int j=0;j<56;j+=2){
+ Color ground=GetColor((level==3||level==6||level==9)?0xe4b980ff:level%2?0x80939aff:0x89b66fff);
+ if(j>=46||i==26||i==28)ground=GetColor(0x53616aff);
+ DrawPlane(V(i+1,0,j+1),(Vector2){2,2},ColorBrightness(ground,((i*j+i+j)%7)*.007));}
+ for(int i=0;i<56;i+=4)DrawCube(V(i+1,.01,49),2,.02,.17,GOLD);
+ for(int i=0;i<n;i++){
+ Cell p=list[i];int x=p.x,y=p.y,z=p.z;
+ Color c=color(x,y,z);
+ if(solid(x,y+1,z))c=ColorBrightness(c,-.16);
+ if(solid(x+1,y,z)&&solid(x-1,y,z))c=ColorBrightness(c,-.09);
+ if(!y)DrawPlane(V(x+.85,.025,z+.85),(Vector2){1.7,1.7},GetColor(0x40505aff));
+ DrawCube(V(x+.5,y+.5,z+.5),1,1,1,c);}
+ if(hit.x>=0)DrawCubeWires(V(hit.x+.5,hit.y+.5,hit.z+.5),1.03,1.03,1.03,lime);
+ for(int i=0;i<1100;i++){Chip*c=chips+i;if(c->t<=0)continue;c->t-=dt;c->v.y-=23*dt;c->p=Vector3Add(c->p,Vector3Scale(c->v,dt));if(c->p.y<.15){c->p.y=.15;c->v.y*=-.36;}float s=Clamp(c->t,.01,.34);DrawCube(c->p,s,s,s,c->c);}
+ EndMode3D();
+ if(menu){
+ DrawRectangle(0,0,380,h,ink);label("RIFT",28,16,66,lime);label("ВЫБЕРИ ПЛОЩАДКУ",32,87,18,WHITE);
+ for(int i=0;i<10;i++){int y=125+i*37;if(i==sel)DrawRectangle(20,y,340,35,lime);
+ label(TextFormat("%02d   %s",i+1,names[i]),32,y+5,22,i==sel?ink:WHITE);
+ if(done[i])label("+",330,y+3,24,i==sel?ink:lime);}
+ label("ENTER   Начать     ESC   Выход",28,h-54,19,WHITE);
+ DrawRectangle(401,h-83,425,57,ink);label("ЦЕЛЬ    Снести 65% блоков",421,h-70,25,lime);
+ }else{
+ DrawRectangle(15,15,330,84,ink);label(names[level],30,23,23,WHITE);
+ label(score>=65?"ГОТОВО  /  Свободная игра":TextFormat("СНЕСЕНО    %d%%  /  65%%",score),30,53,18,lime);
+ DrawRectangle(30,81,300,5,GRAY);DrawRectangle(30,81,300*score/100,5,lime);
+ DrawRectangle(0,h-46,w,46,ink);label("WASD   Ход    SHIFT   Бег    ЛКМ / ПКМ   Малый / большой снос    F   Полёт    R   Сброс    ESC   Карты",16,h-33,16,WHITE);
+ if(fly)label("SPACE  +     CTRL  -",w-230,28,21,ink);
+ DrawCircle(w/2,h/2,5,ink);DrawCircle(w/2,h/2,3,cool>0?ORANGE:lime);}
+ EndDrawing();}
+ CloseWindow();return 0;}
+#endif
