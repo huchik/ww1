@@ -1,0 +1,639 @@
+division_template = {
+    name = "Германская пехотная дивизия"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 1 y = 3 }
+        infantry = { x = 2 y = 0 }
+        infantry = { x = 2 y = 1 }
+        infantry = { x = 2 y = 2 }
+        jg_jaeger = { x = 2 y = 3 }
+    }
+}
+division_template = {
+    name = "Гвардейская дивизия рейха"
+    regiments = {
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        jg_guard = { x = 0 y = 2 }
+        jg_guard = { x = 1 y = 0 }
+        jg_guard = { x = 1 y = 1 }
+        jg_guard = { x = 1 y = 2 }
+        jg_guard = { x = 2 y = 0 }
+        jg_guard = { x = 2 y = 1 }
+        infantry = { x = 2 y = 2 }
+        infantry = { x = 3 y = 0 }
+    }
+}
+division_template = {
+    name = "Ландвер"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 0 y = 3 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 1 y = 3 }
+    }
+}
+division_template = {
+    name = "Кавалерия кайзера"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+        cavalry = { x = 0 y = 2 }
+        cavalry = { x = 1 y = 0 }
+        cavalry = { x = 1 y = 1 }
+    }
+}
+units = {
+    division = {
+        name = "Германская пехотная дивизия № 1"
+        location = 9511
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Гвардейская дивизия рейха № 1"
+        location = 9559
+        division_template = "Гвардейская дивизия рейха"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 2"
+        location = 692
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 1"
+        location = 9575
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 3"
+        location = 549
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 4"
+        location = 11502
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 5"
+        location = 9457
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 6"
+        location = 395
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 2"
+        location = 6529
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Кавалерия кайзера № 1"
+        location = 6389
+        division_template = "Кавалерия кайзера"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 7"
+        location = 3629
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 8"
+        location = 6332
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 9"
+        location = 9503
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Гвардейская дивизия рейха № 2"
+        location = 3558
+        division_template = "Гвардейская дивизия рейха"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 10"
+        location = 3530
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 11"
+        location = 6375
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 12"
+        location = 9398
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 13"
+        location = 3423
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Кавалерия кайзера № 2"
+        location = 587
+        division_template = "Кавалерия кайзера"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 14"
+        location = 11265
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 15"
+        location = 3558
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 16"
+        location = 549
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 17"
+        location = 3423
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 3"
+        location = 9503
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 18"
+        location = 11435
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Гвардейская дивизия рейха № 3"
+        location = 11531
+        division_template = "Гвардейская дивизия рейха"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 19"
+        location = 6558
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Кавалерия кайзера № 3"
+        location = 9522
+        division_template = "Кавалерия кайзера"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 4"
+        location = 11265
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 20"
+        location = 6570
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 21"
+        location = 3384
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 22"
+        location = 11470
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 23"
+        location = 11494
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 5"
+        location = 11386
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 24"
+        location = 9503
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 25"
+        location = 6488
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Кавалерия кайзера № 4"
+        location = 6529
+        division_template = "Кавалерия кайзера"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Гвардейская дивизия рейха № 4"
+        location = 6558
+        division_template = "Гвардейская дивизия рейха"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 6"
+        location = 1346
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 26"
+        location = 11502
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 27"
+        location = 6512
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 28"
+        location = 3629
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 29"
+        location = 9532
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 7"
+        location = 678
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 30"
+        location = 678
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Кавалерия кайзера № 5"
+        location = 11386
+        division_template = "Кавалерия кайзера"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 31"
+        location = 6375
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 32"
+        location = 3535
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 8"
+        location = 9575
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Гвардейская дивизия рейха № 5"
+        location = 6332
+        division_template = "Гвардейская дивизия рейха"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 33"
+        location = 9522
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 34"
+        location = 11435
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 35"
+        location = 9559
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 9"
+        location = 678
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Кавалерия кайзера № 6"
+        location = 9511
+        division_template = "Кавалерия кайзера"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 36"
+        location = 6570
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 37"
+        location = 1346
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 38"
+        location = 9327
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 10"
+        location = 9559
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 39"
+        location = 9522
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 40"
+        location = 9570
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Гвардейская дивизия рейха № 6"
+        location = 9327
+        division_template = "Гвардейская дивизия рейха"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 41"
+        location = 6521
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Кавалерия кайзера № 7"
+        location = 9347
+        division_template = "Кавалерия кайзера"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 42"
+        location = 587
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 43"
+        location = 6529
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 44"
+        location = 11531
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 45"
+        location = 11470
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Ландвер № 11"
+        location = 9575
+        division_template = "Ландвер"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 46"
+        location = 11467
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 47"
+        location = 11467
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Германская пехотная дивизия № 48"
+        location = 11494
+        division_template = "Германская пехотная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
+instant_effect = {
+    add_equipment_production = { equipment = { type = infantry_equipment_0 creator = GER } requested_factories = 9 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 6880 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 84 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 156 }
+}

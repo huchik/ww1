@@ -561,3 +561,12 @@ jg_check_riga = {
         jg_riga = yes
     }
 }
+
+jg_women_offer = {
+    if = {
+        limit = { jg_women_ready = yes NOT = { has_country_flag = jg_women_pending } }
+        set_country_flag = jg_women_offered
+        set_country_flag = { flag = jg_women_pending days = 30 }
+        country_event = { id = era.63 }
+    }
+}

@@ -44,6 +44,23 @@ jg_council = {
             clr_country_flag = jg_panel
         }
     }
+    jg_women_call = {
+        icon = jg_women
+        allowed = { original_tag = SOV }
+        visible = {
+            is_ai = no
+            tag = SOV
+            has_global_flag = jg_war
+            NOT = { has_global_flag = jg_war_end }
+            NOT = { has_global_flag = jg_revolution }
+            NOT = { has_global_flag = jg_women_formed }
+            NOT = { has_country_flag = jg_women_pending }
+        }
+        available = { is_ai = no jg_women_ready = yes }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { jg_women_offer = yes }
+    }
     jg_cycle_school = {
         icon = jg_cyclist
         visible = {

@@ -526,3 +526,31 @@ country_event = {
         add_political_power = 15
     }
 }
+
+country_event = {
+    id = era.63
+    title = era.63.t
+    desc = era.63.d
+    picture = GFX_jg_bochkareva
+    is_triggered_only = yes
+    option = {
+        name = era.63.a
+        trigger = { jg_women_ready = yes }
+        ai_chance = { factor = 90 }
+        clr_country_flag = jg_women_pending
+        if = {
+            limit = { jg_women_ready = yes }
+            set_global_flag = jg_women_formed
+            set_technology = { jg_women_service = 1 popup = no }
+            load_oob = "jg_bochkareva"
+        }
+    }
+    option = {
+        name = era.63.b
+        ai_chance = {
+            factor = 10
+            modifier = { factor = 0 is_historical_focus_on = yes jg_women_ready = yes }
+        }
+        clr_country_flag = jg_women_pending
+    }
+}

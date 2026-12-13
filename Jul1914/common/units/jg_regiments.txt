@@ -1,4 +1,28 @@
 sub_units = {
+    jg_women = {
+        sprite = infantry
+        map_icon_category = infantry
+        priority = 720
+        ai_priority = 0
+        active = no
+        group = infantry
+        type = { infantry }
+        categories = { category_front_line category_all_infantry category_army }
+        essential = { infantry_equipment }
+        need = { infantry_equipment = 30 }
+        manpower = 300
+        training_time = 90
+        max_strength = 8
+        max_organisation = 65
+        default_morale = 0.34
+        combat_width = 1
+        weight = 0.15
+        supply_consumption = 0.023
+        soft_attack = -0.62
+        breakthrough = -0.60
+        defense = -0.65
+        suppression = 0.3
+    }
     jg_cyclist = {
         sprite = infantry
         map_icon_category = infantry

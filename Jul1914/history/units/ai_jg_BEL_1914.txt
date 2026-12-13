@@ -1,0 +1,134 @@
+division_template = {
+    name = "Бельгийская армейская дивизия"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        jg_fortress = { x = 1 y = 2 }
+        jg_fortress = { x = 1 y = 3 }
+    }
+}
+division_template = {
+    name = "Крепостные войска Льежа"
+    regiments = {
+        jg_fortress = { x = 0 y = 0 }
+        jg_fortress = { x = 0 y = 1 }
+        jg_fortress = { x = 0 y = 2 }
+        jg_fortress = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        jg_landwehr = { x = 1 y = 2 }
+    }
+}
+division_template = {
+    name = "Бельгийские уланы"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+        cavalry = { x = 0 y = 2 }
+    }
+}
+division_template = {
+    name = "Карабинеры-самокатчики"
+    regiments = {
+        jg_cyclist = { x = 0 y = 0 }
+    }
+}
+units = {
+    division = {
+        name = "Бельгийская армейская дивизия № 1"
+        location = 9418
+        division_template = "Бельгийская армейская дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Крепостные войска Льежа № 1"
+        location = 11519
+        division_template = "Крепостные войска Льежа"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Бельгийская армейская дивизия № 2"
+        location = 3488
+        division_template = "Бельгийская армейская дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Бельгийская армейская дивизия № 3"
+        location = 9444
+        division_template = "Бельгийская армейская дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Бельгийская армейская дивизия № 4"
+        location = 11407
+        division_template = "Бельгийская армейская дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Крепостные войска Льежа № 2"
+        location = 3516
+        division_template = "Крепостные войска Льежа"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Бельгийская армейская дивизия № 5"
+        location = 13068
+        division_template = "Бельгийская армейская дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Бельгийская армейская дивизия № 6"
+        location = 516
+        division_template = "Бельгийская армейская дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Бельгийская армейская дивизия № 7"
+        location = 6598
+        division_template = "Бельгийская армейская дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Бельгийские уланы № 1"
+        location = 11519
+        division_template = "Бельгийские уланы"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Карабинеры-самокатчики № 1"
+        location = 516
+        division_template = "Карабинеры-самокатчики"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
+instant_effect = {
+    add_equipment_production = { equipment = { type = infantry_equipment_0 creator = BEL } requested_factories = 1 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1300 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 22 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 32 }
+}

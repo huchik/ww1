@@ -1,0 +1,137 @@
+division_template = {
+    name = "Дивизия первого призыва"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        jg_landwehr = { x = 2 y = 0 }
+        jg_landwehr = { x = 2 y = 1 }
+        jg_jaeger = { x = 2 y = 2 }
+    }
+}
+division_template = {
+    name = "Дивизия второго призыва"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+    }
+}
+division_template = {
+    name = "Сербская конница"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+    }
+}
+units = {
+    division = {
+        name = "Дивизия первого призыва № 1"
+        location = 3609
+        division_template = "Дивизия первого призыва"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия второго призыва № 1"
+        location = 6634
+        division_template = "Дивизия второго призыва"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия первого призыва № 2"
+        location = 3984
+        division_template = "Дивизия первого призыва"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия первого призыва № 3"
+        location = 3882
+        division_template = "Дивизия первого призыва"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия первого призыва № 4"
+        location = 11583
+        division_template = "Дивизия первого призыва"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия второго призыва № 2"
+        location = 11586
+        division_template = "Дивизия второго призыва"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия первого призыва № 5"
+        location = 11586
+        division_template = "Дивизия первого призыва"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия первого призыва № 6"
+        location = 11583
+        division_template = "Дивизия первого призыва"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия первого призыва № 7"
+        location = 9602
+        division_template = "Дивизия первого призыва"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия второго призыва № 3"
+        location = 9599
+        division_template = "Дивизия второго призыва"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Дивизия первого призыва № 8"
+        location = 6940
+        division_template = "Дивизия первого призыва"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сербская конница № 1"
+        location = 3609
+        division_template = "Сербская конница"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
+instant_effect = {
+    add_equipment_production = { equipment = { type = infantry_equipment_0 creator = SER } requested_factories = 2 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 1480 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 24 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 36 }
+}

@@ -1,0 +1,712 @@
+units = {
+    division = {
+        name = "Русская пехотная дивизия № 1"
+        location = 6557
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Лейб-гвардия № 1"
+        location = 11430
+        division_template = "Лейб-гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 2"
+        location = 11428
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 1"
+        location = 9546
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 3"
+        location = 957
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 4"
+        location = 11441
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 5"
+        location = 422
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 6"
+        location = 562
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Крепостная бригада № 1"
+        location = 347
+        division_template = "Крепостная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 1"
+        location = 572
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 7"
+        location = 11670
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 8"
+        location = 11357
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 9"
+        location = 11515
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Лейб-гвардия № 2"
+        location = 11466
+        division_template = "Лейб-гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 10"
+        location = 11428
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 11"
+        location = 9316
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 12"
+        location = 9340
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 13"
+        location = 11385
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 2"
+        location = 3254
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 14"
+        location = 9546
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 15"
+        location = 3151
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 16"
+        location = 11532
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 17"
+        location = 560
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 2"
+        location = 3544
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 18"
+        location = 9357
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Лейб-гвардия № 3"
+        location = 9452
+        division_template = "Лейб-гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 19"
+        location = 11385
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 3"
+        location = 3392
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 3"
+        location = 422
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Крепостная бригада № 2"
+        location = 11543
+        division_template = "Крепостная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 20"
+        location = 6380
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 21"
+        location = 1599
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 22"
+        location = 3392
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 4"
+        location = 3412
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 23"
+        location = 11543
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 24"
+        location = 9316
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 4"
+        location = 12320
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Лейб-гвардия № 4"
+        location = 11301
+        division_template = "Лейб-гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 5"
+        location = 9508
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 25"
+        location = 6380
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 26"
+        location = 6484
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 27"
+        location = 9508
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 28"
+        location = 3230
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 6"
+        location = 525
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 29"
+        location = 11399
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 5"
+        location = 6321
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 30"
+        location = 3254
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 31"
+        location = 3151
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 7"
+        location = 6557
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Лейб-гвардия № 5"
+        location = 12441
+        division_template = "Лейб-гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 32"
+        location = 3653
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 33"
+        location = 3320
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 34"
+        location = 525
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Крепостная бригада № 3"
+        location = 3412
+        division_template = "Крепостная бригада"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 6"
+        location = 402
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 35"
+        location = 6321
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 36"
+        location = 400
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 37"
+        location = 9289
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 8"
+        location = 11399
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 38"
+        location = 6296
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 39"
+        location = 9544
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Лейб-гвардия № 6"
+        location = 3458
+        division_template = "Лейб-гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 40"
+        location = 11370
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 7"
+        location = 3230
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 41"
+        location = 11441
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 42"
+        location = 11370
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 43"
+        location = 11515
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 44"
+        location = 11301
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 9"
+        location = 11466
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 45"
+        location = 560
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 46"
+        location = 11202
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 47"
+        location = 3320
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 8"
+        location = 9357
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Лейб-гвардия № 7"
+        location = 3458
+        division_template = "Лейб-гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 48"
+        location = 562
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 49"
+        location = 11430
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 50"
+        location = 11329
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 51"
+        location = 11357
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 10"
+        location = 347
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 52"
+        location = 9544
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 53"
+        location = 6484
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Казачья дивизия № 9"
+        location = 11532
+        division_template = "Казачья дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 54"
+        location = 3544
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Сибирские стрелки № 11"
+        location = 418
+        division_template = "Сибирские стрелки"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 55"
+        location = 11329
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Лейб-гвардия № 8"
+        location = 6296
+        division_template = "Лейб-гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 56"
+        location = 402
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Русская пехотная дивизия № 57"
+        location = 572
+        division_template = "Русская пехотная дивизия"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
+instant_effect = {
+    add_equipment_production = { equipment = { type = infantry_equipment_0 creator = SOV } requested_factories = 9 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 8320 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 100 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 188 }
+}

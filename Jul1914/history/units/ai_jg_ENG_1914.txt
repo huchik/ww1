@@ -1,0 +1,280 @@
+division_template = {
+    name = "Британская регулярная дивизия"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 1 y = 3 }
+        jg_jaeger = { x = 2 y = 0 }
+        jg_jaeger = { x = 2 y = 1 }
+        jg_guard = { x = 2 y = 2 }
+        jg_guard = { x = 2 y = 3 }
+    }
+}
+division_template = {
+    name = "Территориальная дивизия"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 0 y = 3 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        jg_jaeger = { x = 1 y = 2 }
+        jg_jaeger = { x = 1 y = 3 }
+    }
+}
+division_template = {
+    name = "Королевская гвардия"
+    regiments = {
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        jg_guard = { x = 0 y = 2 }
+        jg_guard = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+    }
+}
+division_template = {
+    name = "Британская конница"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+        cavalry = { x = 0 y = 2 }
+        cavalry = { x = 0 y = 3 }
+    }
+}
+division_template = {
+    name = "Самокатчики Норфолка"
+    regiments = {
+        jg_cyclist = { x = 0 y = 0 }
+    }
+}
+units = {
+    division = {
+        name = "Британская регулярная дивизия № 1"
+        location = 271
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная дивизия № 1"
+        location = 9392
+        division_template = "Территориальная дивизия"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 2"
+        location = 11218
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Королевская гвардия № 1"
+        location = 3273
+        division_template = "Королевская гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 3"
+        location = 9458
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 4"
+        location = 3501
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 5"
+        location = 9458
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 6"
+        location = 9392
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Королевская гвардия № 2"
+        location = 6318
+        division_template = "Королевская гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская конница № 1"
+        location = 11293
+        division_template = "Британская конница"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 7"
+        location = 507
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 8"
+        location = 303
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 9"
+        location = 6489
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная дивизия № 2"
+        location = 285
+        division_template = "Территориальная дивизия"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 10"
+        location = 3501
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 11"
+        location = 6103
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 12"
+        location = 11446
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 13"
+        location = 6489
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская конница № 2"
+        location = 1939
+        division_template = "Британская конница"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 14"
+        location = 12299
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 15"
+        location = 6103
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 16"
+        location = 6300
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 17"
+        location = 507
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Королевская гвардия № 3"
+        location = 322
+        division_template = "Королевская гвардия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Британская регулярная дивизия № 18"
+        location = 6384
+        division_template = "Британская регулярная дивизия"
+        start_experience_factor = 0.46
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная дивизия № 3"
+        location = 12299
+        division_template = "Территориальная дивизия"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Самокатчики Норфолка № 1"
+        location = 322
+        division_template = "Самокатчики Норфолка"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
+instant_effect = {
+    add_equipment_production = { equipment = { type = infantry_equipment_0 creator = ENG } requested_factories = 4 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 2740 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 38 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 300 }
+}

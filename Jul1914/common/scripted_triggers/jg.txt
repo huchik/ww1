@@ -114,3 +114,19 @@ jg_osowiec_ready = {
     controls_state = 97
     GER = { has_capitulated = no controls_state = 5 }
 }
+
+jg_women_ready = {
+    tag = SOV
+    original_tag = SOV
+    has_global_flag = jg_war
+    NOT = { has_global_flag = jg_war_end }
+    NOT = { has_global_flag = jg_revolution }
+    NOT = { has_global_flag = jg_women_formed }
+    NOT = { has_template = "1-й женский батальон смерти" }
+    has_civil_war = no
+    has_capitulated = no
+    OR = { has_war_with = GER has_war_with = AUS }
+    owns_state = 195
+    controls_state = 195
+    controls_province = 3151
+}

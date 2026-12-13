@@ -1,0 +1,512 @@
+units = {
+    division = {
+        name = "Французская линейная дивизия № 1"
+        location = 698
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Пешие егеря № 1"
+        location = 551
+        division_template = "Пешие егеря"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 2"
+        location = 11420
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 1"
+        location = 11642
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 3"
+        location = 9490
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 4"
+        location = 3560
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 5"
+        location = 3533
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 6"
+        location = 3652
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 2"
+        location = 521
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французские кирасиры № 1"
+        location = 13011
+        division_template = "Французские кирасиры"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 7"
+        location = 11606
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 8"
+        location = 3666
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 9"
+        location = 3646
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Пешие егеря № 2"
+        location = 9505
+        division_template = "Пешие егеря"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 10"
+        location = 521
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 11"
+        location = 9490
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 12"
+        location = 9505
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 13"
+        location = 9472
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французские кирасиры № 2"
+        location = 575
+        division_template = "Французские кирасиры"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 14"
+        location = 3560
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 15"
+        location = 1145
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 16"
+        location = 6698
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 17"
+        location = 3768
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 3"
+        location = 9909
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 18"
+        location = 9658
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Пешие егеря № 3"
+        location = 6698
+        division_template = "Пешие егеря"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 19"
+        location = 11548
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французские кирасиры № 3"
+        location = 13011
+        division_template = "Французские кирасиры"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 4"
+        location = 9472
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 20"
+        location = 9642
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 21"
+        location = 575
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 22"
+        location = 11834
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 23"
+        location = 11488
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 5"
+        location = 11488
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 24"
+        location = 9500
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 25"
+        location = 11548
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французские кирасиры № 4"
+        location = 551
+        division_template = "Французские кирасиры"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Пешие егеря № 4"
+        location = 11516
+        division_template = "Пешие егеря"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 6"
+        location = 9642
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 26"
+        location = 9500
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 27"
+        location = 6613
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 28"
+        location = 11516
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 29"
+        location = 512
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 7"
+        location = 11642
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 30"
+        location = 3552
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французские кирасиры № 5"
+        location = 11516
+        division_template = "Французские кирасиры"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 31"
+        location = 3646
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 32"
+        location = 9658
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 8"
+        location = 521
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Пешие егеря № 5"
+        location = 11483
+        division_template = "Пешие егеря"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 33"
+        location = 698
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 34"
+        location = 11483
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 35"
+        location = 698
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 9"
+        location = 3666
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французские кирасиры № 6"
+        location = 11506
+        division_template = "Французские кирасиры"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 36"
+        location = 7132
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 37"
+        location = 3546
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 38"
+        location = 9642
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Территориальная пехота № 10"
+        location = 3646
+        division_template = "Территориальная пехота"
+        start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 39"
+        location = 9434
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Французская линейная дивизия № 40"
+        location = 6698
+        division_template = "Французская линейная дивизия"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Пешие егеря № 6"
+        location = 3666
+        division_template = "Пешие егеря"
+        start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Группа егерей-велосипедистов № 1"
+        location = 11516
+        division_template = "Группа егерей-велосипедистов"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+}
+instant_effect = {
+    add_equipment_production = { equipment = { type = infantry_equipment_0 creator = FRA } requested_factories = 9 progress = 0.15 efficiency = 60 }
+    add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5980 }
+    add_equipment_to_stockpile = { type = train_equipment_1 amount = 74 }
+    add_equipment_to_stockpile = { type = convoy_1 amount = 136 }
+}
