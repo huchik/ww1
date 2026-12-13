@@ -2386,7 +2386,30 @@ jg_armistice = {
     if = {
         limit = { has_game_rule = { rule = jg_treaty option = ON } has_war_with = FRA date > 1914.8.15 FRA = { exists = yes } }
         if = {
-            limit = { OR = { surrender_progress > 0.82 has_capitulated = yes NOT = { controls_state = 64 } AND = { is_historical_focus_on = yes has_game_rule = { rule = jg_fronts option = ALL } date > 1918.11.10 has_global_flag = jg_mobilization } } }
+            limit = {
+                OR = {
+                    surrender_progress > 0.82
+                    has_capitulated = yes
+                    # Check each city separately so different enemies can hold them.
+                    AND = {
+                        any_enemy_country = { controls_province = 6521 } # Berlin
+                        count_triggers = {
+                            amount = 2
+                            any_enemy_country = { controls_province = 9347 } # Hamburg
+                            any_enemy_country = { controls_province = 692 }  # Munich
+                            any_enemy_country = { controls_province = 587 }  # Cologne
+                            any_enemy_country = { controls_province = 514 }  # Dresden
+                            any_enemy_country = { controls_province = 6488 } # Frankfurt am Main
+                        }
+                    }
+                    AND = {
+                        is_historical_focus_on = yes
+                        has_game_rule = { rule = jg_fronts option = ALL }
+                        date > 1918.11.10
+                        has_global_flag = jg_mobilization
+                    }
+                }
+            }
             jg_end_entente = yes
         }
         else_if = {

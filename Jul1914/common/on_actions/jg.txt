@@ -21,7 +21,7 @@ on_actions = {
                 limit = { has_start_date > 1912.1.1 }
                 AUS = { jg_sarajevo = yes }
             }
-            GER = { log = "July1914 v1.3.0 start | setup complete" }
+            GER = { log = "July1914 v1.3.1 start | setup complete" }
             every_country = {
                 limit = { exists = yes }
                 set_variable = { jg_reserve = 0 }
