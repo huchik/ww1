@@ -1,24 +1,24 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Австралийские гражданские силы № 1"
         location = 7798
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Австралийские гражданские силы"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Австралийская лёгкая конница № 1"
         location = 7859
-        division_template = "Пехотная дивизия"
+        division_template = "Австралийская лёгкая конница"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Австралийская лёгкая конница № 2"
         location = 7564
-        division_template = "Пехотная дивизия"
+        division_template = "Австралийская лёгкая конница"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

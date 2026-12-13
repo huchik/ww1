@@ -1,0 +1,44 @@
+division_template = {
+    name = "Итальянская пехотная дивизия"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+        jg_jaeger = { x = 2 y = 1 }
+        jg_jaeger = { x = 2 y = 2 }
+    }
+}
+division_template = {
+    name = "Берсальеры"
+    regiments = {
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+        jg_jaeger = { x = 1 y = 0 }
+        jg_jaeger = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+    }
+}
+division_template = {
+    name = "Мобильная милиция Италии"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        jg_fortress = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+    }
+}
+division_template = {
+    name = "Пьемонтская конница"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+        cavalry = { x = 0 y = 2 }
+    }
+}

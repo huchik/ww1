@@ -1,0 +1,41 @@
+division_template = {
+    name = "Бригада новой армии"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        jg_volunteer = { x = 1 y = 2 }
+        jg_volunteer = { x = 1 y = 3 }
+    }
+}
+division_template = {
+    name = "Бэйянская пехота"
+    regiments = {
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+    }
+}
+division_template = {
+    name = "Провинциальные войска"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_volunteer = { x = 1 y = 0 }
+        jg_volunteer = { x = 1 y = 1 }
+    }
+}
+division_template = {
+    name = "Китайские конные части"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+    }
+}

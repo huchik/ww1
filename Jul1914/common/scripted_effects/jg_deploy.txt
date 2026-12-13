@@ -2,427 +2,427 @@ jg_deploy_1910 = {
     AFA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 908 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_AFA_reserve" }
+            if = { limit = { has_template = "Дружина Ауссы" } load_oob = "jg_AFA_reserve" }
             else = { load_oob = "jg_AFA" }
         }
     }
     AFG = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 267 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_AFG_reserve" }
+            if = { limit = { has_template = "Афганский полк" } load_oob = "jg_AFG_reserve" }
             else = { load_oob = "jg_AFG" }
         }
     }
     ARG = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 278 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ARG_reserve" }
+            if = { limit = { has_template = "Аргентинская дивизия" } load_oob = "jg_ARG_reserve" }
             else = { load_oob = "jg_ARG" }
         }
     }
     AST = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 285 controls_state = 517 controls_state = 521 controls_state = 522 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_AST_reserve" }
+            if = { limit = { has_template = "Австралийские гражданские силы" } load_oob = "jg_AST_reserve" }
             else = { load_oob = "jg_AST" }
         }
     }
     AUS = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 4 controls_state = 9 controls_state = 43 controls_state = 45 controls_state = 70 controls_state = 75 controls_state = 80 controls_state = 88 controls_state = 89 controls_state = 91 controls_state = 104 controls_state = 109 controls_state = 153 controls_state = 736 controls_state = 764 controls_state = 850 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_AUS_reserve" }
+            if = { limit = { has_template = "Дивизия общей армии" } load_oob = "jg_AUS_reserve" }
             else = { load_oob = "jg_AUS" }
         }
     }
     BEL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 6 controls_state = 34 controls_state = 977 controls_state = 980 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BEL_reserve" }
+            if = { limit = { has_template = "Бельгийская армейская дивизия" } load_oob = "jg_BEL_reserve" }
             else = { load_oob = "jg_BEL" }
         }
     }
     BHU = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 324 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BHU_reserve" }
+            if = { limit = { has_template = "Бутанская горная стража" } load_oob = "jg_BHU_reserve" }
             else = { load_oob = "jg_BHU" }
         }
     }
     BOL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 302 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BOL_reserve" }
+            if = { limit = { has_template = "Боливийский полк" } load_oob = "jg_BOL_reserve" }
             else = { load_oob = "jg_BOL" }
         }
     }
     BRA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 500 controls_state = 501 controls_state = 502 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BRA_reserve" }
+            if = { limit = { has_template = "Бразильская бригада" } load_oob = "jg_BRA_reserve" }
             else = { load_oob = "jg_BRA" }
         }
     }
     BUL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 48 controls_state = 211 controls_state = 212 controls_state = 801 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BUL_reserve" }
+            if = { limit = { has_template = "Болгарская пехотная дивизия" } load_oob = "jg_BUL_reserve" }
             else = { load_oob = "jg_BUL" }
         }
     }
     CAN = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 276 controls_state = 467 controls_state = 468 controls_state = 473 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_CAN_reserve" }
+            if = { limit = { has_template = "Канадская милиция" } load_oob = "jg_CAN_reserve" }
             else = { load_oob = "jg_CAN" }
         }
     }
     CHI = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 592 controls_state = 597 controls_state = 605 controls_state = 608 controls_state = 614 controls_state = 618 controls_state = 620 controls_state = 716 controls_state = 1035 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_CHI_reserve" }
+            if = { limit = { has_template = "Бригада новой армии" } load_oob = "jg_CHI_reserve" }
             else = { load_oob = "jg_CHI" }
         }
     }
     CHL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 279 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_CHL_reserve" }
+            if = { limit = { has_template = "Чилийская бригада" } load_oob = "jg_CHL_reserve" }
             else = { load_oob = "jg_CHL" }
         }
     }
     COL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 306 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_COL_reserve" }
+            if = { limit = { has_template = "Колумбийская бригада" } load_oob = "jg_COL_reserve" }
             else = { load_oob = "jg_COL" }
         }
     }
     COS = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 316 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_COS_reserve" }
+            if = { limit = { has_template = "Коста-риканская стража" } load_oob = "jg_COS_reserve" }
             else = { load_oob = "jg_COS" }
         }
     }
     CUB = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 315 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_CUB_reserve" }
+            if = { limit = { has_template = "Кубинская постоянная армия" } load_oob = "jg_CUB_reserve" }
             else = { load_oob = "jg_CUB" }
         }
     }
     DEN = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 37 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_DEN_reserve" }
+            if = { limit = { has_template = "Датская дивизия" } load_oob = "jg_DEN_reserve" }
             else = { load_oob = "jg_DEN" }
         }
     }
     DOM = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 319 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_DOM_reserve" }
+            if = { limit = { has_template = "Доминиканская стража" } load_oob = "jg_DOM_reserve" }
             else = { load_oob = "jg_DOM" }
         }
     }
     ECU = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 305 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ECU_reserve" }
+            if = { limit = { has_template = "Эквадорский полк" } load_oob = "jg_ECU_reserve" }
             else = { load_oob = "jg_ECU" }
         }
     }
     EGY = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 446 controls_state = 447 controls_state = 907 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_EGY_reserve" }
+            if = { limit = { has_template = "Египетская бригада" } load_oob = "jg_EGY_reserve" }
             else = { load_oob = "jg_EGY" }
         }
     }
     ELS = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 314 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ELS_reserve" }
+            if = { limit = { has_template = "Сальвадорский батальон" } load_oob = "jg_ELS_reserve" }
             else = { load_oob = "jg_ELS" }
         }
     }
     ENG = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 113 controls_state = 121 controls_state = 125 controls_state = 126 controls_state = 127 controls_state = 132 controls_state = 133 controls_state = 547 controls_state = 681 controls_state = 1021 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ENG_reserve" }
+            if = { limit = { has_template = "Британская регулярная дивизия" } load_oob = "jg_ENG_reserve" }
             else = { load_oob = "jg_ENG" }
         }
     }
     ETH = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 271 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ETH_reserve" }
+            if = { limit = { has_template = "Эфиопский провинциальный полк" } load_oob = "jg_ETH_reserve" }
             else = { load_oob = "jg_ETH" }
         }
     }
     FRA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 14 controls_state = 15 controls_state = 16 controls_state = 17 controls_state = 18 controls_state = 20 controls_state = 21 controls_state = 24 controls_state = 27 controls_state = 29 controls_state = 32 controls_state = 459 controls_state = 735 controls_state = 785 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_FRA_reserve" }
+            if = { limit = { has_template = "Французская линейная дивизия" } load_oob = "jg_FRA_reserve" }
             else = { load_oob = "jg_FRA" }
         }
     }
     GER = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 5 controls_state = 28 controls_state = 42 controls_state = 51 controls_state = 52 controls_state = 55 controls_state = 57 controls_state = 58 controls_state = 59 controls_state = 64 controls_state = 65 controls_state = 66 controls_state = 67 controls_state = 68 controls_state = 86 controls_state = 763 controls_state = 978 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_GER_reserve" }
+            if = { limit = { has_template = "Германская пехотная дивизия" } load_oob = "jg_GER_reserve" }
             else = { load_oob = "jg_GER" }
         }
     }
     GRE = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 47 controls_state = 182 controls_state = 186 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_GRE_reserve" }
+            if = { limit = { has_template = "Греческая дивизия" } load_oob = "jg_GRE_reserve" }
             else = { load_oob = "jg_GRE" }
         }
     }
     GUA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 313 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_GUA_reserve" }
+            if = { limit = { has_template = "Гватемальский полк" } load_oob = "jg_GUA_reserve" }
             else = { load_oob = "jg_GUA" }
         }
     }
     HAI = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 318 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_HAI_reserve" }
+            if = { limit = { has_template = "Президентская стража Гаити" } load_oob = "jg_HAI_reserve" }
             else = { load_oob = "jg_HAI" }
         }
     }
     HOL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 7 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_HOL_reserve" }
+            if = { limit = { has_template = "Нидерландская дивизия" } load_oob = "jg_HOL_reserve" }
             else = { load_oob = "jg_HOL" }
         }
     }
     HON = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 312 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_HON_reserve" }
+            if = { limit = { has_template = "Гондурасский отряд" } load_oob = "jg_HON_reserve" }
             else = { load_oob = "jg_HON" }
         }
     }
     ITA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 2 controls_state = 115 controls_state = 117 controls_state = 158 controls_state = 159 controls_state = 160 controls_state = 161 controls_state = 162 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ITA_reserve" }
+            if = { limit = { has_template = "Итальянская пехотная дивизия" } load_oob = "jg_ITA_reserve" }
             else = { load_oob = "jg_ITA" }
         }
     }
     JAP = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 282 controls_state = 528 controls_state = 531 controls_state = 532 controls_state = 536 controls_state = 745 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_JAP_reserve" }
+            if = { limit = { has_template = "Японская императорская дивизия" } load_oob = "jg_JAP_reserve" }
             else = { load_oob = "jg_JAP" }
         }
     }
     KOR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 525 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_KOR_reserve" }
+            if = { limit = { has_template = "Корейская дворцовая стража" } load_oob = "jg_KOR_reserve" }
             else = { load_oob = "jg_KOR" }
         }
     }
     LIB = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 298 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_LIB_reserve" }
+            if = { limit = { has_template = "Либерийская пограничная стража" } load_oob = "jg_LIB_reserve" }
             else = { load_oob = "jg_LIB" }
         }
     }
     LUX = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 8 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_LUX_reserve" }
+            if = { limit = { has_template = "Рота добровольцев Люксембурга" } load_oob = "jg_LUX_reserve" }
             else = { load_oob = "jg_LUX" }
         }
     }
     MEX = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 277 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_MEX_reserve" }
+            if = { limit = { has_template = "Мексиканский федеральный полк" } load_oob = "jg_MEX_reserve" }
             else = { load_oob = "jg_MEX" }
         }
     }
     MNT = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 105 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_MNT_reserve" }
+            if = { limit = { has_template = "Черногорская горная бригада" } load_oob = "jg_MNT_reserve" }
             else = { load_oob = "jg_MNT" }
         }
     }
     MOR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 461 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_MOR_reserve" }
+            if = { limit = { has_template = "Марокканские таборы" } load_oob = "jg_MOR_reserve" }
             else = { load_oob = "jg_MOR" }
         }
     }
     NEP = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 323 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_NEP_reserve" }
+            if = { limit = { has_template = "Непальские гуркхи" } load_oob = "jg_NEP_reserve" }
             else = { load_oob = "jg_NEP" }
         }
     }
     NIC = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 317 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_NIC_reserve" }
+            if = { limit = { has_template = "Никарагуанский отряд" } load_oob = "jg_NIC_reserve" }
             else = { load_oob = "jg_NIC" }
         }
     }
     NOR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 110 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_NOR_reserve" }
+            if = { limit = { has_template = "Норвежская бригада" } load_oob = "jg_NOR_reserve" }
             else = { load_oob = "jg_NOR" }
         }
     }
     NZL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 284 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_NZL_reserve" }
+            if = { limit = { has_template = "Новозеландская территориальная бригада" } load_oob = "jg_NZL_reserve" }
             else = { load_oob = "jg_NZL" }
         }
     }
     OMA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 294 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_OMA_reserve" }
+            if = { limit = { has_template = "Маскатская стража" } load_oob = "jg_OMA_reserve" }
             else = { load_oob = "jg_OMA" }
         }
     }
     PAN = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 304 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_PAN_reserve" }
+            if = { limit = { has_template = "Панамская полиция" } load_oob = "jg_PAN_reserve" }
             else = { load_oob = "jg_PAN" }
         }
     }
     PAR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 301 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_PAR_reserve" }
+            if = { limit = { has_template = "Парагвайская бригада" } load_oob = "jg_PAR_reserve" }
             else = { load_oob = "jg_PAR" }
         }
     }
     PER = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 266 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_PER_reserve" }
+            if = { limit = { has_template = "Персидская пехота" } load_oob = "jg_PER_reserve" }
             else = { load_oob = "jg_PER" }
         }
     }
     POR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 112 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_POR_reserve" }
+            if = { limit = { has_template = "Португальская дивизия" } load_oob = "jg_POR_reserve" }
             else = { load_oob = "jg_POR" }
         }
     }
     PRU = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 303 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_PRU_reserve" }
+            if = { limit = { has_template = "Перуанская бригада" } load_oob = "jg_PRU_reserve" }
             else = { load_oob = "jg_PRU" }
         }
     }
     RAJ = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 423 controls_state = 429 controls_state = 431 controls_state = 439 controls_state = 440 controls_state = 441 controls_state = 442 controls_state = 640 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_RAJ_reserve" }
+            if = { limit = { has_template = "Индийская бригада" } load_oob = "jg_RAJ_reserve" }
             else = { load_oob = "jg_RAJ" }
         }
     }
     ROM = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 46 controls_state = 79 controls_state = 81 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ROM_reserve" }
+            if = { limit = { has_template = "Румынская дивизия" } load_oob = "jg_ROM_reserve" }
             else = { load_oob = "jg_ROM" }
         }
     }
     SAU = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 292 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SAU_reserve" }
+            if = { limit = { has_template = "Недждский конный отряд" } load_oob = "jg_SAU_reserve" }
             else = { load_oob = "jg_SAU" }
         }
     }
     SER = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 107 controls_state = 108 controls_state = 803 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SER_reserve" }
+            if = { limit = { has_template = "Дивизия первого призыва" } load_oob = "jg_SER_reserve" }
             else = { load_oob = "jg_SER" }
         }
     }
     SIA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 1076 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SIA_reserve" }
+            if = { limit = { has_template = "Сиамский королевский полк" } load_oob = "jg_SIA_reserve" }
             else = { load_oob = "jg_SIA" }
         }
     }
     SOV = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 10 controls_state = 11 controls_state = 87 controls_state = 90 controls_state = 92 controls_state = 93 controls_state = 94 controls_state = 97 controls_state = 98 controls_state = 192 controls_state = 195 controls_state = 202 controls_state = 206 controls_state = 209 controls_state = 219 controls_state = 221 controls_state = 230 controls_state = 231 controls_state = 408 controls_state = 784 controls_state = 808 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SOV_reserve" }
+            if = { limit = { has_template = "Русская пехотная дивизия" } load_oob = "jg_SOV_reserve" }
             else = { load_oob = "jg_SOV" }
         }
     }
     SPR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 41 controls_state = 165 controls_state = 169 controls_state = 172 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SPR_reserve" }
+            if = { limit = { has_template = "Испанская дивизия" } load_oob = "jg_SPR_reserve" }
             else = { load_oob = "jg_SPR" }
         }
     }
     SWE = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 141 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SWE_reserve" }
+            if = { limit = { has_template = "Шведская дивизия" } load_oob = "jg_SWE_reserve" }
             else = { load_oob = "jg_SWE" }
         }
     }
     SWI = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 3 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SWI_reserve" }
+            if = { limit = { has_template = "Швейцарская милиция" } load_oob = "jg_SWI_reserve" }
             else = { load_oob = "jg_SWI" }
         }
     }
     TUR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 44 controls_state = 49 controls_state = 106 controls_state = 291 controls_state = 339 controls_state = 341 controls_state = 354 controls_state = 448 controls_state = 554 controls_state = 731 controls_state = 797 controls_state = 800 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_TUR_reserve" }
+            if = { limit = { has_template = "Дивизия низама" } load_oob = "jg_TUR_reserve" }
             else = { load_oob = "jg_TUR" }
         }
     }
     URG = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 300 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_URG_reserve" }
+            if = { limit = { has_template = "Уругвайский полк" } load_oob = "jg_URG_reserve" }
             else = { load_oob = "jg_URG" }
         }
     }
     USA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 327 controls_state = 358 controls_state = 361 controls_state = 375 controls_state = 378 controls_state = 395 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_USA_reserve" }
+            if = { limit = { has_template = "Американская регулярная дивизия" } load_oob = "jg_USA_reserve" }
             else = { load_oob = "jg_USA" }
         }
     }
     VEN = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 307 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_VEN_reserve" }
+            if = { limit = { has_template = "Венесуэльская бригада" } load_oob = "jg_VEN_reserve" }
             else = { load_oob = "jg_VEN" }
         }
     }
@@ -431,441 +431,441 @@ jg_deploy_1914 = {
     AFA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 908 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_AFA_1914_reserve" }
+            if = { limit = { has_template = "Дружина Ауссы" } load_oob = "jg_AFA_1914_reserve" }
             else = { load_oob = "jg_AFA_1914" }
         }
     }
     AFG = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 267 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_AFG_1914_reserve" }
+            if = { limit = { has_template = "Афганский полк" } load_oob = "jg_AFG_1914_reserve" }
             else = { load_oob = "jg_AFG_1914" }
         }
     }
     ALB = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 44 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ALB_1914_reserve" }
+            if = { limit = { has_template = "Албанская жандармерия" } load_oob = "jg_ALB_1914_reserve" }
             else = { load_oob = "jg_ALB_1914" }
         }
     }
     ARG = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 278 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ARG_1914_reserve" }
+            if = { limit = { has_template = "Аргентинская дивизия" } load_oob = "jg_ARG_1914_reserve" }
             else = { load_oob = "jg_ARG_1914" }
         }
     }
     AST = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 285 controls_state = 517 controls_state = 521 controls_state = 522 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_AST_1914_reserve" }
+            if = { limit = { has_template = "Австралийские гражданские силы" } load_oob = "jg_AST_1914_reserve" }
             else = { load_oob = "jg_AST_1914" }
         }
     }
     AUS = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 4 controls_state = 9 controls_state = 43 controls_state = 45 controls_state = 70 controls_state = 75 controls_state = 80 controls_state = 88 controls_state = 89 controls_state = 91 controls_state = 104 controls_state = 109 controls_state = 153 controls_state = 736 controls_state = 764 controls_state = 850 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_AUS_1914_reserve" }
+            if = { limit = { has_template = "Дивизия общей армии" } load_oob = "jg_AUS_1914_reserve" }
             else = { load_oob = "jg_AUS_1914" }
         }
     }
     BEL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 6 controls_state = 34 controls_state = 977 controls_state = 980 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BEL_1914_reserve" }
+            if = { limit = { has_template = "Бельгийская армейская дивизия" } load_oob = "jg_BEL_1914_reserve" }
             else = { load_oob = "jg_BEL_1914" }
         }
     }
     BHU = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 324 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BHU_1914_reserve" }
+            if = { limit = { has_template = "Бутанская горная стража" } load_oob = "jg_BHU_1914_reserve" }
             else = { load_oob = "jg_BHU_1914" }
         }
     }
     BOL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 302 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BOL_1914_reserve" }
+            if = { limit = { has_template = "Боливийский полк" } load_oob = "jg_BOL_1914_reserve" }
             else = { load_oob = "jg_BOL_1914" }
         }
     }
     BRA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 500 controls_state = 501 controls_state = 502 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BRA_1914_reserve" }
+            if = { limit = { has_template = "Бразильская бригада" } load_oob = "jg_BRA_1914_reserve" }
             else = { load_oob = "jg_BRA_1914" }
         }
     }
     BUL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 48 controls_state = 184 controls_state = 211 controls_state = 212 controls_state = 801 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_BUL_1914_reserve" }
+            if = { limit = { has_template = "Болгарская пехотная дивизия" } load_oob = "jg_BUL_1914_reserve" }
             else = { load_oob = "jg_BUL_1914" }
         }
     }
     CAN = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 276 controls_state = 467 controls_state = 468 controls_state = 473 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_CAN_1914_reserve" }
+            if = { limit = { has_template = "Канадская милиция" } load_oob = "jg_CAN_1914_reserve" }
             else = { load_oob = "jg_CAN_1914" }
         }
     }
     CHI = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 592 controls_state = 597 controls_state = 605 controls_state = 608 controls_state = 614 controls_state = 618 controls_state = 620 controls_state = 716 controls_state = 1035 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_CHI_1914_reserve" }
+            if = { limit = { has_template = "Бригада новой армии" } load_oob = "jg_CHI_1914_reserve" }
             else = { load_oob = "jg_CHI_1914" }
         }
     }
     CHL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 279 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_CHL_1914_reserve" }
+            if = { limit = { has_template = "Чилийская бригада" } load_oob = "jg_CHL_1914_reserve" }
             else = { load_oob = "jg_CHL_1914" }
         }
     }
     COL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 306 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_COL_1914_reserve" }
+            if = { limit = { has_template = "Колумбийская бригада" } load_oob = "jg_COL_1914_reserve" }
             else = { load_oob = "jg_COL_1914" }
         }
     }
     COS = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 316 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_COS_1914_reserve" }
+            if = { limit = { has_template = "Коста-риканская стража" } load_oob = "jg_COS_1914_reserve" }
             else = { load_oob = "jg_COS_1914" }
         }
     }
     CUB = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 315 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_CUB_1914_reserve" }
+            if = { limit = { has_template = "Кубинская постоянная армия" } load_oob = "jg_CUB_1914_reserve" }
             else = { load_oob = "jg_CUB_1914" }
         }
     }
     DEN = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 37 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_DEN_1914_reserve" }
+            if = { limit = { has_template = "Датская дивизия" } load_oob = "jg_DEN_1914_reserve" }
             else = { load_oob = "jg_DEN_1914" }
         }
     }
     DOM = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 319 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_DOM_1914_reserve" }
+            if = { limit = { has_template = "Доминиканская стража" } load_oob = "jg_DOM_1914_reserve" }
             else = { load_oob = "jg_DOM_1914" }
         }
     }
     ECU = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 305 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ECU_1914_reserve" }
+            if = { limit = { has_template = "Эквадорский полк" } load_oob = "jg_ECU_1914_reserve" }
             else = { load_oob = "jg_ECU_1914" }
         }
     }
     EGY = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 446 controls_state = 447 controls_state = 907 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_EGY_1914_reserve" }
+            if = { limit = { has_template = "Египетская бригада" } load_oob = "jg_EGY_1914_reserve" }
             else = { load_oob = "jg_EGY_1914" }
         }
     }
     ELS = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 314 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ELS_1914_reserve" }
+            if = { limit = { has_template = "Сальвадорский батальон" } load_oob = "jg_ELS_1914_reserve" }
             else = { load_oob = "jg_ELS_1914" }
         }
     }
     ENG = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 113 controls_state = 121 controls_state = 125 controls_state = 126 controls_state = 127 controls_state = 132 controls_state = 133 controls_state = 547 controls_state = 1021 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ENG_1914_reserve" }
+            if = { limit = { has_template = "Британская регулярная дивизия" } load_oob = "jg_ENG_1914_reserve" }
             else = { load_oob = "jg_ENG_1914" }
         }
     }
     ETH = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 271 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ETH_1914_reserve" }
+            if = { limit = { has_template = "Эфиопский провинциальный полк" } load_oob = "jg_ETH_1914_reserve" }
             else = { load_oob = "jg_ETH_1914" }
         }
     }
     FRA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 14 controls_state = 15 controls_state = 16 controls_state = 17 controls_state = 18 controls_state = 20 controls_state = 21 controls_state = 24 controls_state = 27 controls_state = 29 controls_state = 32 controls_state = 459 controls_state = 735 controls_state = 785 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_FRA_1914_reserve" }
+            if = { limit = { has_template = "Французская линейная дивизия" } load_oob = "jg_FRA_1914_reserve" }
             else = { load_oob = "jg_FRA_1914" }
         }
     }
     GER = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 5 controls_state = 28 controls_state = 42 controls_state = 51 controls_state = 52 controls_state = 55 controls_state = 57 controls_state = 58 controls_state = 59 controls_state = 64 controls_state = 65 controls_state = 66 controls_state = 67 controls_state = 68 controls_state = 86 controls_state = 763 controls_state = 978 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_GER_1914_reserve" }
+            if = { limit = { has_template = "Германская пехотная дивизия" } load_oob = "jg_GER_1914_reserve" }
             else = { load_oob = "jg_GER_1914" }
         }
     }
     GRE = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 47 controls_state = 182 controls_state = 185 controls_state = 186 controls_state = 731 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_GRE_1914_reserve" }
+            if = { limit = { has_template = "Греческая дивизия" } load_oob = "jg_GRE_1914_reserve" }
             else = { load_oob = "jg_GRE_1914" }
         }
     }
     GUA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 313 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_GUA_1914_reserve" }
+            if = { limit = { has_template = "Гватемальский полк" } load_oob = "jg_GUA_1914_reserve" }
             else = { load_oob = "jg_GUA_1914" }
         }
     }
     HAI = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 318 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_HAI_1914_reserve" }
+            if = { limit = { has_template = "Президентская стража Гаити" } load_oob = "jg_HAI_1914_reserve" }
             else = { load_oob = "jg_HAI_1914" }
         }
     }
     HOL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 7 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_HOL_1914_reserve" }
+            if = { limit = { has_template = "Нидерландская дивизия" } load_oob = "jg_HOL_1914_reserve" }
             else = { load_oob = "jg_HOL_1914" }
         }
     }
     HON = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 312 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_HON_1914_reserve" }
+            if = { limit = { has_template = "Гондурасский отряд" } load_oob = "jg_HON_1914_reserve" }
             else = { load_oob = "jg_HON_1914" }
         }
     }
     ITA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 2 controls_state = 115 controls_state = 117 controls_state = 158 controls_state = 159 controls_state = 160 controls_state = 161 controls_state = 162 controls_state = 448 controls_state = 450 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ITA_1914_reserve" }
+            if = { limit = { has_template = "Итальянская пехотная дивизия" } load_oob = "jg_ITA_1914_reserve" }
             else = { load_oob = "jg_ITA_1914" }
         }
     }
     JAP = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 282 controls_state = 525 controls_state = 528 controls_state = 531 controls_state = 532 controls_state = 536 controls_state = 745 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_JAP_1914_reserve" }
+            if = { limit = { has_template = "Японская императорская дивизия" } load_oob = "jg_JAP_1914_reserve" }
             else = { load_oob = "jg_JAP_1914" }
         }
     }
     LIB = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 298 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_LIB_1914_reserve" }
+            if = { limit = { has_template = "Либерийская пограничная стража" } load_oob = "jg_LIB_1914_reserve" }
             else = { load_oob = "jg_LIB_1914" }
         }
     }
     LUX = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 8 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_LUX_1914_reserve" }
+            if = { limit = { has_template = "Рота добровольцев Люксембурга" } load_oob = "jg_LUX_1914_reserve" }
             else = { load_oob = "jg_LUX_1914" }
         }
     }
     MEX = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 277 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_MEX_1914_reserve" }
+            if = { limit = { has_template = "Мексиканский федеральный полк" } load_oob = "jg_MEX_1914_reserve" }
             else = { load_oob = "jg_MEX_1914" }
         }
     }
     MNT = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 105 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_MNT_1914_reserve" }
+            if = { limit = { has_template = "Черногорская горная бригада" } load_oob = "jg_MNT_1914_reserve" }
             else = { load_oob = "jg_MNT_1914" }
         }
     }
     MON = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 330 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_MON_1914_reserve" }
+            if = { limit = { has_template = "Монгольская конная бригада" } load_oob = "jg_MON_1914_reserve" }
             else = { load_oob = "jg_MON_1914" }
         }
     }
     NEP = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 323 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_NEP_1914_reserve" }
+            if = { limit = { has_template = "Непальские гуркхи" } load_oob = "jg_NEP_1914_reserve" }
             else = { load_oob = "jg_NEP_1914" }
         }
     }
     NIC = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 317 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_NIC_1914_reserve" }
+            if = { limit = { has_template = "Никарагуанский отряд" } load_oob = "jg_NIC_1914_reserve" }
             else = { load_oob = "jg_NIC_1914" }
         }
     }
     NOR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 110 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_NOR_1914_reserve" }
+            if = { limit = { has_template = "Норвежская бригада" } load_oob = "jg_NOR_1914_reserve" }
             else = { load_oob = "jg_NOR_1914" }
         }
     }
     NZL = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 284 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_NZL_1914_reserve" }
+            if = { limit = { has_template = "Новозеландская территориальная бригада" } load_oob = "jg_NZL_1914_reserve" }
             else = { load_oob = "jg_NZL_1914" }
         }
     }
     OMA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 294 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_OMA_1914_reserve" }
+            if = { limit = { has_template = "Маскатская стража" } load_oob = "jg_OMA_1914_reserve" }
             else = { load_oob = "jg_OMA_1914" }
         }
     }
     PAN = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 304 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_PAN_1914_reserve" }
+            if = { limit = { has_template = "Панамская полиция" } load_oob = "jg_PAN_1914_reserve" }
             else = { load_oob = "jg_PAN_1914" }
         }
     }
     PAR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 301 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_PAR_1914_reserve" }
+            if = { limit = { has_template = "Парагвайская бригада" } load_oob = "jg_PAR_1914_reserve" }
             else = { load_oob = "jg_PAR_1914" }
         }
     }
     PER = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 266 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_PER_1914_reserve" }
+            if = { limit = { has_template = "Персидская пехота" } load_oob = "jg_PER_1914_reserve" }
             else = { load_oob = "jg_PER_1914" }
         }
     }
     POR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 112 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_POR_1914_reserve" }
+            if = { limit = { has_template = "Португальская дивизия" } load_oob = "jg_POR_1914_reserve" }
             else = { load_oob = "jg_POR_1914" }
         }
     }
     PRU = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 303 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_PRU_1914_reserve" }
+            if = { limit = { has_template = "Перуанская бригада" } load_oob = "jg_PRU_1914_reserve" }
             else = { load_oob = "jg_PRU_1914" }
         }
     }
     RAJ = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 423 controls_state = 429 controls_state = 431 controls_state = 439 controls_state = 440 controls_state = 441 controls_state = 442 controls_state = 640 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_RAJ_1914_reserve" }
+            if = { limit = { has_template = "Индийская бригада" } load_oob = "jg_RAJ_1914_reserve" }
             else = { load_oob = "jg_RAJ_1914" }
         }
     }
     ROM = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 46 controls_state = 79 controls_state = 81 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_ROM_1914_reserve" }
+            if = { limit = { has_template = "Румынская дивизия" } load_oob = "jg_ROM_1914_reserve" }
             else = { load_oob = "jg_ROM_1914" }
         }
     }
     SAF = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 275 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SAF_1914_reserve" }
+            if = { limit = { has_template = "Южноафриканские коммандо" } load_oob = "jg_SAF_1914_reserve" }
             else = { load_oob = "jg_SAF_1914" }
         }
     }
     SAU = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 292 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SAU_1914_reserve" }
+            if = { limit = { has_template = "Недждский конный отряд" } load_oob = "jg_SAU_1914_reserve" }
             else = { load_oob = "jg_SAU_1914" }
         }
     }
     SER = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 106 controls_state = 107 controls_state = 108 controls_state = 802 controls_state = 803 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SER_1914_reserve" }
+            if = { limit = { has_template = "Дивизия первого призыва" } load_oob = "jg_SER_1914_reserve" }
             else = { load_oob = "jg_SER_1914" }
         }
     }
     SIA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 1076 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SIA_1914_reserve" }
+            if = { limit = { has_template = "Сиамский королевский полк" } load_oob = "jg_SIA_1914_reserve" }
             else = { load_oob = "jg_SIA_1914" }
         }
     }
     SOV = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 10 controls_state = 11 controls_state = 87 controls_state = 90 controls_state = 92 controls_state = 93 controls_state = 94 controls_state = 97 controls_state = 98 controls_state = 192 controls_state = 195 controls_state = 202 controls_state = 206 controls_state = 209 controls_state = 219 controls_state = 221 controls_state = 230 controls_state = 231 controls_state = 408 controls_state = 784 controls_state = 808 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SOV_1914_reserve" }
+            if = { limit = { has_template = "Русская пехотная дивизия" } load_oob = "jg_SOV_1914_reserve" }
             else = { load_oob = "jg_SOV_1914" }
         }
     }
     SPR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 41 controls_state = 165 controls_state = 169 controls_state = 172 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SPR_1914_reserve" }
+            if = { limit = { has_template = "Испанская дивизия" } load_oob = "jg_SPR_1914_reserve" }
             else = { load_oob = "jg_SPR_1914" }
         }
     }
     SWE = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 141 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SWE_1914_reserve" }
+            if = { limit = { has_template = "Шведская дивизия" } load_oob = "jg_SWE_1914_reserve" }
             else = { load_oob = "jg_SWE_1914" }
         }
     }
     SWI = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 3 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_SWI_1914_reserve" }
+            if = { limit = { has_template = "Швейцарская милиция" } load_oob = "jg_SWI_1914_reserve" }
             else = { load_oob = "jg_SWI_1914" }
         }
     }
     TIB = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 757 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_TIB_1914_reserve" }
+            if = { limit = { has_template = "Тибетский горный отряд" } load_oob = "jg_TIB_1914_reserve" }
             else = { load_oob = "jg_TIB_1914" }
         }
     }
     TUR = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 49 controls_state = 291 controls_state = 339 controls_state = 341 controls_state = 354 controls_state = 554 controls_state = 797 controls_state = 800 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_TUR_1914_reserve" }
+            if = { limit = { has_template = "Дивизия низама" } load_oob = "jg_TUR_1914_reserve" }
             else = { load_oob = "jg_TUR_1914" }
         }
     }
     URG = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 300 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_URG_1914_reserve" }
+            if = { limit = { has_template = "Уругвайский полк" } load_oob = "jg_URG_1914_reserve" }
             else = { load_oob = "jg_URG_1914" }
         }
     }
     USA = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 327 controls_state = 358 controls_state = 361 controls_state = 375 controls_state = 378 controls_state = 395 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_USA_1914_reserve" }
+            if = { limit = { has_template = "Американская регулярная дивизия" } load_oob = "jg_USA_1914_reserve" }
             else = { load_oob = "jg_USA_1914" }
         }
     }
     VEN = {
         if = {
             limit = { exists = yes num_divisions < 1 controls_state = 307 }
-            if = { limit = { has_template = "Пехотная дивизия" } load_oob = "jg_VEN_1914_reserve" }
+            if = { limit = { has_template = "Венесуэльская бригада" } load_oob = "jg_VEN_1914_reserve" }
             else = { load_oob = "jg_VEN_1914" }
         }
     }

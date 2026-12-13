@@ -1,0 +1,15 @@
+division_template = {
+    name = "Президентская стража Гаити"
+    regiments = {
+        jg_guard = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
+        jg_volunteer = { x = 0 y = 2 }
+    }
+}
+division_template = {
+    name = "Милиция Порт-о-Пренса"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
+    }
+}

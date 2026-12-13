@@ -497,3 +497,32 @@ country_event = {
         ai_chance = { factor = 100 }
     }
 }
+
+news_event = {
+    id = era.61
+    title = era.61.t
+    desc = era.61.d
+    picture = GFX_jg_osowiec
+    major = yes
+    is_triggered_only = yes
+    option = { name = era.61.a }
+}
+country_event = {
+    id = era.62
+    title = era.62.t
+    desc = era.62.d
+    picture = GFX_jg_osowiec
+    is_triggered_only = yes
+    option = {
+        name = era.62.a
+        ai_chance = { factor = 65 }
+        add_war_support = 0.03
+        army_experience = 5
+    }
+    option = {
+        name = era.62.b
+        ai_chance = { factor = 35 }
+        add_stability = 0.03
+        add_political_power = 15
+    }
+}

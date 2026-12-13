@@ -91,3 +91,26 @@ jg_can_camera = {
 jg_can_earth = {
     date > 1914.12.31 has_political_power > 24 NOT = { has_country_flag = jg_busy } NOT = { has_tech = jg_1915_earth }
 }
+
+jg_rome_ready = {
+    OR = {
+        AND = {
+            has_game_rule = { rule = jg_italy_date option = EARLY }
+            OR = { is_ai = no date > 1915.10.27 }
+        }
+        AND = { has_game_rule = { rule = jg_italy_date option = HISTORIC } date > 1922.10.27 }
+    }
+}
+jg_osowiec_ready = {
+    date > 1915.8.5
+    date < 1915.8.7
+    NOT = { has_global_flag = jg_osowiec }
+    NOT = { has_global_flag = jg_revolution }
+    NOT = { has_global_flag = jg_war_end }
+    has_civil_war = no
+    has_capitulated = no
+    has_war_with = GER
+    owns_state = 97
+    controls_state = 97
+    GER = { has_capitulated = no controls_state = 5 }
+}

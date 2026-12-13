@@ -1,10 +1,10 @@
-version="1.2.1"
+version="1.3.0"
 tags={
  "Alternative History"
  "Historical"
  "Gameplay"
 }
-name="July 1914 | 1910 & 1914 RU 1.2.1"
+name="July 1914 | 1910 & 1914 RU 1.3.0"
 supported_version="1.20.*"
 replace_path="common/bookmarks"
 replace_path="common/national_focus"

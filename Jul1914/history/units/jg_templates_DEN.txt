@@ -1,0 +1,21 @@
+division_template = {
+    name = "Датская дивизия"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        jg_fortress = { x = 1 y = 2 }
+        jg_fortress = { x = 2 y = 0 }
+    }
+}
+division_template = {
+    name = "Лейб-гвардия Копенгагена"
+    regiments = {
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        jg_fortress = { x = 0 y = 2 }
+        jg_fortress = { x = 0 y = 3 }
+    }
+}

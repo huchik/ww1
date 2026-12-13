@@ -1,24 +1,24 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Недждский конный отряд № 1"
         location = 12727
-        division_template = "Пехотная дивизия"
+        division_template = "Недждский конный отряд"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Дружины Эр-Рияда № 1"
         location = 12870
-        division_template = "Пехотная дивизия"
+        division_template = "Дружины Эр-Рияда"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Дружины Эр-Рияда № 2"
         location = 12813
-        division_template = "Пехотная дивизия"
+        division_template = "Дружины Эр-Рияда"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

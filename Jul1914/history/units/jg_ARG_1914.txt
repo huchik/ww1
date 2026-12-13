@@ -1,16 +1,26 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Аргентинская дивизия"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
         infantry = { x = 0 y = 2 }
         infantry = { x = 1 y = 0 }
         infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_landwehr = { x = 1 y = 2 }
+        jg_guard = { x = 2 y = 0 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Гренадеры Буэнос-Айреса"
+    regiments = {
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+    }
+}
+division_template = {
+    name = "Пампасская конница"
     regiments = {
         cavalry = { x = 0 y = 0 }
         cavalry = { x = 0 y = 1 }
@@ -19,65 +29,65 @@ division_template = {
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Аргентинская дивизия № 1"
         location = 12364
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Аргентинская дивизия"
+        start_experience_factor = 0.46
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Гренадеры Буэнос-Айреса № 1"
         location = 7621
-        division_template = "Пехотная дивизия"
+        division_template = "Гренадеры Буэнос-Айреса"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Аргентинская дивизия № 2"
         location = 12998
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Аргентинская дивизия"
+        start_experience_factor = 0.46
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Аргентинская дивизия № 3"
         location = 12494
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Аргентинская дивизия"
+        start_experience_factor = 0.46
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Аргентинская дивизия № 4"
         location = 12409
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Аргентинская дивизия"
+        start_experience_factor = 0.46
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Гренадеры Буэнос-Айреса № 2"
         location = 12394
-        division_template = "Пехотная дивизия"
+        division_template = "Гренадеры Буэнос-Айреса"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Аргентинская дивизия № 5"
         location = 12379
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Аргентинская дивизия"
+        start_experience_factor = 0.46
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Пампасская конница № 1"
         location = 12351
-        division_template = "Пехотная дивизия"
+        division_template = "Пампасская конница"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

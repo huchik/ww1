@@ -1,0 +1,18 @@
+spriteTypes = {
+    spriteType = { name = "GFX_unit_jg_guard_icon_medium" texturefile = "gfx/interface/july/jg_guard_medium.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_guard_icon_medium_white" texturefile = "gfx/interface/july/jg_guard_medium_white.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_guard_icon_small" texturefile = "gfx/interface/july/jg_guard_small.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_jaeger_icon_medium" texturefile = "gfx/interface/july/jg_jaeger_medium.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_jaeger_icon_medium_white" texturefile = "gfx/interface/july/jg_jaeger_medium_white.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_jaeger_icon_small" texturefile = "gfx/interface/july/jg_jaeger_small.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_landwehr_icon_medium" texturefile = "gfx/interface/july/jg_landwehr_medium.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_landwehr_icon_medium_white" texturefile = "gfx/interface/july/jg_landwehr_medium_white.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_landwehr_icon_small" texturefile = "gfx/interface/july/jg_landwehr_small.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_fortress_icon_medium" texturefile = "gfx/interface/july/jg_fortress_medium.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_fortress_icon_medium_white" texturefile = "gfx/interface/july/jg_fortress_medium_white.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_fortress_icon_small" texturefile = "gfx/interface/july/jg_fortress_small.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_volunteer_icon_medium" texturefile = "gfx/interface/july/jg_volunteer_medium.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_volunteer_icon_medium_white" texturefile = "gfx/interface/july/jg_volunteer_medium_white.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_unit_jg_volunteer_icon_small" texturefile = "gfx/interface/july/jg_volunteer_small.dds" noOfFrames = 2 }
+    spriteType = { name = "GFX_jg_osowiec" texturefile = "gfx/interface/july/jg_osowiec.dds" }
+}

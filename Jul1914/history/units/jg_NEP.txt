@@ -1,36 +1,34 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Непальские гуркхи"
     regiments = {
-        infantry = { x = 0 y = 0 }
-        infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Гвардия Катманду"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Непальские гуркхи № 1"
         location = 4987
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Непальские гуркхи"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Гвардия Катманду № 1"
         location = 12892
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Гвардия Катманду"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

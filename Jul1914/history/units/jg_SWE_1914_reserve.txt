@@ -1,64 +1,64 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Шведская дивизия № 1"
         location = 6050
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Шведская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Егеря Норрланда № 1"
         location = 9149
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Егеря Норрланда"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Шведская дивизия № 2"
         location = 13098
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Шведская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Шведская дивизия № 3"
         location = 13097
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Шведская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Шведская дивизия № 4"
         location = 11278
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Шведская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Егеря Норрланда № 2"
         location = 11188
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Егеря Норрланда"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Шведская дивизия № 5"
         location = 11163
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Шведская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Шведские драгуны № 1"
         location = 11082
-        division_template = "Пехотная дивизия"
+        division_template = "Шведские драгуны"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

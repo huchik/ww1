@@ -1,0 +1,29 @@
+division_template = {
+    name = "Греческая дивизия"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        jg_jaeger = { x = 1 y = 2 }
+        jg_jaeger = { x = 2 y = 0 }
+    }
+}
+division_template = {
+    name = "Эвзоны"
+    regiments = {
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+        jg_jaeger = { x = 1 y = 0 }
+        jg_guard = { x = 1 y = 1 }
+    }
+}
+division_template = {
+    name = "Фессалийская конница"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+    }
+}

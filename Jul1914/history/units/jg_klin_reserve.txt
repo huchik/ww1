@@ -1,0 +1,11 @@
+units = {
+    division = {
+        name = "1-я краевая дружина" location = 957 division_template = "Приамурская краевая дружина" start_experience_factor = 0.2 start_equipment_factor = 0.8 start_manpower_factor = 1
+    }
+    division = {
+        name = "2-я краевая дружина" location = 3695 division_template = "Уссурийские стрелки" start_experience_factor = 0.2 start_equipment_factor = 0.8 start_manpower_factor = 1
+    }
+    division = {
+        name = "3-я краевая дружина" location = 681 division_template = "Приморская конница" start_experience_factor = 0.2 start_equipment_factor = 0.8 start_manpower_factor = 1
+    }
+}

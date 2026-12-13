@@ -1,32 +1,32 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Датская дивизия № 1"
         location = 6287
-        division_template = "Пехотная дивизия"
+        division_template = "Датская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Лейб-гвардия Копенгагена № 1"
         location = 6393
-        division_template = "Пехотная дивизия"
+        division_template = "Лейб-гвардия Копенгагена"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Датская дивизия № 2"
         location = 13261
-        division_template = "Пехотная дивизия"
+        division_template = "Датская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Лейб-гвардия Копенгагена № 2"
         location = 3305
-        division_template = "Пехотная дивизия"
+        division_template = "Лейб-гвардия Копенгагена"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

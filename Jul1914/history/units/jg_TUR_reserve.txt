@@ -1,192 +1,192 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Дивизия низама № 1"
         location = 9833
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Редиф № 1"
         location = 11842
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Редиф"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Дивизия низама № 2"
         location = 11747
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Гарнизон проливов № 1"
         location = 4112
-        division_template = "Пехотная дивизия"
+        division_template = "Гарнизон проливов"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Дивизия низама № 3"
         location = 4111
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Дивизия низама № 4"
         location = 2097
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Дивизия низама № 5"
         location = 6935
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Дивизия низама № 6"
         location = 9932
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "1-я конная бригада"
+        name = "Дивизия низама № 7"
         location = 3882
-        division_template = "Конная бригада"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "9-я пехотная дивизия"
+        name = "Османские всадники № 1"
         location = 11818
-        division_template = "Пехотная дивизия"
+        division_template = "Османские всадники"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "10-я пехотная дивизия"
+        name = "Гарнизон проливов № 2"
         location = 1149
-        division_template = "Пехотная дивизия"
+        division_template = "Гарнизон проливов"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "11-я пехотная дивизия"
+        name = "Дивизия низама № 8"
         location = 9914
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "12-я пехотная дивизия"
+        name = "Дивизия низама № 9"
         location = 11829
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "13-я пехотная дивизия"
+        name = "Редиф № 2"
         location = 6895
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Редиф"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "14-я пехотная дивизия"
+        name = "Дивизия низама № 10"
         location = 804
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "15-я пехотная дивизия"
+        name = "Дивизия низама № 11"
         location = 928
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "16-я пехотная дивизия"
+        name = "Дивизия низама № 12"
         location = 7184
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я конная бригада"
+        name = "Гарнизон проливов № 3"
         location = 3795
-        division_template = "Конная бригада"
+        division_template = "Гарнизон проливов"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "17-я пехотная дивизия"
+        name = "Османские всадники № 2"
         location = 12376
-        division_template = "Пехотная дивизия"
+        division_template = "Османские всадники"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "18-я пехотная дивизия"
+        name = "Дивизия низама № 13"
         location = 10472
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "19-я пехотная дивизия"
+        name = "Дивизия низама № 14"
         location = 6886
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "20-я пехотная дивизия"
+        name = "Дивизия низама № 15"
         location = 10163
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "21-я пехотная дивизия"
+        name = "Дивизия низама № 16"
         location = 12039
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "22-я пехотная дивизия"
+        name = "Дивизия низама № 17"
         location = 13255
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

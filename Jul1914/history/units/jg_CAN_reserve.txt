@@ -1,24 +1,24 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Канадская милиция № 1"
         location = 3778
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Канадская милиция"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Стрелки Доминиона № 1"
         location = 4345
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Стрелки Доминиона"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Канадские конные стрелки № 1"
         location = 4872
-        division_template = "Пехотная дивизия"
+        division_template = "Канадские конные стрелки"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

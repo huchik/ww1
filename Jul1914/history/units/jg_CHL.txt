@@ -1,51 +1,59 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Чилийская бригада"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
         infantry = { x = 0 y = 2 }
         infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_jaeger = { x = 1 y = 1 }
+        jg_jaeger = { x = 1 y = 2 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Андские стрелки"
+    regiments = {
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+    }
+}
+division_template = {
+    name = "Чилийские драгуны"
     regiments = {
         cavalry = { x = 0 y = 0 }
         cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Чилийская бригада № 1"
         location = 650
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Чилийская бригада"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Андские стрелки № 1"
         location = 8222
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Андские стрелки"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Чилийская бригада № 2"
         location = 8194
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Чилийская бригада"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Чилийские драгуны № 1"
         location = 12984
-        division_template = "Пехотная дивизия"
+        division_template = "Чилийские драгуны"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

@@ -1,201 +1,201 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Бригада новой армии № 1"
         location = 9843
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Бэйянская пехота № 1"
         location = 4190
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Бэйянская пехота"
+        start_experience_factor = 0.46
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Бригада новой армии № 2"
         location = 1104
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Провинциальные войска № 1"
         location = 4130
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Провинциальные войска"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Бригада новой армии № 3"
         location = 1047
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Бригада новой армии № 4"
         location = 11913
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Бригада новой армии № 5"
         location = 11865
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Бригада новой армии № 6"
         location = 4823
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "1-я конная бригада"
+        name = "Бригада новой армии № 7"
         location = 11771
-        division_template = "Конная бригада"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "9-я пехотная дивизия"
+        name = "Китайские конные части № 1"
         location = 10068
-        division_template = "Пехотная дивизия"
+        division_template = "Китайские конные части"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "10-я пехотная дивизия"
+        name = "Провинциальные войска № 2"
         location = 12062
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Провинциальные войска"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "11-я пехотная дивизия"
+        name = "Бригада новой армии № 8"
         location = 4205
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "12-я пехотная дивизия"
+        name = "Бригада новой армии № 9"
         location = 1612
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "13-я пехотная дивизия"
+        name = "Бэйянская пехота № 2"
         location = 12077
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Бэйянская пехота"
+        start_experience_factor = 0.46
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "14-я пехотная дивизия"
+        name = "Бригада новой армии № 10"
         location = 4148
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "15-я пехотная дивизия"
+        name = "Бригада новой армии № 11"
         location = 12274
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "16-я пехотная дивизия"
+        name = "Бригада новой армии № 12"
         location = 12737
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я конная бригада"
+        name = "Провинциальные войска № 3"
         location = 11764
-        division_template = "Конная бригада"
-        start_experience_factor = 0.30
+        division_template = "Провинциальные войска"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "17-я пехотная дивизия"
+        name = "Китайские конные части № 2"
         location = 12026
-        division_template = "Пехотная дивизия"
+        division_template = "Китайские конные части"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "18-я пехотная дивизия"
+        name = "Бригада новой армии № 13"
         location = 11996
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "19-я пехотная дивизия"
+        name = "Бригада новой армии № 14"
         location = 12074
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "20-я пехотная дивизия"
+        name = "Бригада новой армии № 15"
         location = 12408
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "21-я пехотная дивизия"
+        name = "Бригада новой армии № 16"
         location = 11941
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "22-я пехотная дивизия"
+        name = "Бригада новой армии № 17"
         location = 1146
-        division_template = "Пехотная дивизия"
+        division_template = "Бригада новой армии"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "23-я пехотная дивизия"
+        name = "Провинциальные войска № 4"
         location = 10822
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Провинциальные войска"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

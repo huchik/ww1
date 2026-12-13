@@ -1,0 +1,16 @@
+division_template = {
+    name = "Уругвайский полк"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_volunteer = { x = 0 y = 3 }
+    }
+}
+division_template = {
+    name = "Восточная конница"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+    }
+}

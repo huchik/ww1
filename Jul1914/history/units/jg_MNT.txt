@@ -1,36 +1,38 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Черногорская горная бригада"
     regiments = {
-        infantry = { x = 0 y = 0 }
-        infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        jg_volunteer = { x = 1 y = 2 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Племенное ополчение"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_volunteer = { x = 1 y = 1 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Черногорская горная бригада № 1"
         location = 9809
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Черногорская горная бригада"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Племенное ополчение № 1"
         location = 9821
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Племенное ополчение"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

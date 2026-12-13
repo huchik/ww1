@@ -1,17 +1,17 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Непальские гуркхи № 1"
         location = 4987
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Непальские гуркхи"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Гвардия Катманду № 1"
         location = 12892
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Гвардия Катманду"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

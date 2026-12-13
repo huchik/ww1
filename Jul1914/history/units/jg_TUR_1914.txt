@@ -1,5 +1,5 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Дивизия низама"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
@@ -7,10 +7,35 @@ division_template = {
         infantry = { x = 1 y = 0 }
         infantry = { x = 1 y = 1 }
         infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+        jg_landwehr = { x = 2 y = 1 }
+        jg_landwehr = { x = 2 y = 2 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Редиф"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        jg_volunteer = { x = 2 y = 0 }
+    }
+}
+division_template = {
+    name = "Гарнизон проливов"
+    regiments = {
+        jg_fortress = { x = 0 y = 0 }
+        jg_fortress = { x = 0 y = 1 }
+        jg_fortress = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+    }
+}
+division_template = {
+    name = "Османские всадники"
     regiments = {
         cavalry = { x = 0 y = 0 }
         cavalry = { x = 0 y = 1 }
@@ -19,257 +44,257 @@ division_template = {
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Дивизия низама № 1"
         location = 9833
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Редиф № 1"
         location = 11842
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Редиф"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Дивизия низама № 2"
         location = 11747
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Гарнизон проливов № 1"
         location = 4112
-        division_template = "Пехотная дивизия"
+        division_template = "Гарнизон проливов"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Дивизия низама № 3"
         location = 4111
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Дивизия низама № 4"
         location = 2097
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Дивизия низама № 5"
         location = 6935
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Дивизия низама № 6"
         location = 9932
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "1-я конная бригада"
+        name = "Гарнизон проливов № 2"
         location = 11829
-        division_template = "Конная бригада"
+        division_template = "Гарнизон проливов"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "9-я пехотная дивизия"
+        name = "Османские всадники № 1"
         location = 6895
-        division_template = "Пехотная дивизия"
+        division_template = "Османские всадники"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "10-я пехотная дивизия"
+        name = "Дивизия низама № 7"
         location = 804
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "11-я пехотная дивизия"
+        name = "Дивизия низама № 8"
         location = 928
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "12-я пехотная дивизия"
+        name = "Дивизия низама № 9"
         location = 7184
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "13-я пехотная дивизия"
+        name = "Редиф № 2"
         location = 3795
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Редиф"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "14-я пехотная дивизия"
+        name = "Дивизия низама № 10"
         location = 12376
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "15-я пехотная дивизия"
+        name = "Дивизия низама № 11"
         location = 10472
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "16-я пехотная дивизия"
+        name = "Дивизия низама № 12"
         location = 9833
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я конная бригада"
+        name = "Дивизия низама № 13"
         location = 3893
-        division_template = "Конная бригада"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "17-я пехотная дивизия"
+        name = "Османские всадники № 2"
         location = 3951
-        division_template = "Пехотная дивизия"
+        division_template = "Османские всадники"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "18-я пехотная дивизия"
+        name = "Дивизия низама № 14"
         location = 11898
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "19-я пехотная дивизия"
+        name = "Дивизия низама № 15"
         location = 4550
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "20-я пехотная дивизия"
+        name = "Дивизия низама № 16"
         location = 7994
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "21-я пехотная дивизия"
+        name = "Дивизия низама № 17"
         location = 13121
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "22-я пехотная дивизия"
+        name = "Гарнизон проливов № 3"
         location = 11853
-        division_template = "Пехотная дивизия"
+        division_template = "Гарнизон проливов"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "23-я пехотная дивизия"
+        name = "Дивизия низама № 18"
         location = 11829
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "24-я пехотная дивизия"
+        name = "Редиф № 3"
         location = 3879
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Редиф"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я конная бригада"
+        name = "Дивизия низама № 19"
         location = 11784
-        division_template = "Конная бригада"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "25-я пехотная дивизия"
+        name = "Османские всадники № 3"
         location = 11848
-        division_template = "Пехотная дивизия"
+        division_template = "Османские всадники"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "26-я пехотная дивизия"
+        name = "Гарнизон проливов № 4"
         location = 4486
-        division_template = "Пехотная дивизия"
+        division_template = "Гарнизон проливов"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "27-я пехотная дивизия"
+        name = "Дивизия низама № 20"
         location = 12855
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "28-я пехотная дивизия"
+        name = "Дивизия низама № 21"
         location = 11880
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "29-я пехотная дивизия"
+        name = "Дивизия низама № 22"
         location = 3979
-        division_template = "Пехотная дивизия"
+        division_template = "Дивизия низама"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

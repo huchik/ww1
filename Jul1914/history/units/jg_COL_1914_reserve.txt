@@ -1,33 +1,33 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Колумбийская бригада № 1"
         location = 10747
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Колумбийская бригада"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Стрелки Кордильер № 1"
         location = 10846
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Стрелки Кордильер"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Колумбийская бригада № 2"
         location = 10790
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Колумбийская бригада"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Стрелки Кордильер № 2"
         location = 7993
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Стрелки Кордильер"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

@@ -1,0 +1,32 @@
+division_template = {
+    name = "Швейцарская милиция"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 0 y = 3 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_jaeger = { x = 1 y = 1 }
+        jg_jaeger = { x = 1 y = 2 }
+        jg_jaeger = { x = 1 y = 3 }
+    }
+}
+division_template = {
+    name = "Альпийские стрелки"
+    regiments = {
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+        jg_fortress = { x = 1 y = 0 }
+        jg_fortress = { x = 1 y = 1 }
+    }
+}
+division_template = {
+    name = "Ландштурм кантонов"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_fortress = { x = 0 y = 2 }
+        jg_fortress = { x = 0 y = 3 }
+    }
+}

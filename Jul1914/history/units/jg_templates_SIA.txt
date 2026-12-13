@@ -1,0 +1,19 @@
+division_template = {
+    name = "Сиамский королевский полк"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        jg_guard = { x = 1 y = 0 }
+        jg_guard = { x = 1 y = 1 }
+    }
+}
+division_template = {
+    name = "Территориальные части Сиама"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        jg_volunteer = { x = 0 y = 3 }
+    }
+}

@@ -1,43 +1,45 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Датская дивизия"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
         infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        jg_fortress = { x = 1 y = 2 }
+        jg_fortress = { x = 2 y = 0 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Лейб-гвардия Копенгагена"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        jg_fortress = { x = 0 y = 2 }
+        jg_fortress = { x = 0 y = 3 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Датская дивизия № 1"
         location = 6287
-        division_template = "Пехотная дивизия"
+        division_template = "Датская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Лейб-гвардия Копенгагена № 1"
         location = 6393
-        division_template = "Пехотная дивизия"
+        division_template = "Лейб-гвардия Копенгагена"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Лейб-гвардия Копенгагена № 2"
         location = 13261
-        division_template = "Пехотная дивизия"
+        division_template = "Лейб-гвардия Копенгагена"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

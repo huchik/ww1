@@ -1,43 +1,50 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Перуанская бригада"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
         infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_jaeger = { x = 1 y = 0 }
+        jg_jaeger = { x = 1 y = 1 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Гвардия Лимы"
+    regiments = {
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+    }
+}
+division_template = {
+    name = "Перуанские гусары"
     regiments = {
         cavalry = { x = 0 y = 0 }
         cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Перуанская бригада № 1"
         location = 12997
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Перуанская бригада"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Гвардия Лимы № 1"
         location = 2156
-        division_template = "Пехотная дивизия"
+        division_template = "Гвардия Лимы"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Перуанские гусары № 1"
         location = 12983
-        division_template = "Пехотная дивизия"
+        division_template = "Перуанские гусары"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

@@ -1,19 +1,17 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Албанская жандармерия"
     regiments = {
-        infantry = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_volunteer = { x = 0 y = 2 }
+        jg_volunteer = { x = 0 y = 3 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Горная дружина"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_jaeger = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
+        jg_volunteer = { x = 0 y = 2 }
     }
 }

@@ -1,27 +1,21 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Дружина Ауссы"
     regiments = {
-        infantry = { x = 0 y = 0 }
-        infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_volunteer = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Афарские всадники"
     regiments = {
         cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Дружина Ауссы № 1"
         location = 13240
-        division_template = "Пехотная дивизия"
+        division_template = "Дружина Ауссы"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

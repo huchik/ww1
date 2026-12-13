@@ -1453,3 +1453,12 @@ jg_disc_tip.ogg  •  Долог путь до Типперэри • 1915  • 
 It’s a Long Way to Tipperary. Джек Джадж и Гарри Уильямс. Альберт Фаррингтон (Albert Farrington), 1915. Версия с удалением статического шума.
 Общественное достояние по данным Wikimedia Commons
 https://commons.wikimedia.org/wiki/File:Albert_Farrington_-_It's_a_Long_Long_Way_to_Tipperary_-_1915_-_remastered.oga
+
+АРМИИ И ОСОВЕЦ   •   1.3.0
+
+osowiec  •  Osowiec_fortress_church.jpg
+Гарнизонная церковь в крепости Осовец, награждение Георгиевскими крестами,
+январь 1915 года. Автор неизвестен. Общественное достояние.
+https://commons.wikimedia.org/wiki/File:Osowiec_fortress_church.jpg
+На фотографии запечатлён гарнизон до августовских событий.
+Значки батальонов и их варианты для карты созданы для мода.

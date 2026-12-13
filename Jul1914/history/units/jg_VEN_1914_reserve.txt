@@ -1,24 +1,24 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Венесуэльская бригада № 1"
         location = 8113
-        division_template = "Пехотная дивизия"
+        division_template = "Венесуэльская бригада"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Всадники Льяноса № 1"
         location = 10912
-        division_template = "Пехотная дивизия"
+        division_template = "Всадники Льяноса"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Всадники Льяноса № 2"
         location = 10823
-        division_template = "Пехотная дивизия"
+        division_template = "Всадники Льяноса"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

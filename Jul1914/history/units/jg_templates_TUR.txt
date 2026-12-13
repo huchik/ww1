@@ -1,0 +1,44 @@
+division_template = {
+    name = "Дивизия низама"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+        jg_landwehr = { x = 2 y = 1 }
+        jg_landwehr = { x = 2 y = 2 }
+    }
+}
+division_template = {
+    name = "Редиф"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        infantry = { x = 1 y = 2 }
+        jg_volunteer = { x = 2 y = 0 }
+    }
+}
+division_template = {
+    name = "Гарнизон проливов"
+    regiments = {
+        jg_fortress = { x = 0 y = 0 }
+        jg_fortress = { x = 0 y = 1 }
+        jg_fortress = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+    }
+}
+division_template = {
+    name = "Османские всадники"
+    regiments = {
+        cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+        cavalry = { x = 0 y = 2 }
+    }
+}

@@ -1,48 +1,48 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Португальская дивизия № 1"
         location = 11805
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Португальская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Португальские касадорес № 1"
         location = 3798
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Португальские касадорес"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Португальская дивизия № 2"
         location = 6924
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Португальская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Португальская дивизия № 3"
         location = 3861
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Португальская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Португальская дивизия № 4"
         location = 799
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Португальская дивизия"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Лузитанская конница № 1"
         location = 11805
-        division_template = "Пехотная дивизия"
+        division_template = "Лузитанская конница"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

@@ -1,16 +1,16 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Тибетский горный отряд № 1"
         location = 5033
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Тибетский горный отряд"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Охрана Лхасы № 1"
         location = 12807
-        division_template = "Пехотная дивизия"
+        division_template = "Охрана Лхасы"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

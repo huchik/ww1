@@ -1,27 +1,23 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Доминиканская стража"
     regiments = {
-        infantry = { x = 0 y = 0 }
-        infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_fortress = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
+        jg_volunteer = { x = 0 y = 2 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Рота Санто-Доминго"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Доминиканская стража № 1"
         location = 7660
-        division_template = "Пехотная дивизия"
+        division_template = "Доминиканская стража"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

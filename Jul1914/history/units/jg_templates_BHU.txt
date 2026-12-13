@@ -1,0 +1,14 @@
+division_template = {
+    name = "Бутанская горная стража"
+    regiments = {
+        jg_jaeger = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
+    }
+}
+division_template = {
+    name = "Дружина дзонга"
+    regiments = {
+        jg_volunteer = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
+    }
+}

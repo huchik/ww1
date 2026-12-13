@@ -1,83 +1,83 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Мексиканский федеральный полк"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
         infantry = { x = 0 y = 2 }
         infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_volunteer = { x = 1 y = 1 }
+        jg_volunteer = { x = 1 y = 2 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Мексиканские конные добровольцы"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_volunteer = { x = 0 y = 0 }
+        cavalry = { x = 1 y = 0 }
+        cavalry = { x = 1 y = 1 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Мексиканский федеральный полк № 1"
         location = 1965
-        division_template = "Пехотная дивизия"
+        division_template = "Мексиканский федеральный полк"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Мексиканские конные добровольцы № 1"
         location = 2008
-        division_template = "Пехотная дивизия"
+        division_template = "Мексиканские конные добровольцы"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Мексиканский федеральный полк № 2"
         location = 12755
-        division_template = "Пехотная дивизия"
+        division_template = "Мексиканский федеральный полк"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Мексиканский федеральный полк № 3"
         location = 7913
-        division_template = "Пехотная дивизия"
+        division_template = "Мексиканский федеральный полк"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Мексиканский федеральный полк № 4"
         location = 2011
-        division_template = "Пехотная дивизия"
+        division_template = "Мексиканский федеральный полк"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Мексиканские конные добровольцы № 2"
         location = 1965
-        division_template = "Пехотная дивизия"
+        division_template = "Мексиканские конные добровольцы"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Мексиканский федеральный полк № 5"
         location = 2008
-        division_template = "Пехотная дивизия"
+        division_template = "Мексиканский федеральный полк"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Мексиканские конные добровольцы № 3"
         location = 12755
-        division_template = "Пехотная дивизия"
+        division_template = "Мексиканские конные добровольцы"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

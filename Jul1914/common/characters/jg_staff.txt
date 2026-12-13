@@ -326,7 +326,7 @@ characters = {
             idea_token = jg_mussolini
             cost = 100
             traits = { fascist_demagogue }
-            available = { date > 1914.11.14 }
+            available = { NOT = { has_country_flag = jg_italian_premier } OR = { date > 1914.11.14 has_game_rule = { rule = jg_italy_date option = EARLY } } }
         }
     }
     jg_lenin = {

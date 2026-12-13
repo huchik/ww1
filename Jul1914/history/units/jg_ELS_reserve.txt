@@ -1,8 +1,8 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Сальвадорский батальон № 1"
         location = 12823
-        division_template = "Пехотная дивизия"
+        division_template = "Сальвадорский батальон"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

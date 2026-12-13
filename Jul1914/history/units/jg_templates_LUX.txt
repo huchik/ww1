@@ -1,0 +1,6 @@
+division_template = {
+    name = "Рота добровольцев Люксембурга"
+    regiments = {
+        jg_volunteer = { x = 0 y = 0 }
+    }
+}

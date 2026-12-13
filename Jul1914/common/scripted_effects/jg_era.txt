@@ -426,7 +426,7 @@ jg_polish_army = {
                 limit = { num_divisions < 1 }
                 10 = {
                     create_unit = {
-                        division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.25 start_equipment_factor = 0.85"
+                        division = "division_template = \"Польская пехотная дивизия\" start_experience_factor = 0.25 start_equipment_factor = 0.85"
                         count = 14
                         owner = POL
                     }

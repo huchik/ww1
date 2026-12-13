@@ -1,0 +1,21 @@
+division_template = {
+    name = "Черногорская горная бригада"
+    regiments = {
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        jg_volunteer = { x = 1 y = 2 }
+    }
+}
+division_template = {
+    name = "Племенное ополчение"
+    regiments = {
+        jg_landwehr = { x = 0 y = 0 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_volunteer = { x = 1 y = 1 }
+    }
+}

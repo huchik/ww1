@@ -1,28 +1,24 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Гондурасский отряд"
     regiments = {
-        infantry = { x = 0 y = 0 }
-        infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_jaeger = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
+        jg_volunteer = { x = 0 y = 2 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Ополчение Тегусигальпы"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_landwehr = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Гондурасский отряд № 1"
         location = 12865
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Гондурасский отряд"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

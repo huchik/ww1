@@ -1,83 +1,92 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Эфиопский провинциальный полк"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
         infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_jaeger = { x = 1 y = 0 }
+        jg_volunteer = { x = 1 y = 1 }
+        jg_volunteer = { x = 1 y = 2 }
+        jg_volunteer = { x = 2 y = 0 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Гвардия императора Менелика"
+    regiments = {
+        jg_guard = { x = 0 y = 0 }
+        jg_guard = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+    }
+}
+division_template = {
+    name = "Всадники Шоа"
     regiments = {
         cavalry = { x = 0 y = 0 }
         cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Эфиопский провинциальный полк № 1"
         location = 5010
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Эфиопский провинциальный полк"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Гвардия императора Менелика № 1"
         location = 8036
-        division_template = "Пехотная дивизия"
+        division_template = "Гвардия императора Менелика"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Эфиопский провинциальный полк № 2"
         location = 13239
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Эфиопский провинциальный полк"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Эфиопский провинциальный полк № 3"
         location = 10734
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Эфиопский провинциальный полк"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Эфиопский провинциальный полк № 4"
         location = 5010
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Эфиопский провинциальный полк"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Гвардия императора Менелика № 2"
         location = 8036
-        division_template = "Пехотная дивизия"
+        division_template = "Гвардия императора Менелика"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Эфиопский провинциальный полк № 5"
         location = 13239
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Эфиопский провинциальный полк"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Всадники Шоа № 1"
         location = 10734
-        division_template = "Пехотная дивизия"
+        division_template = "Всадники Шоа"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

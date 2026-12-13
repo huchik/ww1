@@ -1,56 +1,56 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Швейцарская милиция № 1"
         location = 9620
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Швейцарская милиция"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Альпийские стрелки № 1"
         location = 663
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Альпийские стрелки"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Швейцарская милиция № 2"
         location = 11623
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Швейцарская милиция"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Швейцарская милиция № 3"
         location = 11604
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Швейцарская милиция"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Швейцарская милиция № 4"
         location = 11590
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Швейцарская милиция"
+        start_experience_factor = 0.22
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Альпийские стрелки № 2"
         location = 9620
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Альпийские стрелки"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Ландштурм кантонов № 1"
         location = 663
-        division_template = "Пехотная дивизия"
+        division_template = "Ландштурм кантонов"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

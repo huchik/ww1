@@ -1,0 +1,18 @@
+division_template = {
+    name = "Боливийский полк"
+    regiments = {
+        infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+        jg_jaeger = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+    }
+}
+division_template = {
+    name = "Горцы Альтиплано"
+    regiments = {
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_jaeger = { x = 0 y = 2 }
+    }
+}

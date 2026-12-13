@@ -1,56 +1,56 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Бразильская бригада № 1"
         location = 10980
-        division_template = "Пехотная дивизия"
+        division_template = "Бразильская бригада"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Амазонские стрелки № 1"
         location = 10513
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Амазонские стрелки"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Бразильская бригада № 2"
         location = 10447
-        division_template = "Пехотная дивизия"
+        division_template = "Бразильская бригада"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Бразильская бригада № 3"
         location = 12996
-        division_template = "Пехотная дивизия"
+        division_template = "Бразильская бригада"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Бразильская бригада № 4"
         location = 5112
-        division_template = "Пехотная дивизия"
+        division_template = "Бразильская бригада"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Амазонские стрелки № 2"
         location = 12396
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Амазонские стрелки"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Конница Риу-Гранди № 1"
         location = 8190
-        division_template = "Пехотная дивизия"
+        division_template = "Конница Риу-Гранди"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

@@ -1,83 +1,93 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Нидерландская дивизия"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
         infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        infantry = { x = 0 y = 3 }
+        jg_landwehr = { x = 1 y = 0 }
+        jg_landwehr = { x = 1 y = 1 }
+        jg_fortress = { x = 1 y = 2 }
+        jg_fortress = { x = 1 y = 3 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Голландская водная линия"
+    regiments = {
+        jg_fortress = { x = 0 y = 0 }
+        jg_fortress = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_landwehr = { x = 0 y = 3 }
+    }
+}
+division_template = {
+    name = "Нидерландские гусары"
     regiments = {
         cavalry = { x = 0 y = 0 }
         cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Нидерландская дивизия № 1"
         location = 391
-        division_template = "Пехотная дивизия"
+        division_template = "Нидерландская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Голландская водная линия № 1"
         location = 9498
-        division_template = "Пехотная дивизия"
+        division_template = "Голландская водная линия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Нидерландская дивизия № 2"
         location = 3211
-        division_template = "Пехотная дивизия"
+        division_template = "Нидерландская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Нидерландская дивизия № 3"
         location = 3314
-        division_template = "Пехотная дивизия"
+        division_template = "Нидерландская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Нидерландская дивизия № 4"
         location = 68
-        division_template = "Пехотная дивизия"
+        division_template = "Нидерландская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Голландская водная линия № 2"
         location = 391
-        division_template = "Пехотная дивизия"
+        division_template = "Голландская водная линия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Нидерландская дивизия № 5"
         location = 9498
-        division_template = "Пехотная дивизия"
+        division_template = "Нидерландская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Нидерландские гусары № 1"
         location = 3211
-        division_template = "Пехотная дивизия"
+        division_template = "Нидерландские гусары"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

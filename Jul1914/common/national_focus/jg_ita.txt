@@ -51,7 +51,7 @@ focus_tree = {
         x = 2 y = 4
         cost = 7
         prerequisite = { focus = jg_ita_p0_2  }
-        available = { date > 1922.10.27 is_subject = no }
+        available = { jg_rome_ready = yes is_subject = no }
         cancel_if_invalid = yes
         ai_will_do = { factor = 4 }
         completion_reward = { jg_rome = yes add_ideas = jg_policy_order }

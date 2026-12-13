@@ -1,8 +1,8 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Маскатская стража № 1"
         location = 10760
-        division_template = "Пехотная дивизия"
+        division_template = "Маскатская стража"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

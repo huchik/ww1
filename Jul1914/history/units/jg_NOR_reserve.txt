@@ -1,25 +1,25 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Норвежская бригада № 1"
         location = 6115
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Норвежская бригада"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Северные лыжники № 1"
         location = 11151
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Северные лыжники"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Северные лыжники № 2"
         location = 11184
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Северные лыжники"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

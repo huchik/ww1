@@ -79,3 +79,11 @@ jg_october = {
         desc = jg_rule_october_MANUAL_desc
     }
 }
+
+jg_italy_date = {
+    group = JG_GROUP
+    name = jg_italy_rule
+    icon = GFX_decision_category_jg
+    default = { name = EARLY text = jg_italy_early desc = jg_italy_early_desc }
+    option = { name = HISTORIC text = jg_italy_historic desc = jg_italy_historic_desc }
+}

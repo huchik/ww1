@@ -1,36 +1,35 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Парагвайская бригада"
     regiments = {
         infantry = { x = 0 y = 0 }
-        infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_landwehr = { x = 0 y = 1 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_volunteer = { x = 1 y = 0 }
+        jg_volunteer = { x = 1 y = 1 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Стрелки Чако"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_jaeger = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
+        jg_volunteer = { x = 0 y = 2 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Парагвайская бригада № 1"
         location = 2152
-        division_template = "Пехотная дивизия"
+        division_template = "Парагвайская бригада"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Стрелки Чако № 1"
         location = 2194
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Стрелки Чако"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

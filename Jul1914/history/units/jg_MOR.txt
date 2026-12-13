@@ -1,35 +1,33 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Марокканские таборы"
     regiments = {
-        infantry = { x = 0 y = 0 }
-        infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_jaeger = { x = 0 y = 0 }
+        jg_jaeger = { x = 0 y = 1 }
+        jg_volunteer = { x = 0 y = 2 }
+        jg_volunteer = { x = 0 y = 3 }
+        cavalry = { x = 1 y = 0 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Конница султана"
     regiments = {
         cavalry = { x = 0 y = 0 }
         cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Марокканские таборы № 1"
         location = 7069
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Марокканские таборы"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Конница султана № 1"
         location = 10070
-        division_template = "Пехотная дивизия"
+        division_template = "Конница султана"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

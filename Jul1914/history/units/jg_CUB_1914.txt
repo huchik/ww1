@@ -1,35 +1,33 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Кубинская постоянная армия"
     regiments = {
         infantry = { x = 0 y = 0 }
         infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_landwehr = { x = 0 y = 2 }
+        jg_volunteer = { x = 1 y = 0 }
+        jg_volunteer = { x = 1 y = 1 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Сельская гвардия Кубы"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_volunteer = { x = 0 y = 0 }
+        cavalry = { x = 1 y = 0 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Кубинская постоянная армия № 1"
         location = 7622
-        division_template = "Пехотная дивизия"
+        division_template = "Кубинская постоянная армия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Сельская гвардия Кубы № 1"
         location = 7590
-        division_template = "Пехотная дивизия"
+        division_template = "Сельская гвардия Кубы"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0

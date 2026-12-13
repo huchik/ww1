@@ -1,28 +1,23 @@
 division_template = {
-    name = "Пехотная дивизия"
+    name = "Бутанская горная стража"
     regiments = {
-        infantry = { x = 0 y = 0 }
-        infantry = { x = 0 y = 1 }
-        infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-        infantry = { x = 1 y = 1 }
-        infantry = { x = 1 y = 2 }
+        jg_jaeger = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
     }
 }
 division_template = {
-    name = "Конная бригада"
+    name = "Дружина дзонга"
     regiments = {
-        cavalry = { x = 0 y = 0 }
-        cavalry = { x = 0 y = 1 }
-        cavalry = { x = 0 y = 2 }
+        jg_volunteer = { x = 0 y = 0 }
+        jg_volunteer = { x = 0 y = 1 }
     }
 }
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Бутанская горная стража № 1"
         location = 8010
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Бутанская горная стража"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

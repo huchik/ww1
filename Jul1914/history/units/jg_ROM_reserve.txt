@@ -1,80 +1,80 @@
 units = {
     division = {
-        name = "1-я пехотная дивизия"
+        name = "Румынская дивизия № 1"
         location = 9617
-        division_template = "Пехотная дивизия"
+        division_template = "Румынская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "2-я пехотная дивизия"
+        name = "Вынэторь № 1"
         location = 9716
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Вынэторь"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "3-я пехотная дивизия"
+        name = "Румынская дивизия № 2"
         location = 6652
-        division_template = "Пехотная дивизия"
+        division_template = "Румынская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "4-я пехотная дивизия"
+        name = "Румынская дивизия № 3"
         location = 3663
-        division_template = "Пехотная дивизия"
+        division_template = "Румынская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "5-я пехотная дивизия"
+        name = "Румынская дивизия № 4"
         location = 6706
-        division_template = "Пехотная дивизия"
+        division_template = "Румынская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "6-я пехотная дивизия"
+        name = "Вынэторь № 2"
         location = 11657
-        division_template = "Пехотная дивизия"
-        start_experience_factor = 0.30
+        division_template = "Вынэторь"
+        start_experience_factor = 0.33
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "7-я пехотная дивизия"
+        name = "Румынская дивизия № 5"
         location = 11636
-        division_template = "Пехотная дивизия"
+        division_template = "Румынская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "8-я пехотная дивизия"
+        name = "Румынская дивизия № 6"
         location = 11689
-        division_template = "Пехотная дивизия"
+        division_template = "Румынская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "1-я конная бригада"
+        name = "Румынская дивизия № 7"
         location = 11605
-        division_template = "Конная бригада"
+        division_template = "Румынская дивизия"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
     division = {
-        name = "9-я пехотная дивизия"
+        name = "Рошиоры № 1"
         location = 11619
-        division_template = "Пехотная дивизия"
+        division_template = "Рошиоры"
         start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
