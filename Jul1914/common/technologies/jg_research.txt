@@ -1,0 +1,1532 @@
+technologies = {
+    jg_aux_tank_nsb = { start_year = 1916 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } enable_equipments = { light_tank_chassis_0 } enable_subunits = { light_armor } enable_equipment_modules = { tank_small_cannon tank_light_one_man_tank_turret tank_gasoline_engine tank_bogie_suspension tank_riveted_armor } }
+    jg_aux_tank_old = { start_year = 1916 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } enable_equipments = { light_tank_equipment_1 } enable_subunits = { light_armor } }
+    jg_aux_pilot_bba = { start_year = 1916 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } enable_equipments = { small_plane_airframe_0 } enable_equipment_modules = { engine_1_1x light_mg_2x } }
+    jg_aux_pilot_old = { start_year = 1916 research_cost = 1 allow = { always = no } ai_will_do = { factor = 0 } enable_equipments = { fighter_equipment_0 } }
+    infantry_weapons = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        army_org_factor = 0.008
+        folder = { name = infantry_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_drill1 research_cost_coeff = 1 }
+        enable_equipments = { infantry_equipment_0 } enable_subunits = { infantry }
+    }
+    jg_res_drill1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        training_time_army_factor = -0.02
+        folder = { name = infantry_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_drill2 research_cost_coeff = 1 }
+    }
+    jg_res_drill2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        experience_gain_army_factor = 0.04
+        folder = { name = infantry_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_drill3 research_cost_coeff = 1 }
+        enable_equipments = { infantry_equipment_1 }
+    }
+    jg_res_drill3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        army_org_factor = 0.008
+        folder = { name = infantry_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_drill4 research_cost_coeff = 1 }
+    }
+    jg_res_drill4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        training_time_army_factor = -0.02
+        folder = { name = infantry_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_drill5 research_cost_coeff = 1 }
+    }
+    jg_res_drill5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        experience_gain_army_factor = 0.04
+        folder = { name = infantry_folder position = { x = 0 y = 10 } }
+        enable_equipments = { infantry_equipment_2 }
+    }
+    jg_res_foot0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        attrition = -0.012
+        folder = { name = infantry_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_foot1 research_cost_coeff = 1 }
+    }
+    jg_res_foot1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        army_morale_factor = 0.012
+        folder = { name = infantry_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_foot2 research_cost_coeff = 1 }
+    }
+    jg_res_foot2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        supply_consumption_factor = -0.012
+        folder = { name = infantry_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_foot3 research_cost_coeff = 1 }
+    }
+    jg_res_foot3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        attrition = -0.012
+        folder = { name = infantry_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_foot4 research_cost_coeff = 1 }
+    }
+    jg_res_foot4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        army_morale_factor = 0.012
+        folder = { name = infantry_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_foot5 research_cost_coeff = 1 }
+    }
+    jg_res_foot5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        supply_consumption_factor = -0.012
+        folder = { name = infantry_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_scout0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        recon_factor = 0.04
+        folder = { name = infantry_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_scout1 research_cost_coeff = 1 }
+        enable_subunits = { mountaineers }
+    }
+    jg_res_scout1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        army_speed_factor = 0.01
+        folder = { name = infantry_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_scout2 research_cost_coeff = 1 }
+        enable_subunits = { recon }
+    }
+    jg_res_scout2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        planning_speed = 0.025
+        folder = { name = infantry_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_scout3 research_cost_coeff = 1 }
+    }
+    jg_res_scout3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        recon_factor = 0.04
+        folder = { name = infantry_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_scout4 research_cost_coeff = 1 }
+    }
+    jg_res_scout4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        army_speed_factor = 0.01
+        folder = { name = infantry_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_scout5 research_cost_coeff = 1 }
+    }
+    jg_res_scout5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { infantry_weapons }
+        ai_will_do = { factor = 3 }
+        planning_speed = 0.025
+        folder = { name = infantry_folder position = { x = 0 y = 10 } }
+    }
+    basic_train = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        supply_consumption_factor = -0.012
+        folder = { name = support_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_train1 research_cost_coeff = 1 }
+        enable_equipments = { train_equipment_1 }
+    }
+    jg_res_train1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        production_speed_infrastructure_factor = 0.04
+        folder = { name = support_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_train2 research_cost_coeff = 1 }
+    }
+    jg_res_train2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        supply_factor = 0.02
+        folder = { name = support_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_train3 research_cost_coeff = 1 }
+    }
+    jg_res_train3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        supply_consumption_factor = -0.012
+        folder = { name = support_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_train4 research_cost_coeff = 1 }
+        enable_subunits = { logistics_company }
+    }
+    jg_res_train4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        production_speed_infrastructure_factor = 0.04
+        folder = { name = support_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_train5 research_cost_coeff = 1 }
+    }
+    jg_res_train5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        supply_factor = 0.02
+        folder = { name = support_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_care0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        attrition = -0.018
+        folder = { name = support_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_care1 research_cost_coeff = 1 }
+    }
+    jg_res_care1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        army_morale_factor = 0.015
+        folder = { name = support_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_care2 research_cost_coeff = 1 }
+    }
+    jg_res_care2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        army_strength_factor = 0.01
+        folder = { name = support_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_care3 research_cost_coeff = 1 }
+        enable_subunits = { field_hospital }
+    }
+    jg_res_care3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        attrition = -0.018
+        folder = { name = support_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_care4 research_cost_coeff = 1 }
+    }
+    jg_res_care4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        army_morale_factor = 0.015
+        folder = { name = support_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_care5 research_cost_coeff = 1 }
+    }
+    jg_res_care5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        army_strength_factor = 0.01
+        folder = { name = support_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_engineer0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        dig_in_speed_factor = 0.03
+        folder = { name = support_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_engineer1 research_cost_coeff = 1 }
+        enable_equipments = { support_equipment_1 }
+    }
+    jg_res_engineer1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        army_speed_factor = 0.01
+        folder = { name = support_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_engineer2 research_cost_coeff = 1 }
+        enable_subunits = { engineer }
+    }
+    jg_res_engineer2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        production_speed_infrastructure_factor = 0.04
+        folder = { name = support_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_engineer3 research_cost_coeff = 1 }
+    }
+    jg_res_engineer3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        dig_in_speed_factor = 0.03
+        folder = { name = support_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_engineer4 research_cost_coeff = 1 }
+    }
+    jg_res_engineer4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        army_speed_factor = 0.01
+        folder = { name = support_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_engineer5 research_cost_coeff = 1 }
+    }
+    jg_res_engineer5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { support_tech }
+        ai_will_do = { factor = 3 }
+        production_speed_infrastructure_factor = 0.04
+        folder = { name = support_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_motor0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        army_fuel_consumption_factor = -0.02
+        folder = { name = armour_folder position = { x = 0 y = 0 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_motor1 research_cost_coeff = 1 }
+    }
+    jg_res_motor1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        army_speed_factor = 0.013
+        folder = { name = armour_folder position = { x = 0 y = 2 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_motor2 research_cost_coeff = 1 }
+        enable_equipments = { motorized_equipment_1 }
+    }
+    jg_res_motor2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        supply_consumption_factor = -0.01
+        folder = { name = armour_folder position = { x = 0 y = 4 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_motor3 research_cost_coeff = 1 }
+    }
+    jg_res_motor3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        army_fuel_consumption_factor = -0.02
+        folder = { name = armour_folder position = { x = 0 y = 6 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_motor4 research_cost_coeff = 1 }
+    }
+    jg_res_motor4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        army_speed_factor = 0.013
+        folder = { name = armour_folder position = { x = 0 y = 8 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_motor5 research_cost_coeff = 1 }
+        enable_subunits = { motorized }
+    }
+    jg_res_motor5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        supply_consumption_factor = -0.01
+        folder = { name = armour_folder position = { x = 0 y = 10 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_track0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        experience_gain_army_factor = 0.025
+        folder = { name = armour_folder position = { x = 0 y = 0 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_track1 research_cost_coeff = 1 }
+    }
+    jg_res_track1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        army_attack_factor = 0.009
+        folder = { name = armour_folder position = { x = 0 y = 2 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_track2 research_cost_coeff = 1 }
+    }
+    jg_res_track2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        army_org_factor = 0.008
+        folder = { name = armour_folder position = { x = 0 y = 4 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_track3 research_cost_coeff = 1 }
+    }
+    jg_res_track3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        experience_gain_army_factor = 0.025
+        folder = { name = armour_folder position = { x = 0 y = 6 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_track4 research_cost_coeff = 1 }
+        on_research_complete = { if = { limit = { has_dlc = "No Step Back" } set_technology = { jg_aux_tank_nsb = 1 } } else = { set_technology = { jg_aux_tank_old = 1 } } }
+    }
+    jg_res_track4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        army_attack_factor = 0.009
+        folder = { name = armour_folder position = { x = 0 y = 8 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_track5 research_cost_coeff = 1 }
+    }
+    jg_res_track5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        army_org_factor = 0.008
+        folder = { name = armour_folder position = { x = 0 y = 10 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_shop0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        attrition = -0.01
+        folder = { name = armour_folder position = { x = 0 y = 0 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_shop1 research_cost_coeff = 1 }
+    }
+    jg_res_shop1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        industrial_capacity_factory = 0.012
+        folder = { name = armour_folder position = { x = 0 y = 2 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_shop2 research_cost_coeff = 1 }
+    }
+    jg_res_shop2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        production_factory_efficiency_gain_factor = 0.025
+        folder = { name = armour_folder position = { x = 0 y = 4 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_shop3 research_cost_coeff = 1 }
+    }
+    jg_res_shop3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        attrition = -0.01
+        folder = { name = armour_folder position = { x = 0 y = 6 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_shop4 research_cost_coeff = 1 }
+        enable_subunits = { maintenance_company }
+    }
+    jg_res_shop4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        industrial_capacity_factory = 0.012
+        folder = { name = armour_folder position = { x = 0 y = 8 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_shop5 research_cost_coeff = 1 }
+    }
+    jg_res_shop5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { armor }
+        ai_will_do = { factor = 1 }
+        production_factory_efficiency_gain_factor = 0.025
+        folder = { name = armour_folder position = { x = 0 y = 10 } }
+        folder = { name = nsb_armour_folder position = { x = 0 y = 10 } }
+    }
+    gw_artillery = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        army_attack_factor = 0.012
+        folder = { name = artillery_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_field1 research_cost_coeff = 1 }
+        enable_equipments = { artillery_equipment_1 } enable_subunits = { field_guns }
+    }
+    jg_res_field1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        max_planning = 0.01
+        folder = { name = artillery_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_field2 research_cost_coeff = 1 }
+    }
+    jg_res_field2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        experience_gain_army_factor = 0.025
+        folder = { name = artillery_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_field3 research_cost_coeff = 1 }
+    }
+    jg_res_field3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        army_attack_factor = 0.012
+        folder = { name = artillery_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_field4 research_cost_coeff = 1 }
+    }
+    jg_res_field4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        max_planning = 0.01
+        folder = { name = artillery_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_field5 research_cost_coeff = 1 }
+    }
+    jg_res_field5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        experience_gain_army_factor = 0.025
+        folder = { name = artillery_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_fort0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        dig_in_speed_factor = 0.045
+        folder = { name = artillery_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_fort1 research_cost_coeff = 1 }
+    }
+    jg_res_fort1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        max_dig_in = 1
+        folder = { name = artillery_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_fort2 research_cost_coeff = 1 }
+    }
+    jg_res_fort2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        army_defence_factor = 0.012
+        folder = { name = artillery_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_fort3 research_cost_coeff = 1 }
+    }
+    jg_res_fort3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        dig_in_speed_factor = 0.045
+        folder = { name = artillery_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_fort4 research_cost_coeff = 1 }
+    }
+    jg_res_fort4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        max_dig_in = 1
+        folder = { name = artillery_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_fort5 research_cost_coeff = 1 }
+    }
+    jg_res_fort5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        army_defence_factor = 0.012
+        folder = { name = artillery_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_survey0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        planning_speed = 0.03
+        folder = { name = artillery_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_survey1 research_cost_coeff = 1 }
+    }
+    jg_res_survey1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        max_planning = 0.01
+        folder = { name = artillery_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_survey2 research_cost_coeff = 1 }
+    }
+    jg_res_survey2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        recon_factor = 0.025
+        folder = { name = artillery_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_survey3 research_cost_coeff = 1 }
+    }
+    jg_res_survey3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        planning_speed = 0.03
+        folder = { name = artillery_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_survey4 research_cost_coeff = 1 }
+    }
+    jg_res_survey4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        max_planning = 0.01
+        folder = { name = artillery_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_survey5 research_cost_coeff = 1 }
+    }
+    jg_res_survey5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { artillery }
+        ai_will_do = { factor = 1 }
+        recon_factor = 0.025
+        folder = { name = artillery_folder position = { x = 0 y = 10 } }
+    }
+    early_ship_hull_light = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        convoy_escort_efficiency = 0.025
+        folder = { name = mtgnavalfolder position = { x = 0 y = 0 } }
+        folder = { name = naval_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_light1 research_cost_coeff = 1 }
+        enable_equipments = { ship_hull_light_1 } enable_equipment_modules = { light_ship_engine_1 }
+    }
+    jg_res_light1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_speed_factor = 0.01
+        folder = { name = mtgnavalfolder position = { x = 0 y = 2 } }
+        folder = { name = naval_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_light2 research_cost_coeff = 1 }
+    }
+    jg_res_light2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_detection = 0.015
+        folder = { name = mtgnavalfolder position = { x = 0 y = 4 } }
+        folder = { name = naval_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_light3 research_cost_coeff = 1 }
+    }
+    jg_res_light3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        convoy_escort_efficiency = 0.025
+        folder = { name = mtgnavalfolder position = { x = 0 y = 6 } }
+        folder = { name = naval_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_light4 research_cost_coeff = 1 }
+    }
+    jg_res_light4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_speed_factor = 0.01
+        folder = { name = mtgnavalfolder position = { x = 0 y = 8 } }
+        folder = { name = naval_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_light5 research_cost_coeff = 1 }
+    }
+    jg_res_light5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_detection = 0.015
+        folder = { name = mtgnavalfolder position = { x = 0 y = 10 } }
+        folder = { name = naval_folder position = { x = 0 y = 10 } }
+    }
+    early_ship_hull_heavy = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        navy_org_factor = 0.018
+        folder = { name = mtgnavalfolder position = { x = 0 y = 0 } }
+        folder = { name = naval_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_heavy1 research_cost_coeff = 1 }
+        enable_equipments = { ship_hull_heavy_1 } enable_equipment_modules = { heavy_ship_engine_1 ship_armor_bb_1 }
+    }
+    jg_res_heavy1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        experience_gain_navy_factor = 0.04
+        folder = { name = mtgnavalfolder position = { x = 0 y = 2 } }
+        folder = { name = naval_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_heavy2 research_cost_coeff = 1 }
+    }
+    jg_res_heavy2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_coordination = 0.025
+        folder = { name = mtgnavalfolder position = { x = 0 y = 4 } }
+        folder = { name = naval_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_heavy3 research_cost_coeff = 1 }
+    }
+    jg_res_heavy3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        navy_org_factor = 0.018
+        folder = { name = mtgnavalfolder position = { x = 0 y = 6 } }
+        folder = { name = naval_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_heavy4 research_cost_coeff = 1 }
+    }
+    jg_res_heavy4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        experience_gain_navy_factor = 0.04
+        folder = { name = mtgnavalfolder position = { x = 0 y = 8 } }
+        folder = { name = naval_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_heavy5 research_cost_coeff = 1 }
+    }
+    jg_res_heavy5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_coordination = 0.025
+        folder = { name = mtgnavalfolder position = { x = 0 y = 10 } }
+        folder = { name = naval_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_dock0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        industrial_capacity_dockyard = 0.03
+        folder = { name = mtgnavalfolder position = { x = 0 y = 0 } }
+        folder = { name = naval_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_dock1 research_cost_coeff = 1 }
+    }
+    jg_res_dock1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        production_speed_dockyard_factor = 0.045
+        folder = { name = mtgnavalfolder position = { x = 0 y = 2 } }
+        folder = { name = naval_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_dock2 research_cost_coeff = 1 }
+        enable_equipments = { ship_hull_cruiser_1 } enable_equipment_modules = { cruiser_ship_engine_1 ship_medium_battery_1 ship_armor_cruiser_1 }
+    }
+    jg_res_dock2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_morale_factor = 0.025
+        folder = { name = mtgnavalfolder position = { x = 0 y = 4 } }
+        folder = { name = naval_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_dock3 research_cost_coeff = 1 }
+    }
+    jg_res_dock3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        industrial_capacity_dockyard = 0.03
+        folder = { name = mtgnavalfolder position = { x = 0 y = 6 } }
+        folder = { name = naval_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_dock4 research_cost_coeff = 1 }
+    }
+    jg_res_dock4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        production_speed_dockyard_factor = 0.045
+        folder = { name = mtgnavalfolder position = { x = 0 y = 8 } }
+        folder = { name = naval_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_dock5 research_cost_coeff = 1 }
+    }
+    jg_res_dock5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_morale_factor = 0.025
+        folder = { name = mtgnavalfolder position = { x = 0 y = 10 } }
+        folder = { name = naval_folder position = { x = 0 y = 10 } }
+    }
+    basic_battery = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_detection = 0.015
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 0 } }
+        folder = { name = naval_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_watch1 research_cost_coeff = 1 }
+        enable_equipment_modules = { ship_heavy_battery_1 ship_light_battery_1 }
+    }
+    jg_res_watch1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_hit_chance = 0.01
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 2 } }
+        folder = { name = naval_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_watch2 research_cost_coeff = 1 }
+    }
+    jg_res_watch2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_coordination = 0.02
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 4 } }
+        folder = { name = naval_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_watch3 research_cost_coeff = 1 }
+    }
+    jg_res_watch3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_detection = 0.015
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 6 } }
+        folder = { name = naval_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_watch4 research_cost_coeff = 1 }
+    }
+    jg_res_watch4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_hit_chance = 0.01
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 8 } }
+        folder = { name = naval_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_watch5 research_cost_coeff = 1 }
+    }
+    jg_res_watch5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_coordination = 0.02
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 10 } }
+        folder = { name = naval_folder position = { x = 0 y = 10 } }
+    }
+    basic_torpedo = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        experience_gain_navy_factor = 0.025
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 0 } }
+        folder = { name = naval_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_signal1 research_cost_coeff = 1 }
+        enable_equipment_modules = { ship_torpedo_1 }
+    }
+    jg_res_signal1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_morale_factor = 0.02
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 2 } }
+        folder = { name = naval_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_signal2 research_cost_coeff = 1 }
+    }
+    jg_res_signal2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        navy_org_factor = 0.01
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 4 } }
+        folder = { name = naval_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_signal3 research_cost_coeff = 1 }
+    }
+    jg_res_signal3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        experience_gain_navy_factor = 0.025
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 6 } }
+        folder = { name = naval_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_signal4 research_cost_coeff = 1 }
+    }
+    jg_res_signal4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        naval_morale_factor = 0.02
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 8 } }
+        folder = { name = naval_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_signal5 research_cost_coeff = 1 }
+    }
+    jg_res_signal5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        navy_org_factor = 0.01
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 10 } }
+        folder = { name = naval_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_merchant0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        navy_fuel_consumption_factor = -0.025
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 0 } }
+        folder = { name = naval_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_merchant1 research_cost_coeff = 1 }
+    }
+    jg_res_merchant1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        convoy_escort_efficiency = 0.025
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 2 } }
+        folder = { name = naval_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_merchant2 research_cost_coeff = 1 }
+    }
+    jg_res_merchant2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        industrial_capacity_dockyard = 0.02
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 4 } }
+        folder = { name = naval_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_merchant3 research_cost_coeff = 1 }
+        naval_invasion_capacity = 10
+    }
+    jg_res_merchant3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        navy_fuel_consumption_factor = -0.025
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 6 } }
+        folder = { name = naval_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_merchant4 research_cost_coeff = 1 }
+    }
+    jg_res_merchant4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        convoy_escort_efficiency = 0.025
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 8 } }
+        folder = { name = naval_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_merchant5 research_cost_coeff = 1 }
+    }
+    jg_res_merchant5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { naval_equipment }
+        ai_will_do = { factor = 1 }
+        industrial_capacity_dockyard = 0.02
+        folder = { name = mtgnavalsupportfolder position = { x = 0 y = 10 } }
+        folder = { name = naval_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_pilots0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_accidents_factor = -0.04
+        folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_pilots1 research_cost_coeff = 1 }
+    }
+    jg_res_pilots1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_training_xp_gain_factor = 0.04
+        folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_pilots2 research_cost_coeff = 1 }
+    }
+    jg_res_pilots2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_mission_efficiency = 0.02
+        folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_pilots3 research_cost_coeff = 1 }
+    }
+    jg_res_pilots3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_accidents_factor = -0.04
+        folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_pilots4 research_cost_coeff = 1 }
+        on_research_complete = { if = { limit = { has_dlc = "By Blood Alone" } set_technology = { jg_aux_pilot_bba = 1 } } else = { set_technology = { jg_aux_pilot_old = 1 } } }
+    }
+    jg_res_pilots4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_training_xp_gain_factor = 0.04
+        folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_pilots5 research_cost_coeff = 1 }
+    }
+    jg_res_pilots5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_mission_efficiency = 0.02
+        folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_balloon0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_range_factor = 0.02
+        folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_balloon1 research_cost_coeff = 1 }
+    }
+    jg_res_balloon1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_fuel_consumption_factor = -0.025
+        folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_balloon2 research_cost_coeff = 1 }
+    }
+    jg_res_balloon2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        experience_gain_air_factor = 0.04
+        folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_balloon3 research_cost_coeff = 1 }
+    }
+    jg_res_balloon3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_range_factor = 0.02
+        folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_balloon4 research_cost_coeff = 1 }
+    }
+    jg_res_balloon4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_fuel_consumption_factor = -0.025
+        folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_balloon5 research_cost_coeff = 1 }
+    }
+    jg_res_balloon5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        experience_gain_air_factor = 0.04
+        folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_camera0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        recon_factor = 0.025
+        folder = { name = air_techs_folder position = { x = 0 y = 0 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_camera1 research_cost_coeff = 1 }
+    }
+    jg_res_camera1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_mission_efficiency = 0.015
+        folder = { name = air_techs_folder position = { x = 0 y = 2 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_camera2 research_cost_coeff = 1 }
+    }
+    jg_res_camera2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_night_penalty = -0.02
+        folder = { name = air_techs_folder position = { x = 0 y = 4 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_camera3 research_cost_coeff = 1 }
+    }
+    jg_res_camera3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        recon_factor = 0.025
+        folder = { name = air_techs_folder position = { x = 0 y = 6 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_camera4 research_cost_coeff = 1 }
+    }
+    jg_res_camera4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_mission_efficiency = 0.015
+        folder = { name = air_techs_folder position = { x = 0 y = 8 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_camera5 research_cost_coeff = 1 }
+    }
+    jg_res_camera5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { air_equipment }
+        ai_will_do = { factor = 1 }
+        air_night_penalty = -0.02
+        folder = { name = air_techs_folder position = { x = 0 y = 10 } }
+        folder = { name = bba_air_techs_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_phone0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        land_reinforce_rate = 0.002
+        folder = { name = electronics_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_phone1 research_cost_coeff = 1 }
+    }
+    jg_res_phone1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        planning_speed = 0.025
+        folder = { name = electronics_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_phone2 research_cost_coeff = 1 }
+    }
+    jg_res_phone2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        max_planning = 0.008
+        folder = { name = electronics_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_phone3 research_cost_coeff = 1 }
+    }
+    jg_res_phone3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        land_reinforce_rate = 0.002
+        folder = { name = electronics_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_phone4 research_cost_coeff = 1 }
+        enable_subunits = { signal_company }
+    }
+    jg_res_phone4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        planning_speed = 0.025
+        folder = { name = electronics_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_phone5 research_cost_coeff = 1 }
+    }
+    jg_res_phone5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        max_planning = 0.008
+        folder = { name = electronics_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_math0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        research_speed_factor = 0.012
+        folder = { name = electronics_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_math1 research_cost_coeff = 1 }
+    }
+    jg_res_math1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        production_factory_efficiency_gain_factor = 0.02
+        folder = { name = electronics_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_math2 research_cost_coeff = 1 }
+    }
+    jg_res_math2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        research_speed_factor = 0.014
+        folder = { name = electronics_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_math3 research_cost_coeff = 1 }
+    }
+    jg_res_math3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        research_speed_factor = 0.012
+        folder = { name = electronics_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_math4 research_cost_coeff = 1 }
+    }
+    jg_res_math4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        production_factory_efficiency_gain_factor = 0.02
+        folder = { name = electronics_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_math5 research_cost_coeff = 1 }
+    }
+    jg_res_math5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        research_speed_factor = 0.014
+        folder = { name = electronics_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_science0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        research_speed_factor = 0.012
+        folder = { name = electronics_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_science1 research_cost_coeff = 1 }
+    }
+    jg_res_science1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        industrial_capacity_factory = 0.01
+        folder = { name = electronics_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_science2 research_cost_coeff = 1 }
+    }
+    jg_res_science2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        research_speed_factor = 0.012
+        folder = { name = electronics_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_science3 research_cost_coeff = 1 }
+    }
+    jg_res_science3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        research_speed_factor = 0.012
+        folder = { name = electronics_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_science4 research_cost_coeff = 1 }
+    }
+    jg_res_science4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        industrial_capacity_factory = 0.01
+        folder = { name = electronics_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_science5 research_cost_coeff = 1 }
+    }
+    jg_res_science5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { electronics }
+        ai_will_do = { factor = 1 }
+        research_speed_factor = 0.012
+        folder = { name = electronics_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_plant0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_factory_max_efficiency_factor = 0.04
+        folder = { name = industry_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_plant1 research_cost_coeff = 1 }
+    }
+    jg_res_plant1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_factory_efficiency_gain_factor = 0.05
+        folder = { name = industry_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_plant2 research_cost_coeff = 1 }
+    }
+    jg_res_plant2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        industrial_capacity_factory = 0.03
+        folder = { name = industry_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_plant3 research_cost_coeff = 1 }
+    }
+    jg_res_plant3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_factory_max_efficiency_factor = 0.04
+        folder = { name = industry_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_plant4 research_cost_coeff = 1 }
+    }
+    jg_res_plant4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_factory_efficiency_gain_factor = 0.05
+        folder = { name = industry_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_plant5 research_cost_coeff = 1 }
+    }
+    jg_res_plant5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        industrial_capacity_factory = 0.03
+        folder = { name = industry_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_build0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_speed_buildings_factor = 0.035
+        folder = { name = industry_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_build1 research_cost_coeff = 1 }
+    }
+    jg_res_build1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_speed_infrastructure_factor = 0.06
+        folder = { name = industry_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_build2 research_cost_coeff = 1 }
+    }
+    jg_res_build2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_speed_buildings_factor = 0.04
+        folder = { name = industry_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_build3 research_cost_coeff = 1 }
+    }
+    jg_res_build3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_speed_buildings_factor = 0.035
+        folder = { name = industry_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_build4 research_cost_coeff = 1 }
+    }
+    jg_res_build4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_speed_infrastructure_factor = 0.06
+        folder = { name = industry_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_build5 research_cost_coeff = 1 }
+    }
+    jg_res_build5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_speed_buildings_factor = 0.04
+        folder = { name = industry_folder position = { x = 0 y = 10 } }
+    }
+    jg_res_mine0 = {
+        start_year = 1910
+        research_cost = 0.65
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        local_resources_factor = 0.045
+        folder = { name = industry_folder position = { x = 0 y = 0 } }
+        path = { leads_to_tech = jg_res_mine1 research_cost_coeff = 1 }
+    }
+    jg_res_mine1 = {
+        start_year = 1912
+        research_cost = 0.78
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_speed_buildings_factor = 0.02
+        folder = { name = industry_folder position = { x = 0 y = 2 } }
+        path = { leads_to_tech = jg_res_mine2 research_cost_coeff = 1 }
+    }
+    jg_res_mine2 = {
+        start_year = 1914
+        research_cost = 0.9
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        local_resources_factor = 0.04
+        folder = { name = industry_folder position = { x = 0 y = 4 } }
+        path = { leads_to_tech = jg_res_mine3 research_cost_coeff = 1 }
+    }
+    jg_res_mine3 = {
+        start_year = 1916
+        research_cost = 1.05
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        local_resources_factor = 0.045
+        folder = { name = industry_folder position = { x = 0 y = 6 } }
+        path = { leads_to_tech = jg_res_mine4 research_cost_coeff = 1 }
+    }
+    jg_res_mine4 = {
+        start_year = 1918
+        research_cost = 1.2
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        production_speed_buildings_factor = 0.02
+        folder = { name = industry_folder position = { x = 0 y = 8 } }
+        path = { leads_to_tech = jg_res_mine5 research_cost_coeff = 1 }
+    }
+    jg_res_mine5 = {
+        start_year = 1922
+        research_cost = 1.32
+        categories = { industry }
+        ai_will_do = { factor = 3 }
+        local_resources_factor = 0.04
+        folder = { name = industry_folder position = { x = 0 y = 10 } }
+    }
+}

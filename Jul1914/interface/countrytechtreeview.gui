@@ -1,0 +1,640 @@
+guiTypes = {
+containerWindowType = {
+    name = "techtree_infantry_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_infantry_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_support_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_support_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_armour_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_armour_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_nsb_armour_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_nsb_armour_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_artillery_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_artillery_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_mtgnavalfolder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_mtgnavalfolder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_naval_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_naval_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_mtgnavalsupportfolder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_mtgnavalsupportfolder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_air_techs_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_air_techs_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_bba_air_techs_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_bba_air_techs_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_electronics_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_electronics_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "techtree_industry_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_industry_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+containerWindowType = {
+    name = "countrytechtreeview" position = { x = 0 y = 78 } size = { width = 100%% height = 100%% }
+    background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+    containerWindowType = {
+        name = "infantry_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_drill" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_drill" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "infantry_weapons_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_foot" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_foot" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_foot0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_scout" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_scout" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_scout0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "support_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_train" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_train" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "basic_train_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_care" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_care" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_care0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_engineer" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_engineer" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_engineer0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "armour_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_motor" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_motor" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_motor0_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_track" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_track" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_track0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_shop" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_shop" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_shop0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "nsb_armour_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_motor" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_motor" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_motor0_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_track" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_track" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_track0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_shop" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_shop" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_shop0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "artillery_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_field" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_field" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "gw_artillery_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_fort" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_fort" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_fort0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_survey" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_survey" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_survey0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "mtgnavalfolder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_light" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_light" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "early_ship_hull_light_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_heavy" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_heavy" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "early_ship_hull_heavy_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_dock" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_dock" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_dock0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "naval_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        iconType = { name = "jg_wall_1" position = { x = 988 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_1" position = { x = 1056 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_light" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_light" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "early_ship_hull_light_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_heavy" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_heavy" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "early_ship_hull_heavy_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_dock" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_dock" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_dock0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_watch" position = { x = 1146 y = 100 } font = "hoi_18mbs" text = "jg_sec_watch" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "basic_battery_tree" position = { x = 1222 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_signal" position = { x = 1409 y = 100 } font = "hoi_18mbs" text = "jg_sec_signal" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "basic_torpedo_tree" position = { x = 1485 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_merchant" position = { x = 1672 y = 100 } font = "hoi_18mbs" text = "jg_sec_merchant" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_merchant0_tree" position = { x = 1748 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 1975 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "mtgnavalsupportfolder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_watch" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_watch" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "basic_battery_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_signal" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_signal" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "basic_torpedo_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_merchant" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_merchant" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_merchant0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "air_techs_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_pilots" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_pilots" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_pilots0_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_balloon" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_balloon" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_balloon0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_camera" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_camera" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_camera0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "bba_air_techs_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_pilots" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_pilots" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_pilots0_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_balloon" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_balloon" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_balloon0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_camera" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_camera" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_camera0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "electronics_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_phone" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_phone" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_phone0_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_math" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_math" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_math0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_science" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_science" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_science0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "industry_folder" position = { x = 0 y = 52 } size = { width = 100%% height = 100%% } margin = { top = 10 left = 10 bottom = 25 right = 25 } drag_scroll = { left middle } horizontalScrollbar = "bottom_horizontal_slider" verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        iconType = { name = "jg_wall_0" position = { x = 0 y = 0 } spriteType = "GFX_jg_science_wall" alwaystransparent = yes }
+        instantTextBoxType = { name = "jg_year_0" position = { x = 68 y = 100 } font = "hoi_16mbs" text = "jg_ui_year" maxWidth = 78 maxHeight = 30 format = center }
+        instantTextBoxType = { name = "jg_year_1910" position = { x = 68 y = 172 } font = "hoi_18mbs" text = "jg_ui_1910" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1912" position = { x = 68 y = 312 } font = "hoi_18mbs" text = "jg_ui_1912" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1914" position = { x = 68 y = 452 } font = "hoi_18mbs" text = "jg_ui_1914" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1916" position = { x = 68 y = 592 } font = "hoi_18mbs" text = "jg_ui_1916" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1918" position = { x = 68 y = 732 } font = "hoi_18mbs" text = "jg_ui_1918" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_year_1922" position = { x = 68 y = 872 } font = "hoi_18mbs" text = "jg_ui_1922" maxWidth = 78 maxHeight = 29 format = center }
+        instantTextBoxType = { name = "jg_sec_plant" position = { x = 158 y = 100 } font = "hoi_18mbs" text = "jg_sec_plant" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_plant0_tree" position = { x = 234 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_build" position = { x = 421 y = 100 } font = "hoi_18mbs" text = "jg_sec_build" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_build0_tree" position = { x = 497 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        instantTextBoxType = { name = "jg_sec_mine" position = { x = 684 y = 100 } font = "hoi_18mbs" text = "jg_sec_mine" maxWidth = 222 maxHeight = 35 format = center }
+        gridBoxType = { name = "jg_res_mine0_tree" position = { x = 760 y = 148 } size = { width = 70 height = 840 } slotsize = { width = 70 height = 70 } format = "UP" }
+        containerWindowType = {
+            name = "size_filler" position = { x = 1 y = 1020 } size = { width = 987 height = 10 }
+
+        }
+    }
+    containerWindowType = {
+        name = "folder_tabs" position = { x = 0 y = 1 } size = { width = 100%% height = 52 }
+        buttonType = { name = "infantry_folder_tab" position = { x = 14 y = 0 } quadTextureSprite = "GFX_jg_tab_infantry_folder" frame = 1 }
+        buttonType = { name = "support_folder_tab" position = { x = 118 y = 0 } quadTextureSprite = "GFX_jg_tab_support_folder" frame = 1 }
+        buttonType = { name = "armour_folder_tab" position = { x = 222 y = 0 } quadTextureSprite = "GFX_jg_tab_armour_folder" frame = 1 }
+        buttonType = { name = "nsb_armour_folder_tab" position = { x = 222 y = 0 } quadTextureSprite = "GFX_jg_tab_nsb_armour_folder" frame = 1 }
+        buttonType = { name = "artillery_folder_tab" position = { x = 326 y = 0 } quadTextureSprite = "GFX_jg_tab_artillery_folder" frame = 1 }
+        buttonType = { name = "mtgnavalfolder_tab" position = { x = 430 y = 0 } quadTextureSprite = "GFX_jg_tab_mtgnavalfolder" frame = 1 }
+        buttonType = { name = "naval_folder_tab" position = { x = 430 y = 0 } quadTextureSprite = "GFX_jg_tab_naval_folder" frame = 1 }
+        buttonType = { name = "mtgnavalsupportfolder_tab" position = { x = 534 y = 0 } quadTextureSprite = "GFX_jg_tab_mtgnavalsupportfolder" frame = 1 }
+        buttonType = { name = "air_techs_folder_tab" position = { x = 638 y = 0 } quadTextureSprite = "GFX_jg_tab_air_techs_folder" frame = 1 }
+        buttonType = { name = "bba_air_techs_folder_tab" position = { x = 638 y = 0 } quadTextureSprite = "GFX_jg_tab_bba_air_techs_folder" frame = 1 }
+        buttonType = { name = "electronics_folder_tab" position = { x = 742 y = 0 } quadTextureSprite = "GFX_jg_tab_electronics_folder" frame = 1 }
+        buttonType = { name = "industry_folder_tab" position = { x = 846 y = 0 } quadTextureSprite = "GFX_jg_tab_industry_folder" frame = 1 }
+    }
+    buttonType = { name = "close_button" position = { x = -40 y = 9 } quadTextureSprite = "GFX_closebutton" shortcut = "ESCAPE" orientation = upper_right }
+    buttonType = { name = "cycle_tab_next" position = { x = 0 y = 0 } quadTextureSprite = "GFX_tiled_window_transparent" shortcut = "ctrl+TAB" }
+    buttonType = { name = "cycle_tab_prev" position = { x = 0 y = 0 } quadTextureSprite = "GFX_tiled_window_transparent" shortcut = "ctrl+shift+TAB" }
+}
+containerWindowType = {
+    name = "techtree_secret_weapons_folder_item" position = { x = -76 y = -1 } size = { width = 222 height = 72 } clipping = no
+    background = { name = "Background" quadTextureSprite = "GFX_technology_industry_folder_unavailable_item_bg" }
+    iconType = { name = "Icon" position = { x = 33 y = 36 } spriteType = "GFX_technology_medium" centerposition = yes alwaystransparent = yes }
+    instantTextBoxType = { name = "Name" position = { x = 69 y = 16 } font = "hoi_16mbs" text = "" maxWidth = 146 maxHeight = 50 format = center }
+    iconType = { name = "bonus_icon" position = { x = 1 y = -16 } spriteType = "GFX_tech_bonus"  }
+    instantTextBoxType = { name = "bonus" position = { x = 4 y = -13 } font = "hoi_16mbs" text = "" maxWidth = 70 maxHeight = 21 format = center }
+    iconType = { name = "can_assign_design_team_icon" position = { x = 196 y = 44 } spriteType = "GFX_design_team_icon"  }
+    gridBoxType = { name = "special_project_specialization_list" position = { x = 4 y = 46 } size = { width = 80 height = 22 } slotsize = { width = 22 height = 22 } format = "UP" }
+}
+positionType = { name = "special_project_tech_icon_offset" position = { x = -10 y = -10 } }
+containerWindowType = {
+    name = "special_project_specialization" position = { x = 0 y = 0 } size = { width = 22 height = 22 }
+    positionType = { name = "adjustment" position = { x = 0 y = 0 } }
+    iconType = { name = "technology_specialization_tag_primary" position = { x = 0 y = 0 } spriteType = "GFX_technology_specialization_tag_primary"  }
+    iconType = { name = "technology_specialization_tag_secondary" position = { x = 0 y = 0 } spriteType = "GFX_technology_specialization_tag_secondary"  }
+}
+containerWindowType = {
+    name = "techtree_line_item" position = { x = 0 y = 0 } size = { width = 70 height = 70 }
+    iconType = { name = "Up" position = { x = 27 y = 0 } spriteType = "GFX_techtree_line_up_states"  }
+    iconType = { name = "Down" position = { x = 27 y = 35 } spriteType = "GFX_techtree_line_down_states"  }
+    iconType = { name = "Left" position = { x = 0 y = 27 } spriteType = "GFX_techtree_line_left_states"  }
+    iconType = { name = "Right" position = { x = 35 y = 27 } spriteType = "GFX_techtree_line_right_states"  }
+    iconType = { name = "Center" position = { x = 27 y = 27 } spriteType = "GFX_techline_center_all_states"  }
+}
+containerWindowType = {
+    name = "techtree_xor_item" position = { x = 5 y = 5 } size = { width = 60 height = 60 }
+    iconType = { name = "First" position = { x = 0 y = 0 } spriteType = "GFX_techtree_xor_left"  }
+    iconType = { name = "Second" position = { x = 30 y = 0 } spriteType = "GFX_techtree_xor_right"  }
+}
+containerWindowType = {
+    name = "technology_info_window" position = { x = -275 y = -270 } size = { width = 550 height = 600 } orientation = center moveable = yes
+    background = { name = "Background" quadTextureSprite = "GFX_tiled_window_2b_border" }
+    iconType = { name = "tech_info_top_win" position = { x = 0 y = 0 } spriteType = "GFX_tiled_window_transparent"  }
+    buttonType = { name = "close" position = { x = 511 y = 9 } quadTextureSprite = "GFX_closebutton" shortcut = "ESCAPE"  }
+    iconType = { name = "tech_icon" position = { x = 49 y = 56 } spriteType = "GFX_tiled_window_transparent" centerposition = yes }
+    instantTextBoxType = { name = "tech_info_title" position = { x = 91 y = 15 } font = "hoi_18mbs" text = "" maxWidth = 402 maxHeight = 30 format = center }
+    instantTextBoxType = { name = "tech_info_description" position = { x = 18 y = 103 } font = "hoi_16mbs" text = "" maxWidth = 515 maxHeight = 86 format = left }
+    buttonType = { name = "research" position = { x = 389 y = 55 } quadTextureSprite = "GFX_button_123x34" shortcut = "RETURN" buttonText = "jg_ui_research" buttonFont = "hoi_16mbs" }
+    containerWindowType = {
+        name = "research_MIO" position = { x = 351 y = 54 } size = { width = 170 height = 37 }
+        buttonType = { name = "research_has_MIO" position = { x = 38 y = 1 } quadTextureSprite = "GFX_button_123x34" shortcut = "RETURN" buttonText = "jg_ui_research" buttonFont = "hoi_16mbs" }
+        iconType = { name = "MIO_icon" position = { x = 0 y = 1 } spriteType = "GFX_design_team_icon"  }
+    }
+    buttonType = { name = "research_with_xp" position = { x = 389 y = 55 } quadTextureSprite = "GFX_button_123x34"  buttonText = "jg_ui_invest" buttonFont = "hoi_16mbs" }
+    iconType = { name = "research_progressbar" position = { x = 114 y = 62 } spriteType = "GFX_prod_progress_bar3"  }
+    iconType = { name = "research_progressbar_frame" position = { x = 112 y = 60 } spriteType = "GFX_production_progressbar_frame2"  }
+    instantTextBoxType = { name = "researchtime_label" position = { x = 111 y = 61 } font = "hoi_16mbs" text = "" maxWidth = 195 maxHeight = 26 format = center }
+    containerWindowType = {
+        name = "statsarea" position = { x = 9 y = 192 } size = { width = 531 height = 399 } verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40 margin = { top = 5 left = 6 right = 19 bottom = 5 }
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        instantTextBoxType = { name = "tech_info_special_description" position = { x = 12 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 488 maxHeight = 100 format = left }
+        positionType = { name = "tech_info_special_description_bottom_margin" position = { x = 0 y = 8 } }
+    }
+}
+containerWindowType = {
+    name = "unlock_tech_info_window" position = { x = -275 y = -270 } size = { width = 550 height = 600 } orientation = center moveable = yes
+    background = { name = "Background" quadTextureSprite = "GFX_tiled_window_2b_border" }
+    iconType = { name = "tech_info_top_win" position = { x = 0 y = 0 } spriteType = "GFX_tiled_window_transparent"  }
+    buttonType = { name = "close" position = { x = 511 y = 9 } quadTextureSprite = "GFX_closebutton" shortcut = "ESCAPE"  }
+    iconType = { name = "tech_icon" position = { x = 49 y = 56 } spriteType = "GFX_tiled_window_transparent" centerposition = yes }
+    instantTextBoxType = { name = "tech_info_title" position = { x = 91 y = 15 } font = "hoi_18mbs" text = "" maxWidth = 402 maxHeight = 30 format = center }
+    instantTextBoxType = { name = "tech_info_description" position = { x = 18 y = 103 } font = "hoi_16mbs" text = "" maxWidth = 515 maxHeight = 86 format = left }
+    buttonType = { name = "unlock_with_xp" position = { x = 389 y = 55 } quadTextureSprite = "GFX_button_123x34"  buttonText = "jg_ui_unlock" buttonFont = "hoi_16mbs" }
+    containerWindowType = {
+        name = "statsarea" position = { x = 9 y = 192 } size = { width = 531 height = 399 } verticalScrollbar = "right_vertical_slider" scroll_wheel_factor = 40 margin = { top = 5 left = 6 right = 19 bottom = 5 }
+        background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg2" }
+        instantTextBoxType = { name = "tech_info_special_description" position = { x = 12 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 488 maxHeight = 100 format = left }
+        positionType = { name = "tech_info_special_description_bottom_margin" position = { x = 0 y = 8 } }
+    }
+}
+containerWindowType = {
+    name = "subunit_icon_entry" position = { x = 0 y = 0 } size = { width = 140 height = 38 }
+    iconType = { name = "subunit_icon" position = { x = 3 y = 2 } spriteType = "GFX_tiled_window_transparent"  }
+    instantTextBoxType = { name = "subunit_label" position = { x = 36 y = 4 } font = "hoi_16mbs" text = "" maxWidth = 101 maxHeight = 28 format = center }
+}
+containerWindowType = {
+    name = "technology_unit_statlist_item_equipment" position = { x = 1 y = 1 } size = { width = 495 height = 610 }
+    iconType = { name = "equipment_icon" position = { x = 24 y = 20 } spriteType = "GFX_tiled_window_transparent"  }
+    instantTextBoxType = { name = "production_resources" position = { x = 286 y = 20 } font = "hoi_16mbs" text = "" maxWidth = 196 maxHeight = 45 format = center }
+    iconType = { name = "design_team_icon" position = { x = 448 y = 7 } spriteType = "GFX_design_team_icon"  }
+    iconType = { name = "carrier_fighter_icon" position = { x = 402 y = 9 } spriteType = "GFX_airwing_carrier_icon"  }
+    iconType = { name = "unit_icon" position = { x = 3 y = 7 } spriteType = "GFX_land_equipment_role_icons"  }
+    containerWindowType = {
+        name = "3d_container" position = { x = 12 y = 68 } size = { width = 470 height = 97 }
+        containerWindowType = {
+            name = "border_container" position = { x = 0 y = 0 } size = { width = 365 height = 99 }
+            buttonType = { name = "bg_tech_button" position = { x = 0 y = 0 } quadTextureSprite = "GFX_division_3d_bg"  }
+        }
+        iconType = { name = "3d_view" position = { x = 8 y = 8 } spriteType = "GFX_3d_view_placeholder" size = { width = 300 height = 80 } }
+        buttonType = { name = "prev_model" position = { x = 365 y = 7 } quadTextureSprite = "GFX_arrow_up_small"  }
+        buttonType = { name = "next_model" position = { x = 365 y = 48 } quadTextureSprite = "GFX_arrow_down_small"  }
+        iconType = { name = "3d_switch" position = { x = 413 y = 6 } spriteType = "GFX_2d_3d_switch"  }
+    }
+    gridBoxType = { name = "air_missions_grid" position = { x = 6 y = 172 } size = { width = 484 height = 36 } slotsize = { width = 80 height = 34 } format = "UP" }
+    gridBoxType = { name = "stats_grid" position = { x = 8 y = 211 } size = { width = 479 height = 155 } slotsize = { width = 234 height = 25 } format = "UP" }
+    instantTextBoxType = { name = "leader_bonuses_header" position = { x = 7 y = 370 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "leader_bonuses_grid" position = { x = 6 y = 393 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    instantTextBoxType = { name = "support_category_multipliers_header" position = { x = 7 y = 458 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "support_category_multipliers_grid" position = { x = 6 y = 481 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    gridBoxType = { name = "terrain_modifiers_grid" position = { x = 5 y = 551 } size = { width = 479 height = 55 } slotsize = { width = 52 height = 48 } format = "UP" }
+}
+containerWindowType = {
+    name = "technology_unit_statlist_item_module" position = { x = 1 y = 1 } size = { width = 495 height = 610 }
+    iconType = { name = "equipment_icon" position = { x = 24 y = 20 } spriteType = "GFX_tiled_window_transparent"  }
+    instantTextBoxType = { name = "production_resources" position = { x = 286 y = 20 } font = "hoi_16mbs" text = "" maxWidth = 196 maxHeight = 45 format = center }
+    gridBoxType = { name = "air_missions_grid" position = { x = 6 y = 172 } size = { width = 484 height = 36 } slotsize = { width = 80 height = 34 } format = "UP" }
+    gridBoxType = { name = "stats_grid" position = { x = 8 y = 211 } size = { width = 479 height = 155 } slotsize = { width = 234 height = 25 } format = "UP" }
+    instantTextBoxType = { name = "leader_bonuses_header" position = { x = 7 y = 370 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "leader_bonuses_grid" position = { x = 6 y = 393 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    instantTextBoxType = { name = "support_category_multipliers_header" position = { x = 7 y = 458 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "support_category_multipliers_grid" position = { x = 6 y = 481 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+}
+containerWindowType = {
+    name = "technology_unlocks_statlist_item_building" position = { x = 1 y = 1 } size = { width = 495 height = 610 }
+    instantTextBoxType = { name = "label" position = { x = 70 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 363 maxHeight = 40 format = center }
+    iconType = { name = "icon" position = { x = 8 y = 5 } spriteType = "GFX_tiled_window_transparent"  }
+    gridBoxType = { name = "subunit_stats_grid" position = { x = 8 y = 84 } size = { width = 480 height = 112 } slotsize = { width = 236 height = 27 } format = "UP" }
+    gridBoxType = { name = "stats_grid" position = { x = 8 y = 211 } size = { width = 479 height = 155 } slotsize = { width = 234 height = 25 } format = "UP" }
+    instantTextBoxType = { name = "leader_bonuses_header" position = { x = 7 y = 370 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "leader_bonuses_grid" position = { x = 6 y = 393 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    instantTextBoxType = { name = "support_category_multipliers_header" position = { x = 7 y = 458 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "support_category_multipliers_grid" position = { x = 6 y = 481 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    gridBoxType = { name = "terrain_modifiers_grid" position = { x = 5 y = 551 } size = { width = 479 height = 55 } slotsize = { width = 52 height = 48 } format = "UP" }
+}
+containerWindowType = {
+    name = "technology_unlocks_statlist_item_tactic" position = { x = 1 y = 1 } size = { width = 495 height = 610 }
+    instantTextBoxType = { name = "label" position = { x = 70 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 363 maxHeight = 40 format = center }
+    iconType = { name = "icon" position = { x = 8 y = 5 } spriteType = "GFX_tiled_window_transparent"  }
+    gridBoxType = { name = "subunit_stats_grid" position = { x = 8 y = 84 } size = { width = 480 height = 112 } slotsize = { width = 236 height = 27 } format = "UP" }
+    gridBoxType = { name = "stats_grid" position = { x = 8 y = 211 } size = { width = 479 height = 155 } slotsize = { width = 234 height = 25 } format = "UP" }
+    instantTextBoxType = { name = "leader_bonuses_header" position = { x = 7 y = 370 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "leader_bonuses_grid" position = { x = 6 y = 393 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    instantTextBoxType = { name = "support_category_multipliers_header" position = { x = 7 y = 458 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "support_category_multipliers_grid" position = { x = 6 y = 481 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    gridBoxType = { name = "terrain_modifiers_grid" position = { x = 5 y = 551 } size = { width = 479 height = 55 } slotsize = { width = 52 height = 48 } format = "UP" }
+}
+containerWindowType = {
+    name = "technology_unlocks_statlist_item_subunit" position = { x = 1 y = 1 } size = { width = 495 height = 610 }
+    instantTextBoxType = { name = "label" position = { x = 70 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 363 maxHeight = 40 format = center }
+    iconType = { name = "icon" position = { x = 8 y = 5 } spriteType = "GFX_tiled_window_transparent"  }
+    iconType = { name = "subunit_icon" position = { x = 4 y = 48 } spriteType = "GFX_tiled_window_transparent"  }
+    instantTextBoxType = { name = "subunit_name" position = { x = 70 y = 48 } font = "hoi_16mbs" text = "" maxWidth = 350 maxHeight = 28 format = center }
+    gridBoxType = { name = "subunit_stats_grid" position = { x = 8 y = 84 } size = { width = 480 height = 112 } slotsize = { width = 236 height = 27 } format = "UP" }
+    gridBoxType = { name = "stats_grid" position = { x = 8 y = 211 } size = { width = 479 height = 155 } slotsize = { width = 234 height = 25 } format = "UP" }
+    instantTextBoxType = { name = "leader_bonuses_header" position = { x = 7 y = 370 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "leader_bonuses_grid" position = { x = 6 y = 393 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    instantTextBoxType = { name = "support_category_multipliers_header" position = { x = 7 y = 458 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "support_category_multipliers_grid" position = { x = 6 y = 481 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    gridBoxType = { name = "terrain_modifiers_grid" position = { x = 5 y = 551 } size = { width = 479 height = 55 } slotsize = { width = 52 height = 48 } format = "UP" }
+}
+containerWindowType = {
+    name = "technology_unit_statlist_item_upgrade" position = { x = 1 y = 1 } size = { width = 495 height = 610 }
+    instantTextBoxType = { name = "label" position = { x = 70 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 363 maxHeight = 40 format = center }
+    iconType = { name = "unit_icon" position = { x = 8 y = 5 } spriteType = "GFX_tiled_window_transparent"  }
+    gridBoxType = { name = "subunit_stats_grid" position = { x = 8 y = 84 } size = { width = 480 height = 112 } slotsize = { width = 236 height = 27 } format = "UP" }
+    gridBoxType = { name = "stats_grid" position = { x = 8 y = 211 } size = { width = 479 height = 155 } slotsize = { width = 234 height = 25 } format = "UP" }
+    instantTextBoxType = { name = "leader_bonuses_header" position = { x = 7 y = 370 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "leader_bonuses_grid" position = { x = 6 y = 393 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    instantTextBoxType = { name = "support_category_multipliers_header" position = { x = 7 y = 458 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "support_category_multipliers_grid" position = { x = 6 y = 481 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+}
+containerWindowType = {
+    name = "technology_unit_statlist_item_modifier" position = { x = 1 y = 1 } size = { width = 495 height = 610 }
+    instantTextBoxType = { name = "label" position = { x = 70 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 363 maxHeight = 40 format = center }
+    iconType = { name = "unit_icon" position = { x = 8 y = 5 } spriteType = "GFX_tiled_window_transparent"  }
+    gridBoxType = { name = "stats_grid" position = { x = 8 y = 211 } size = { width = 479 height = 155 } slotsize = { width = 234 height = 25 } format = "UP" }
+    instantTextBoxType = { name = "leader_bonuses_header" position = { x = 7 y = 370 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "leader_bonuses_grid" position = { x = 6 y = 393 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+    instantTextBoxType = { name = "support_category_multipliers_header" position = { x = 7 y = 458 } font = "hoi_16mbs" text = "" maxWidth = 478 maxHeight = 28 format = center }
+    gridBoxType = { name = "support_category_multipliers_grid" position = { x = 6 y = 481 } size = { width = 478 height = 60 } slotsize = { width = 232 height = 26 } format = "UP" }
+}
+containerWindowType = {
+    name = "technology_unit_stat_item" position = { x = 0 y = 0 } size = { width = 230 height = 25 }
+    background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg_small" }
+    instantTextBoxType = { name = "name" position = { x = 5 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 150 maxHeight = 22 format = left }
+    instantTextBoxType = { name = "amount" position = { x = 153 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 72 maxHeight = 22 format = center }
+    instantTextBoxType = { name = "diff" position = { x = 184 y = 4 } font = "hoi_16mbs" text = "" maxWidth = 45 maxHeight = 22 format = center }
+}
+containerWindowType = {
+    name = "technology_unit_upgrade_stat_item" position = { x = 0 y = 0 } size = { width = 230 height = 25 }
+    background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg_small" }
+    instantTextBoxType = { name = "name" position = { x = 5 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 150 maxHeight = 22 format = left }
+    instantTextBoxType = { name = "amount" position = { x = 153 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 72 maxHeight = 22 format = center }
+}
+containerWindowType = {
+    name = "technology_subunit_unlock_stat_item" position = { x = 0 y = 0 } size = { width = 230 height = 25 }
+    background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg_small" }
+    instantTextBoxType = { name = "name" position = { x = 5 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 150 maxHeight = 22 format = left }
+    instantTextBoxType = { name = "amount" position = { x = 153 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 72 maxHeight = 22 format = center }
+    instantTextBoxType = { name = "diff" position = { x = 184 y = 4 } font = "hoi_16mbs" text = "" maxWidth = 45 maxHeight = 22 format = center }
+}
+containerWindowType = {
+    name = "technology_tech_stat_item" position = { x = 0 y = 0 } size = { width = 230 height = 25 }
+    background = { name = "Background" quadTextureSprite = "GFX_tiled_plain_bg_small" }
+    instantTextBoxType = { name = "name" position = { x = 5 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 150 maxHeight = 22 format = left }
+    instantTextBoxType = { name = "amount" position = { x = 153 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 72 maxHeight = 22 format = center }
+}
+containerWindowType = {
+    name = "technology_unlocks_item" position = { x = 0 y = 0 } size = { width = 460 height = 49 }
+    iconType = { name = "icon" position = { x = 4 y = 2 } spriteType = "GFX_tiled_window_transparent"  }
+    instantTextBoxType = { name = "name" position = { x = 62 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 380 maxHeight = 30 format = center }
+}
+containerWindowType = {
+    name = "technology_tactics_item" position = { x = 0 y = 0 } size = { width = 460 height = 49 }
+    iconType = { name = "icon" position = { x = 4 y = 2 } spriteType = "GFX_tiled_window_transparent"  }
+    instantTextBoxType = { name = "name" position = { x = 62 y = 10 } font = "hoi_16mbs" text = "" maxWidth = 380 maxHeight = 30 format = center }
+}
+containerWindowType = {
+    name = "technology_subunit_adjuster_entry" position = { x = 0 y = 0 } size = { width = 50 height = 48 }
+    iconType = { name = "terrain_mod_bg" position = { x = 0 y = 0 } spriteType = "GFX_tiled_window_transparent"  }
+    iconType = { name = "terrain_mod_frame" position = { x = 0 y = 0 } spriteType = "GFX_terrain_mod_frame"  }
+    iconType = { name = "terrain_mod_attack_strip" position = { x = 0 y = 0 } spriteType = "GFX_terrain_mod_attack_strip"  }
+    iconType = { name = "terrain_mod_movement_strip" position = { x = 0 y = 0 } spriteType = "GFX_terrain_mod_movement_strip"  }
+    iconType = { name = "terrain_mod_defense_strip" position = { x = 0 y = 0 } spriteType = "GFX_terrain_mod_defense_strip"  }
+}
+containerWindowType = {
+    name = "technology_info_category_header" position = { x = 0 y = 0 } size = { width = 490 height = 28 }
+    instantTextBoxType = { name = "header" position = { x = 6 y = 3 } font = "hoi_16mbs" text = "" maxWidth = 477 maxHeight = 26 format = center }
+}
+containerWindowType = {
+    name = "padding_window" position = { x = 0 y = 0 } size = { width = 20 height = 12 }
+
+}
+}

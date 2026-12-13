@@ -1,0 +1,16 @@
+ideas = {
+    country = {
+        jg_policy_order = { picture = jg_policy_order allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.045 war_support_factor = 0.04 } }
+        jg_policy_local = { picture = jg_policy_local allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.05 production_speed_infrastructure_factor = 0.20 } }
+        jg_policy_neutral = { picture = jg_policy_neutral allowed = { always = yes } removal_cost = -1 modifier = { production_speed_industrial_complex_factor = 0.16 war_support_factor = -0.05 } }
+        jg_policy_labour = { picture = jg_policy_labour allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 political_power_gain = -0.05 } }
+        jg_policy_academy = { picture = jg_policy_academy allowed = { always = yes } removal_cost = -1 modifier = { research_speed_factor = 0.045 } }
+        jg_policy_supply = { picture = jg_policy_supply allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.055 } }
+        jg_policy_red = { picture = jg_policy_red allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.06 production_speed_buildings_factor = 0.04 } }
+        jg_policy_white = { picture = jg_policy_white allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.05 political_power_gain = 0.10 } }
+        jg_policy_fleet = { picture = jg_policy_fleet allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_dockyard = 0.12 } }
+        jg_policy_land = { picture = jg_policy_land allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.04 monthly_population = 0.05 } }
+        jg_policy_royal = { picture = jg_policy_royal allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.17 } }
+        jg_policy_elect = { picture = jg_policy_elect allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.075 } }
+    }
+}

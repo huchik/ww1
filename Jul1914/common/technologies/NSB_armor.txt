@@ -1,0 +1,31 @@
+technologies = {
+    advanced_heavy_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    advanced_light_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    advanced_medium_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    amphibious_drive = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    amphibious_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    armor_tech_1 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    armor_tech_2 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    armor_tech_3 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    armor_tech_4 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_heavy_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_light_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_medium_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    engine_tech_1 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    engine_tech_2 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    engine_tech_3 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    engine_tech_4 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    gwtank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_heavy_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_light_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_medium_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    main_battle_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    nor_rikstanken_tech = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    sp_armored_advanced_flamethrower_tech = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    sp_armored_lc_high_impact_obliterator_cannon_tech = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    sp_armored_lc_naval_engine_conversion_tech = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    sp_armored_lc_specialized_field_manuals_tech = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    sp_armored_lc_transmission_improvements_tech = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    sp_armored_lc_weapon_fire_control_tech = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    super_heavy_tank_chassis = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+}

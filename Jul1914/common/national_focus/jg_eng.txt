@@ -1,0 +1,400 @@
+focus_tree = {
+    id = jg_eng
+    default = no
+    country = { factor = 0 modifier = { add = 90 original_tag = ENG } }
+    initial_show_position = { x = 8 y = 0 }
+    continuous_focus_position = { x = 30 y = 1240 }
+    focus = {
+        id = jg_eng_agenda
+        icon = GFX_jg_em_ENG
+        x = 6 y = 0
+        cost = 3
+        ai_will_do = { factor = 12 }
+        completion_reward = { add_political_power = 90 }
+    }
+    focus = {
+        id = jg_eng_p0
+        icon = GFX_jg_em_ENG
+        x = 2 y = 1
+        cost = 5
+        prerequisite = { focus = jg_eng_agenda  }
+        mutually_exclusive = { focus = jg_eng_p1 focus = jg_eng_p2  }
+        ai_will_do = { factor = 5 modifier = { factor = 12 is_historical_focus_on = yes } }
+        completion_reward = { add_war_support = 0.06 }
+    }
+    focus = {
+        id = jg_eng_p0_1
+        icon = GFX_jg_em_shield
+        x = 2 y = 2
+        cost = 7
+        prerequisite = { focus = jg_eng_p0  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { add_command_power = 20 army_experience = 12 }
+    }
+    focus = {
+        id = jg_eng_p0_2
+        icon = GFX_jg_em_factory
+        x = 2 y = 3
+        cost = 7
+        prerequisite = { focus = jg_eng_p0_1  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } }
+    }
+    focus = {
+        id = jg_eng_p0_3
+        icon = GFX_jg_em_flag
+        x = 2 y = 4
+        cost = 7
+        prerequisite = { focus = jg_eng_p0_2  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { add_ideas = jg_policy_order }
+    }
+    focus = {
+        id = jg_eng_p1
+        icon = GFX_jg_em_scales
+        x = 6 y = 1
+        cost = 5
+        prerequisite = { focus = jg_eng_agenda  }
+        mutually_exclusive = { focus = jg_eng_p0 focus = jg_eng_p2  }
+        ai_will_do = { factor = 4 modifier = { factor = 0 is_historical_focus_on = yes } }
+        completion_reward = { add_popularity = { ideology = democratic popularity = 0.13 } add_political_power = 65 }
+    }
+    focus = {
+        id = jg_eng_p1_1
+        icon = GFX_jg_em_pen
+        x = 6 y = 2
+        cost = 7
+        prerequisite = { focus = jg_eng_p1  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { add_political_power = 50 add_stability = 0.025 }
+    }
+    focus = {
+        id = jg_eng_p1_2
+        icon = GFX_jg_em_city
+        x = 6 y = 3
+        cost = 7
+        prerequisite = { focus = jg_eng_p1_1  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+    }
+    focus = {
+        id = jg_eng_p1_3
+        icon = GFX_jg_em_book
+        x = 6 y = 4
+        cost = 7
+        prerequisite = { focus = jg_eng_p1_2  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { set_cosmetic_tag = JG_FED_ENG add_ideas = jg_policy_local }
+    }
+    focus = {
+        id = jg_eng_p2
+        icon = GFX_jg_em_torch
+        x = 10 y = 1
+        cost = 5
+        prerequisite = { focus = jg_eng_agenda  }
+        mutually_exclusive = { focus = jg_eng_p0 focus = jg_eng_p1  }
+        ai_will_do = { factor = 4 modifier = { factor = 0 is_historical_focus_on = yes } }
+        completion_reward = { add_popularity = { ideology = communism popularity = 0.12 } add_stability = 0.03 }
+    }
+    focus = {
+        id = jg_eng_p2_1
+        icon = GFX_jg_em_heart
+        x = 10 y = 2
+        cost = 7
+        prerequisite = { focus = jg_eng_p2  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { add_stability = 0.05 }
+    }
+    focus = {
+        id = jg_eng_p2_2
+        icon = GFX_jg_em_factory
+        x = 10 y = 3
+        cost = 7
+        prerequisite = { focus = jg_eng_p2_1  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+    }
+    focus = {
+        id = jg_eng_p2_3
+        icon = GFX_jg_em_star
+        x = 10 y = 4
+        cost = 7
+        prerequisite = { focus = jg_eng_p2_2  }
+        ai_will_do = { factor = 4 }
+        completion_reward = { add_ideas = jg_policy_labour }
+    }
+    focus = {
+        id = jg_eng_accord
+        icon = GFX_jg_em_pen
+        x = 6 y = 5
+        cost = 6
+        prerequisite = { focus = jg_eng_p0_3 focus = jg_eng_p1_3 focus = jg_eng_p2_3  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_stability = 0.05 }
+    }
+    focus = {
+        id = jg_eng_industry
+        icon = GFX_jg_em_factory
+        x = 17 y = 0
+        cost = 6
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_political_power = 90 }
+    }
+    focus = {
+        id = jg_eng_bank
+        icon = GFX_jg_em_city
+        x = 15 y = 1
+        cost = 6
+        prerequisite = { focus = jg_eng_industry  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+    }
+    focus = {
+        id = jg_eng_ord
+        icon = GFX_jg_em_gear
+        x = 19 y = 1
+        cost = 6
+        prerequisite = { focus = jg_eng_industry  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } }
+    }
+    focus = {
+        id = jg_eng_farms
+        icon = GFX_jg_em_field
+        x = 14 y = 2
+        cost = 6
+        prerequisite = { focus = jg_eng_bank  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_ideas = jg_policy_land }
+    }
+    focus = {
+        id = jg_eng_electric
+        icon = GFX_jg_em_bolt
+        x = 16 y = 2
+        cost = 6
+        prerequisite = { focus = jg_eng_bank  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_ideas = jg_policy_elect }
+    }
+    focus = {
+        id = jg_eng_shift
+        icon = GFX_jg_em_clock
+        x = 18 y = 2
+        cost = 6
+        prerequisite = { focus = jg_eng_ord  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_war_support = 0.06 }
+    }
+    focus = {
+        id = jg_eng_standards
+        icon = GFX_jg_em_pack
+        x = 20 y = 2
+        cost = 6
+        prerequisite = { focus = jg_eng_ord  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_command_power = 20 army_experience = 12 }
+    }
+    focus = {
+        id = jg_eng_works
+        icon = GFX_jg_em_bridge
+        x = 17 y = 3
+        cost = 6
+        prerequisite = { focus = jg_eng_electric  }
+        prerequisite = { focus = jg_eng_shift  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+    }
+    focus = {
+        id = jg_eng_college
+        icon = GFX_jg_em_book
+        x = 25 y = 0
+        cost = 6
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_political_power = 50 add_stability = 0.025 }
+    }
+    focus = {
+        id = jg_eng_lab
+        icon = GFX_jg_em_lamp
+        x = 23 y = 1
+        cost = 6
+        prerequisite = { focus = jg_eng_college  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_ideas = jg_policy_academy }
+    }
+    focus = {
+        id = jg_eng_post
+        icon = GFX_jg_em_wire
+        x = 27 y = 1
+        cost = 6
+        prerequisite = { focus = jg_eng_college  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_political_power = 90 }
+    }
+    focus = {
+        id = jg_eng_medic
+        icon = GFX_jg_em_heart
+        x = 23 y = 2
+        cost = 6
+        prerequisite = { focus = jg_eng_lab  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_stability = 0.05 }
+    }
+    focus = {
+        id = jg_eng_bureau
+        icon = GFX_jg_em_camera
+        x = 27 y = 2
+        cost = 6
+        prerequisite = { focus = jg_eng_post  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { air_experience = 30 }
+    }
+    focus = {
+        id = jg_eng_uni
+        icon = GFX_jg_em_city
+        x = 25 y = 3
+        cost = 6
+        prerequisite = { focus = jg_eng_medic  }
+        prerequisite = { focus = jg_eng_bureau  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_research_slot = 1 }
+    }
+    focus = {
+        id = jg_eng_army
+        icon = GFX_jg_em_shield
+        x = 17 y = 5
+        cost = 6
+        ai_will_do = { factor = 2 }
+        completion_reward = { army_experience = 25 }
+    }
+    focus = {
+        id = jg_eng_cadets
+        icon = GFX_jg_em_book
+        x = 15 y = 6
+        cost = 6
+        prerequisite = { focus = jg_eng_army  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_command_power = 20 army_experience = 12 }
+    }
+    focus = {
+        id = jg_eng_roads
+        icon = GFX_jg_em_mount
+        x = 19 y = 6
+        cost = 6
+        prerequisite = { focus = jg_eng_army  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_political_power = 90 }
+    }
+    focus = {
+        id = jg_eng_reserve
+        icon = GFX_jg_em_flag
+        x = 14 y = 7
+        cost = 6
+        prerequisite = { focus = jg_eng_cadets  }
+        mutually_exclusive = { focus = jg_eng_staff  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_war_support = 0.06 }
+    }
+    focus = {
+        id = jg_eng_staff
+        icon = GFX_jg_em_clock
+        x = 16 y = 7
+        cost = 6
+        prerequisite = { focus = jg_eng_cadets  }
+        mutually_exclusive = { focus = jg_eng_reserve  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { army_experience = 25 }
+    }
+    focus = {
+        id = jg_eng_depots
+        icon = GFX_jg_em_pack
+        x = 19 y = 7
+        cost = 6
+        prerequisite = { focus = jg_eng_roads  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_ideas = jg_policy_supply }
+    }
+    focus = {
+        id = jg_eng_corps
+        icon = GFX_jg_em_shield
+        x = 17 y = 8
+        cost = 6
+        prerequisite = { focus = jg_eng_reserve focus = jg_eng_staff  }
+        prerequisite = { focus = jg_eng_depots  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } }
+    }
+    focus = {
+        id = jg_eng_sea
+        icon = GFX_jg_em_ship
+        x = 23 y = 5
+        cost = 6
+        ai_will_do = { factor = 2 }
+        completion_reward = { navy_experience = 30 }
+    }
+    focus = {
+        id = jg_eng_harbor
+        icon = GFX_jg_em_bridge
+        x = 23 y = 6
+        cost = 6
+        prerequisite = { focus = jg_eng_sea  }
+        available = { num_of_naval_factories > 0 }
+        cancel_if_invalid = yes
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_ideas = jg_policy_fleet }
+    }
+    focus = {
+        id = jg_eng_academy
+        icon = GFX_jg_em_wheel
+        x = 23 y = 7
+        cost = 6
+        prerequisite = { focus = jg_eng_harbor  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { navy_experience = 30 }
+    }
+    focus = {
+        id = jg_eng_air
+        icon = GFX_jg_em_balloon
+        x = 27 y = 5
+        cost = 6
+        ai_will_do = { factor = 2 }
+        completion_reward = { air_experience = 30 }
+    }
+    focus = {
+        id = jg_eng_photo
+        icon = GFX_jg_em_camera
+        x = 26 y = 6
+        cost = 6
+        prerequisite = { focus = jg_eng_air  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { air_experience = 30 }
+    }
+    focus = {
+        id = jg_eng_pilots
+        icon = GFX_jg_em_wings
+        x = 28 y = 6
+        cost = 6
+        prerequisite = { focus = jg_eng_air  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_war_support = 0.06 }
+    }
+    focus = {
+        id = jg_eng_wings
+        icon = GFX_jg_em_wings
+        x = 27 y = 7
+        cost = 6
+        prerequisite = { focus = jg_eng_photo  }
+        prerequisite = { focus = jg_eng_pilots  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } }
+    }
+    focus = {
+        id = jg_eng_links
+        icon = GFX_jg_em_wire
+        x = 25 y = 8
+        cost = 6
+        prerequisite = { focus = jg_eng_academy  }
+        prerequisite = { focus = jg_eng_wings  }
+        ai_will_do = { factor = 2 }
+        completion_reward = { add_political_power = 50 add_stability = 0.025 }
+    }
+}

@@ -1,0 +1,35 @@
+technologies = {
+    advanced_battleship = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    advanced_carrier = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    advanced_destroyer = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    advanced_heavy_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    advanced_light_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    advanced_submarine = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_battlecruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_battleship = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_carrier = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_destroyer = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_heavy_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_light_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    basic_submarine = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    early_battlecruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    early_battleship = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    early_carrier = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    early_destroyer = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    early_heavy_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    early_light_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    early_submarine = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    fleet_submarines = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    heavy_battleship = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    heavy_battleship2 = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_battleship = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_carrier = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_destroyer = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_heavy_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_light_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    improved_submarine = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    landing_craft = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    tank_landing_craft = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    torpedo_cruiser = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+    transport = { allow = { always = no } ai_will_do = { factor = 0 } research_cost = 1 start_year = 1925 }
+}

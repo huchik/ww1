@@ -781,7 +781,7 @@ jg_schedule = {
 }
 jg_accessions = {
     if = {
-        limit = { NOT = { has_global_flag = jg_entry_JAP } date > 1914.8.22 FRA = { is_faction_leader = yes has_war_with = GER } JAP = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } JAP = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
+        limit = { JAP = { NOT = { has_country_flag = jg_neutral_path } } NOT = { has_global_flag = jg_entry_JAP } date > 1914.8.22 FRA = { is_faction_leader = yes has_war_with = GER } JAP = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } JAP = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
         set_global_flag = jg_entry_JAP
         FRA = {
             add_to_faction = JAP
@@ -817,7 +817,7 @@ jg_accessions = {
         news_event = { id = july.40 }
     }
     if = {
-        limit = { NOT = { has_global_flag = jg_entry_TUR } date > 1914.10.28 GER = { is_faction_leader = yes has_war_with = FRA } TUR = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } TUR = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
+        limit = { TUR = { NOT = { has_country_flag = jg_neutral_path } } NOT = { has_global_flag = jg_entry_TUR } date > 1914.10.28 GER = { is_faction_leader = yes has_war_with = FRA } TUR = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } TUR = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
         set_global_flag = jg_entry_TUR
         GER = {
             add_to_faction = TUR
@@ -902,7 +902,7 @@ jg_accessions = {
         news_event = { id = july.41 }
     }
     if = {
-        limit = { NOT = { has_global_flag = jg_entry_ITA } date > 1915.5.22 FRA = { is_faction_leader = yes has_war_with = GER } ITA = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } ITA = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
+        limit = { ITA = { NOT = { has_country_flag = jg_neutral_path } } NOT = { has_global_flag = jg_entry_ITA } date > 1915.5.22 FRA = { is_faction_leader = yes has_war_with = GER } ITA = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } ITA = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
         set_global_flag = jg_entry_ITA
         FRA = {
             add_to_faction = ITA
@@ -921,7 +921,7 @@ jg_accessions = {
         news_event = { id = july.42 }
     }
     if = {
-        limit = { NOT = { has_global_flag = jg_entry_BUL } date > 1915.10.13 GER = { is_faction_leader = yes has_war_with = FRA } BUL = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } BUL = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
+        limit = { BUL = { NOT = { has_country_flag = jg_neutral_path } } NOT = { has_global_flag = jg_entry_BUL } date > 1915.10.13 GER = { is_faction_leader = yes has_war_with = FRA } BUL = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } BUL = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
         set_global_flag = jg_entry_BUL
         GER = {
             add_to_faction = BUL
@@ -1006,7 +1006,7 @@ jg_accessions = {
         news_event = { id = july.43 }
     }
     if = {
-        limit = { NOT = { has_global_flag = jg_entry_ROM } date > 1916.8.26 FRA = { is_faction_leader = yes has_war_with = GER } ROM = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } ROM = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
+        limit = { ROM = { NOT = { has_country_flag = jg_neutral_path } } NOT = { has_global_flag = jg_entry_ROM } date > 1916.8.26 FRA = { is_faction_leader = yes has_war_with = GER } ROM = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } ROM = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
         set_global_flag = jg_entry_ROM
         FRA = {
             add_to_faction = ROM
@@ -1042,7 +1042,7 @@ jg_accessions = {
         news_event = { id = july.44 }
     }
     if = {
-        limit = { NOT = { has_global_flag = jg_entry_USA } date > 1917.4.5 FRA = { is_faction_leader = yes has_war_with = GER } USA = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } USA = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
+        limit = { USA = { NOT = { has_country_flag = jg_neutral_path } } NOT = { has_global_flag = jg_entry_USA } date > 1917.4.5 FRA = { is_faction_leader = yes has_war_with = GER } USA = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } USA = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
         set_global_flag = jg_entry_USA
         FRA = {
             add_to_faction = USA
@@ -1078,7 +1078,7 @@ jg_accessions = {
         news_event = { id = july.45 }
     }
     if = {
-        limit = { NOT = { has_global_flag = jg_entry_GRE } date > 1917.6.29 FRA = { is_faction_leader = yes has_war_with = GER } GRE = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } GRE = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
+        limit = { GRE = { NOT = { has_country_flag = jg_neutral_path } } NOT = { has_global_flag = jg_entry_GRE } date > 1917.6.29 FRA = { is_faction_leader = yes has_war_with = GER } GRE = { exists = yes has_war = no is_in_faction = no is_subject = no has_capitulated = no } GRE = { OR = { is_ai = yes has_game_rule = { rule = jg_fronts option = ALL } } } }
         set_global_flag = jg_entry_GRE
         FRA = {
             add_to_faction = GRE

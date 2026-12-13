@@ -1,3 +1,3 @@
 NDefines.NGame.START_DATE = "1910.1.1.12"
 NDefines.NGame.END_DATE = "1926.1.1.1"
-NDefines.NTechnology.BASE_YEAR_AHEAD_PENALTY_FACTOR = 0.09
+NDefines.NTechnology.BASE_YEAR_AHEAD_PENALTY_FACTOR = 1.15

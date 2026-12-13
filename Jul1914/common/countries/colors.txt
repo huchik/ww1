@@ -96,3 +96,17 @@ MON = {
 }
 
 ZKL = { color = rgb { 57 143 96 } color_ui = rgb { 93 183 122 } }
+
+JG_FED_AUS = { color = rgb { 58 122 149 } color_ui = rgb { 58 122 149 } }
+
+JG_FED_GER = { color = rgb { 101 99 129 } color_ui = rgb { 101 99 129 } }
+
+JG_FED_FRA = { color = rgb { 45 111 146 } color_ui = rgb { 45 111 146 } }
+
+JG_FED_ENG = { color = rgb { 130 60 97 } color_ui = rgb { 130 60 97 } }
+
+JG_FED_SER = { color = rgb { 100 133 102 } color_ui = rgb { 100 133 102 } }
+
+JG_FED_TUR = { color = rgb { 71 134 121 } color_ui = rgb { 71 134 121 } }
+
+JG_FED_ZKL = { color = rgb { 45 126 80 } color_ui = rgb { 45 126 80 } }

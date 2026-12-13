@@ -24,3 +24,8 @@ set_technology = { infantry_weapons = 1 gw_artillery = 1 basic_train = 1 }
 oob = "jg_templates"
 
 recruit_character = jg_vukotic
+
+if = {
+    limit = { has_start_date > 1912.1.1 }
+    set_technology = { jg_res_care0 = 1 jg_res_plant0 = 1 jg_res_phone0 = 1 jg_res_foot0 = 1 jg_res_engineer0 = 1 jg_res_build0 = 1 }
+}

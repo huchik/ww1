@@ -1,10 +1,10 @@
 style = {
     name = jg_default_style
     default = yes
-    unavailable = GFX_jg_tab
-    completed = GFX_jg_tab
-    available = GFX_jg_tab
-    current = GFX_jg_tab
+    unavailable = GFX_jg_plate_unavailable
+    completed = GFX_jg_plate_completed
+    available = GFX_jg_plate_available
+    current = GFX_jg_plate_current
 }
 focus_tree = {
     id = italian_focus
