@@ -1,0 +1,9 @@
+spriteTypes = {
+    corneredTileSpriteType = {
+        name = "GFX_tiled_focus_bg"
+        texturefile = "gfx/interface/july/jg_focus_frame.dds"
+        size = { x = 256 y = 256 }
+        borderSize = { x = 100 y = 100 }
+        tilingCenter = no
+    }
+}

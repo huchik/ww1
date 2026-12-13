@@ -2,7 +2,12 @@ focus_tree = {
     id = jg_common
     default = yes
     country = { factor = 1 }
-    initial_show_position = { x = 8 y = 0 }
+    initial_show_position = { focus = jg_gen_agenda }
+    shortcut = { name = jg_nav_policy target = jg_gen_agenda scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_works target = jg_gen_industry scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_study target = jg_gen_college scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_land target = jg_gen_army scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_fleet target = jg_gen_sea scroll_wheel_factor = 0.62 }
     continuous_focus_position = { x = 30 y = 1240 }
     focus = {
         id = jg_gen_agenda
@@ -135,7 +140,7 @@ focus_tree = {
     focus = {
         id = jg_gen_industry
         icon = GFX_jg_em_factory
-        x = 17 y = 0
+        x = 16 y = 0
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { add_political_power = 90 }
@@ -143,7 +148,7 @@ focus_tree = {
     focus = {
         id = jg_gen_bank
         icon = GFX_jg_em_city
-        x = 15 y = 1
+        x = 14 y = 1
         cost = 6
         prerequisite = { focus = jg_gen_industry  }
         ai_will_do = { factor = 2 }
@@ -152,7 +157,7 @@ focus_tree = {
     focus = {
         id = jg_gen_ord
         icon = GFX_jg_em_gear
-        x = 19 y = 1
+        x = 18 y = 1
         cost = 6
         prerequisite = { focus = jg_gen_industry  }
         ai_will_do = { factor = 2 }
@@ -161,7 +166,7 @@ focus_tree = {
     focus = {
         id = jg_gen_farms
         icon = GFX_jg_em_field
-        x = 14 y = 2
+        x = 13 y = 2
         cost = 6
         prerequisite = { focus = jg_gen_bank  }
         ai_will_do = { factor = 2 }
@@ -170,7 +175,7 @@ focus_tree = {
     focus = {
         id = jg_gen_electric
         icon = GFX_jg_em_bolt
-        x = 16 y = 2
+        x = 15 y = 2
         cost = 6
         prerequisite = { focus = jg_gen_bank  }
         ai_will_do = { factor = 2 }
@@ -179,7 +184,7 @@ focus_tree = {
     focus = {
         id = jg_gen_shift
         icon = GFX_jg_em_clock
-        x = 18 y = 2
+        x = 17 y = 2
         cost = 6
         prerequisite = { focus = jg_gen_ord  }
         ai_will_do = { factor = 2 }
@@ -188,7 +193,7 @@ focus_tree = {
     focus = {
         id = jg_gen_standards
         icon = GFX_jg_em_pack
-        x = 20 y = 2
+        x = 19 y = 2
         cost = 6
         prerequisite = { focus = jg_gen_ord  }
         ai_will_do = { factor = 2 }
@@ -197,7 +202,7 @@ focus_tree = {
     focus = {
         id = jg_gen_works
         icon = GFX_jg_em_bridge
-        x = 17 y = 3
+        x = 16 y = 3
         cost = 6
         prerequisite = { focus = jg_gen_electric  }
         prerequisite = { focus = jg_gen_shift  }
@@ -207,7 +212,7 @@ focus_tree = {
     focus = {
         id = jg_gen_college
         icon = GFX_jg_em_book
-        x = 25 y = 0
+        x = 24 y = 0
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { add_political_power = 50 add_stability = 0.025 }
@@ -215,7 +220,7 @@ focus_tree = {
     focus = {
         id = jg_gen_lab
         icon = GFX_jg_em_lamp
-        x = 23 y = 1
+        x = 22 y = 1
         cost = 6
         prerequisite = { focus = jg_gen_college  }
         ai_will_do = { factor = 2 }
@@ -224,7 +229,7 @@ focus_tree = {
     focus = {
         id = jg_gen_post
         icon = GFX_jg_em_wire
-        x = 27 y = 1
+        x = 26 y = 1
         cost = 6
         prerequisite = { focus = jg_gen_college  }
         ai_will_do = { factor = 2 }
@@ -233,7 +238,7 @@ focus_tree = {
     focus = {
         id = jg_gen_medic
         icon = GFX_jg_em_heart
-        x = 23 y = 2
+        x = 22 y = 2
         cost = 6
         prerequisite = { focus = jg_gen_lab  }
         ai_will_do = { factor = 2 }
@@ -242,7 +247,7 @@ focus_tree = {
     focus = {
         id = jg_gen_bureau
         icon = GFX_jg_em_camera
-        x = 27 y = 2
+        x = 26 y = 2
         cost = 6
         prerequisite = { focus = jg_gen_post  }
         ai_will_do = { factor = 2 }
@@ -251,7 +256,7 @@ focus_tree = {
     focus = {
         id = jg_gen_uni
         icon = GFX_jg_em_city
-        x = 25 y = 3
+        x = 24 y = 3
         cost = 6
         prerequisite = { focus = jg_gen_medic  }
         prerequisite = { focus = jg_gen_bureau  }
@@ -261,7 +266,7 @@ focus_tree = {
     focus = {
         id = jg_gen_army
         icon = GFX_jg_em_shield
-        x = 17 y = 5
+        x = 16 y = 5
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { army_experience = 25 }
@@ -269,7 +274,7 @@ focus_tree = {
     focus = {
         id = jg_gen_cadets
         icon = GFX_jg_em_book
-        x = 15 y = 6
+        x = 14 y = 6
         cost = 6
         prerequisite = { focus = jg_gen_army  }
         ai_will_do = { factor = 2 }
@@ -278,7 +283,7 @@ focus_tree = {
     focus = {
         id = jg_gen_roads
         icon = GFX_jg_em_mount
-        x = 19 y = 6
+        x = 18 y = 6
         cost = 6
         prerequisite = { focus = jg_gen_army  }
         ai_will_do = { factor = 2 }
@@ -287,7 +292,7 @@ focus_tree = {
     focus = {
         id = jg_gen_reserve
         icon = GFX_jg_em_flag
-        x = 14 y = 7
+        x = 13 y = 7
         cost = 6
         prerequisite = { focus = jg_gen_cadets  }
         mutually_exclusive = { focus = jg_gen_staff  }
@@ -297,7 +302,7 @@ focus_tree = {
     focus = {
         id = jg_gen_staff
         icon = GFX_jg_em_clock
-        x = 16 y = 7
+        x = 15 y = 7
         cost = 6
         prerequisite = { focus = jg_gen_cadets  }
         mutually_exclusive = { focus = jg_gen_reserve  }
@@ -307,7 +312,7 @@ focus_tree = {
     focus = {
         id = jg_gen_depots
         icon = GFX_jg_em_pack
-        x = 19 y = 7
+        x = 18 y = 7
         cost = 6
         prerequisite = { focus = jg_gen_roads  }
         ai_will_do = { factor = 2 }
@@ -316,7 +321,7 @@ focus_tree = {
     focus = {
         id = jg_gen_corps
         icon = GFX_jg_em_shield
-        x = 17 y = 8
+        x = 16 y = 8
         cost = 6
         prerequisite = { focus = jg_gen_reserve focus = jg_gen_staff  }
         prerequisite = { focus = jg_gen_depots  }
@@ -326,7 +331,7 @@ focus_tree = {
     focus = {
         id = jg_gen_sea
         icon = GFX_jg_em_ship
-        x = 23 y = 5
+        x = 22 y = 5
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { navy_experience = 30 }
@@ -334,7 +339,7 @@ focus_tree = {
     focus = {
         id = jg_gen_harbor
         icon = GFX_jg_em_bridge
-        x = 23 y = 6
+        x = 22 y = 6
         cost = 6
         prerequisite = { focus = jg_gen_sea  }
         available = { num_of_naval_factories > 0 }
@@ -345,7 +350,7 @@ focus_tree = {
     focus = {
         id = jg_gen_academy
         icon = GFX_jg_em_wheel
-        x = 23 y = 7
+        x = 22 y = 7
         cost = 6
         prerequisite = { focus = jg_gen_harbor  }
         ai_will_do = { factor = 2 }
@@ -354,7 +359,7 @@ focus_tree = {
     focus = {
         id = jg_gen_air
         icon = GFX_jg_em_balloon
-        x = 27 y = 5
+        x = 26 y = 5
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { air_experience = 30 }
@@ -362,7 +367,7 @@ focus_tree = {
     focus = {
         id = jg_gen_photo
         icon = GFX_jg_em_camera
-        x = 26 y = 6
+        x = 25 y = 6
         cost = 6
         prerequisite = { focus = jg_gen_air  }
         ai_will_do = { factor = 2 }
@@ -371,7 +376,7 @@ focus_tree = {
     focus = {
         id = jg_gen_pilots
         icon = GFX_jg_em_wings
-        x = 28 y = 6
+        x = 27 y = 6
         cost = 6
         prerequisite = { focus = jg_gen_air  }
         ai_will_do = { factor = 2 }
@@ -380,7 +385,7 @@ focus_tree = {
     focus = {
         id = jg_gen_wings
         icon = GFX_jg_em_wings
-        x = 27 y = 7
+        x = 26 y = 7
         cost = 6
         prerequisite = { focus = jg_gen_photo  }
         prerequisite = { focus = jg_gen_pilots  }
@@ -390,7 +395,7 @@ focus_tree = {
     focus = {
         id = jg_gen_links
         icon = GFX_jg_em_wire
-        x = 25 y = 8
+        x = 24 y = 8
         cost = 6
         prerequisite = { focus = jg_gen_academy  }
         prerequisite = { focus = jg_gen_wings  }

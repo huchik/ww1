@@ -2,7 +2,13 @@ focus_tree = {
     id = jg_russia
     default = no
     country = { factor = 0 modifier = { add = 90 original_tag = SOV } }
-    initial_show_position = { x = 8 y = 0 }
+    initial_show_position = { x = 5 y = 0 }
+    shortcut = { name = jg_nav_policy target = jg_path_white scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_works target = jg_sov_industry scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_study target = jg_sov_college scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_land target = jg_sov_army scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_fleet target = jg_sov_sea scroll_wheel_factor = 0.62 }
+    shortcut = { name = jg_nav_civil target = jg_sov_redhq scroll_wheel_factor = 0.62 }
     continuous_focus_position = { x = 30 y = 1240 }
     focus = {
         id = jg_sov_p0
@@ -183,7 +189,7 @@ focus_tree = {
     focus = {
         id = jg_sov_redhq
         icon = GFX_jg_em_lenin
-        x = 3 y = 5
+        x = 9 y = 5
         cost = 3
         available = { has_country_flag = jg_red_side }
         cancel_if_invalid = yes
@@ -193,7 +199,7 @@ focus_tree = {
     focus = {
         id = jg_sov_red1
         icon = GFX_jg_em_star
-        x = 2 y = 6
+        x = 8 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_redhq  }
         ai_will_do = { factor = 2 }
@@ -202,7 +208,7 @@ focus_tree = {
     focus = {
         id = jg_sov_red2
         icon = GFX_jg_em_pack
-        x = 4 y = 6
+        x = 10 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_redhq  }
         ai_will_do = { factor = 2 }
@@ -211,7 +217,7 @@ focus_tree = {
     focus = {
         id = jg_sov_redwin
         icon = GFX_jg_em_field
-        x = 3 y = 7
+        x = 9 y = 7
         cost = 6
         prerequisite = { focus = jg_sov_red1  }
         prerequisite = { focus = jg_sov_red2  }
@@ -223,7 +229,7 @@ focus_tree = {
     focus = {
         id = jg_sov_whitehq
         icon = GFX_jg_em_kolchak
-        x = 9 y = 5
+        x = 3 y = 5
         cost = 3
         available = { has_country_flag = jg_white_side }
         cancel_if_invalid = yes
@@ -233,7 +239,7 @@ focus_tree = {
     focus = {
         id = jg_sov_white1
         icon = GFX_jg_em_shield
-        x = 8 y = 6
+        x = 2 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_whitehq  }
         ai_will_do = { factor = 2 }
@@ -242,7 +248,7 @@ focus_tree = {
     focus = {
         id = jg_sov_white2
         icon = GFX_jg_em_rail
-        x = 10 y = 6
+        x = 4 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_whitehq  }
         ai_will_do = { factor = 2 }
@@ -251,7 +257,7 @@ focus_tree = {
     focus = {
         id = jg_sov_whitewin
         icon = GFX_jg_em_scales
-        x = 9 y = 7
+        x = 3 y = 7
         cost = 6
         prerequisite = { focus = jg_sov_white1  }
         prerequisite = { focus = jg_sov_white2  }
@@ -263,7 +269,7 @@ focus_tree = {
     focus = {
         id = jg_sov_industry
         icon = GFX_jg_em_factory
-        x = 17 y = 0
+        x = 16 y = 0
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { add_political_power = 90 }
@@ -271,7 +277,7 @@ focus_tree = {
     focus = {
         id = jg_sov_bank
         icon = GFX_jg_em_city
-        x = 15 y = 1
+        x = 14 y = 1
         cost = 6
         prerequisite = { focus = jg_sov_industry  }
         ai_will_do = { factor = 2 }
@@ -280,7 +286,7 @@ focus_tree = {
     focus = {
         id = jg_sov_ord
         icon = GFX_jg_em_gear
-        x = 19 y = 1
+        x = 18 y = 1
         cost = 6
         prerequisite = { focus = jg_sov_industry  }
         ai_will_do = { factor = 2 }
@@ -289,7 +295,7 @@ focus_tree = {
     focus = {
         id = jg_sov_farms
         icon = GFX_jg_em_field
-        x = 14 y = 2
+        x = 13 y = 2
         cost = 6
         prerequisite = { focus = jg_sov_bank  }
         ai_will_do = { factor = 2 }
@@ -298,7 +304,7 @@ focus_tree = {
     focus = {
         id = jg_sov_electric
         icon = GFX_jg_em_bolt
-        x = 16 y = 2
+        x = 15 y = 2
         cost = 6
         prerequisite = { focus = jg_sov_bank  }
         ai_will_do = { factor = 2 }
@@ -307,7 +313,7 @@ focus_tree = {
     focus = {
         id = jg_sov_shift
         icon = GFX_jg_em_clock
-        x = 18 y = 2
+        x = 17 y = 2
         cost = 6
         prerequisite = { focus = jg_sov_ord  }
         ai_will_do = { factor = 2 }
@@ -316,7 +322,7 @@ focus_tree = {
     focus = {
         id = jg_sov_standards
         icon = GFX_jg_em_pack
-        x = 20 y = 2
+        x = 19 y = 2
         cost = 6
         prerequisite = { focus = jg_sov_ord  }
         ai_will_do = { factor = 2 }
@@ -325,7 +331,7 @@ focus_tree = {
     focus = {
         id = jg_sov_works
         icon = GFX_jg_em_bridge
-        x = 17 y = 3
+        x = 16 y = 3
         cost = 6
         prerequisite = { focus = jg_sov_electric  }
         prerequisite = { focus = jg_sov_shift  }
@@ -335,7 +341,7 @@ focus_tree = {
     focus = {
         id = jg_sov_college
         icon = GFX_jg_em_book
-        x = 25 y = 0
+        x = 24 y = 0
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { add_political_power = 50 add_stability = 0.025 }
@@ -343,7 +349,7 @@ focus_tree = {
     focus = {
         id = jg_sov_lab
         icon = GFX_jg_em_lamp
-        x = 23 y = 1
+        x = 22 y = 1
         cost = 6
         prerequisite = { focus = jg_sov_college  }
         ai_will_do = { factor = 2 }
@@ -352,7 +358,7 @@ focus_tree = {
     focus = {
         id = jg_sov_post
         icon = GFX_jg_em_wire
-        x = 27 y = 1
+        x = 26 y = 1
         cost = 6
         prerequisite = { focus = jg_sov_college  }
         ai_will_do = { factor = 2 }
@@ -361,7 +367,7 @@ focus_tree = {
     focus = {
         id = jg_sov_medic
         icon = GFX_jg_em_heart
-        x = 23 y = 2
+        x = 22 y = 2
         cost = 6
         prerequisite = { focus = jg_sov_lab  }
         ai_will_do = { factor = 2 }
@@ -370,7 +376,7 @@ focus_tree = {
     focus = {
         id = jg_sov_bureau
         icon = GFX_jg_em_camera
-        x = 27 y = 2
+        x = 26 y = 2
         cost = 6
         prerequisite = { focus = jg_sov_post  }
         ai_will_do = { factor = 2 }
@@ -379,7 +385,7 @@ focus_tree = {
     focus = {
         id = jg_sov_uni
         icon = GFX_jg_em_city
-        x = 25 y = 3
+        x = 24 y = 3
         cost = 6
         prerequisite = { focus = jg_sov_medic  }
         prerequisite = { focus = jg_sov_bureau  }
@@ -389,7 +395,7 @@ focus_tree = {
     focus = {
         id = jg_sov_army
         icon = GFX_jg_em_shield
-        x = 17 y = 5
+        x = 16 y = 5
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { army_experience = 25 }
@@ -397,7 +403,7 @@ focus_tree = {
     focus = {
         id = jg_sov_cadets
         icon = GFX_jg_em_book
-        x = 15 y = 6
+        x = 14 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_army  }
         ai_will_do = { factor = 2 }
@@ -406,7 +412,7 @@ focus_tree = {
     focus = {
         id = jg_sov_roads
         icon = GFX_jg_em_mount
-        x = 19 y = 6
+        x = 18 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_army  }
         ai_will_do = { factor = 2 }
@@ -415,7 +421,7 @@ focus_tree = {
     focus = {
         id = jg_sov_reserve
         icon = GFX_jg_em_flag
-        x = 14 y = 7
+        x = 13 y = 7
         cost = 6
         prerequisite = { focus = jg_sov_cadets  }
         mutually_exclusive = { focus = jg_sov_staff  }
@@ -425,7 +431,7 @@ focus_tree = {
     focus = {
         id = jg_sov_staff
         icon = GFX_jg_em_clock
-        x = 16 y = 7
+        x = 15 y = 7
         cost = 6
         prerequisite = { focus = jg_sov_cadets  }
         mutually_exclusive = { focus = jg_sov_reserve  }
@@ -435,7 +441,7 @@ focus_tree = {
     focus = {
         id = jg_sov_depots
         icon = GFX_jg_em_pack
-        x = 19 y = 7
+        x = 18 y = 7
         cost = 6
         prerequisite = { focus = jg_sov_roads  }
         ai_will_do = { factor = 2 }
@@ -444,7 +450,7 @@ focus_tree = {
     focus = {
         id = jg_sov_corps
         icon = GFX_jg_em_shield
-        x = 17 y = 8
+        x = 16 y = 8
         cost = 6
         prerequisite = { focus = jg_sov_reserve focus = jg_sov_staff  }
         prerequisite = { focus = jg_sov_depots  }
@@ -454,7 +460,7 @@ focus_tree = {
     focus = {
         id = jg_sov_sea
         icon = GFX_jg_em_ship
-        x = 23 y = 5
+        x = 22 y = 5
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { navy_experience = 30 }
@@ -462,7 +468,7 @@ focus_tree = {
     focus = {
         id = jg_sov_harbor
         icon = GFX_jg_em_bridge
-        x = 23 y = 6
+        x = 22 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_sea  }
         available = { num_of_naval_factories > 0 }
@@ -473,7 +479,7 @@ focus_tree = {
     focus = {
         id = jg_sov_academy
         icon = GFX_jg_em_wheel
-        x = 23 y = 7
+        x = 22 y = 7
         cost = 6
         prerequisite = { focus = jg_sov_harbor  }
         ai_will_do = { factor = 2 }
@@ -482,7 +488,7 @@ focus_tree = {
     focus = {
         id = jg_sov_air
         icon = GFX_jg_em_balloon
-        x = 27 y = 5
+        x = 26 y = 5
         cost = 6
         ai_will_do = { factor = 2 }
         completion_reward = { air_experience = 30 }
@@ -490,7 +496,7 @@ focus_tree = {
     focus = {
         id = jg_sov_photo
         icon = GFX_jg_em_camera
-        x = 26 y = 6
+        x = 25 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_air  }
         ai_will_do = { factor = 2 }
@@ -499,7 +505,7 @@ focus_tree = {
     focus = {
         id = jg_sov_pilots
         icon = GFX_jg_em_wings
-        x = 28 y = 6
+        x = 27 y = 6
         cost = 6
         prerequisite = { focus = jg_sov_air  }
         ai_will_do = { factor = 2 }
@@ -508,7 +514,7 @@ focus_tree = {
     focus = {
         id = jg_sov_wings
         icon = GFX_jg_em_wings
-        x = 27 y = 7
+        x = 26 y = 7
         cost = 6
         prerequisite = { focus = jg_sov_photo  }
         prerequisite = { focus = jg_sov_pilots  }
@@ -518,7 +524,7 @@ focus_tree = {
     focus = {
         id = jg_sov_links
         icon = GFX_jg_em_wire
-        x = 25 y = 8
+        x = 24 y = 8
         cost = 6
         prerequisite = { focus = jg_sov_academy  }
         prerequisite = { focus = jg_sov_wings  }

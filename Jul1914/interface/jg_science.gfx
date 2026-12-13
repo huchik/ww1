@@ -237,5 +237,5 @@ spriteTypes = {
     spriteType = { name = "GFX_jg_res_mine3_medium" texturefile = "gfx/interface/july/science_bolt.dds" }
     spriteType = { name = "GFX_jg_res_mine4_medium" texturefile = "gfx/interface/july/science_bolt.dds" }
     spriteType = { name = "GFX_jg_res_mine5_medium" texturefile = "gfx/interface/july/science_bolt.dds" }
-    spriteType = { name = "GFX_jg_science_wall" texturefile = "gfx/interface/tiles/tiled_focus_bg.dds" }
+    spriteType = { name = "GFX_jg_science_wall" texturefile = "gfx/interface/july/jg_science_wall.dds" }
 }
