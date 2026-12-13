@@ -4,4 +4,24 @@ characters = {
         portraits = { civilian = { large = GFX_jg_renner } }
         country_leader = { ideology = socialism expire = "1950.12.31" }
     }
+    jg_hrushevsky = {
+        name = jg_hrushevsky
+        portraits = { civilian = { large = GFX_jg_hrushevsky } }
+        country_leader = { ideology = socialism expire = "1950.12.31" }
+    }
+    jg_smetona = {
+        name = jg_smetona
+        portraits = { civilian = { large = GFX_jg_smetona } }
+        country_leader = { ideology = conservatism expire = "1950.12.31" }
+    }
+    jg_ulmanis = {
+        name = jg_ulmanis
+        portraits = { civilian = { large = GFX_jg_ulmanis } }
+        country_leader = { ideology = liberalism expire = "1950.12.31" }
+    }
+    jg_pats = {
+        name = jg_pats
+        portraits = { civilian = { large = GFX_jg_pats } }
+        country_leader = { ideology = conservatism expire = "1950.12.31" }
+    }
 }

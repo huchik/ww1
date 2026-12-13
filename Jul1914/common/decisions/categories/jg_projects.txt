@@ -1,0 +1,5 @@
+jg_projects = {
+    icon = jg
+    priority = 95
+    visible = { has_capitulated = no }
+}

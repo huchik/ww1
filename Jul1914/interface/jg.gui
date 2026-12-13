@@ -1441,6 +1441,46 @@ guiTypes = {
             format = center alwaystransparent = yes
         }
         instantTextBoxType = {
+            name = "jg_report_cancelled" orientation = upper_left position = { x = 5 y = 499 }
+            font = "hoi_16mbs" text = "jg_report_cancelled" maxWidth = 540 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_report_speech" orientation = upper_left position = { x = 5 y = 499 }
+            font = "hoi_16mbs" text = "jg_report_speech" maxWidth = 540 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_report_pact" orientation = upper_left position = { x = 5 y = 499 }
+            font = "hoi_16mbs" text = "jg_report_pact" maxWidth = 540 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_report_quiet" orientation = upper_left position = { x = 5 y = 499 }
+            font = "hoi_16mbs" text = "jg_report_quiet" maxWidth = 540 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_report_station" orientation = upper_left position = { x = 5 y = 499 }
+            font = "hoi_16mbs" text = "jg_report_station" maxWidth = 540 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_report_late" orientation = upper_left position = { x = 5 y = 499 }
+            font = "hoi_16mbs" text = "jg_report_late" maxWidth = 540 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_report_travel" orientation = upper_left position = { x = 5 y = 499 }
+            font = "hoi_16mbs" text = "jg_report_travel" maxWidth = 540 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_report_offer" orientation = upper_left position = { x = 5 y = 499 }
+            font = "hoi_16mbs" text = "jg_report_offer" maxWidth = 540 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
             name = "jg_papers_foot"
             orientation = upper_left
             position = { x = 5 y = 499 }

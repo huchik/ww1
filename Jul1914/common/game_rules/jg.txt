@@ -78,6 +78,11 @@ jg_october = {
         text = jg_rule_october_MANUAL
         desc = jg_rule_october_MANUAL_desc
     }
+    option = {
+        name = PEACE
+        text = jg_rule_october_PEACE
+        desc = jg_rule_october_PEACE_desc
+    }
 }
 
 jg_italy_date = {

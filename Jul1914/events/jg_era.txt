@@ -554,3 +554,257 @@ country_event = {
         clr_country_flag = jg_women_pending
     }
 }
+
+country_event = {
+    id = era.64
+    title = era.64.t
+    desc = era.64.d
+    picture = GFX_jg_passengers
+    is_triggered_only = yes
+    option = {
+        name = era.64.a
+        ai_chance = { factor = 80 }
+        custom_effect_tooltip = jg_wagon_now_tt
+        hidden_effect = { jg_wagon_depart = yes }
+    }
+    option = {
+        name = era.64.b
+        ai_chance = { factor = 20 modifier = { factor = 0 is_historical_focus_on = yes } }
+        custom_effect_tooltip = jg_wagon_late_tt
+        add_political_power = 20
+        hidden_effect = {
+            set_global_flag = jg_wagon_late
+            jg_wagon_depart = yes
+        }
+    }
+}
+country_event = {
+    id = era.65
+    title = era.65.t
+    desc = era.65.d
+    picture = GFX_jg_stockholm
+    is_triggered_only = yes
+    option = {
+        name = era.65.a
+        trigger = { jg_wagon_open = yes }
+        ai_chance = { factor = 60 }
+        custom_effect_tooltip = jg_wagon_red_tt
+        if = {
+            limit = { jg_wagon_open = yes }
+            add_popularity = { ideology = communism popularity = 0.06 }
+            add_stability = -0.03
+            add_political_power = 25
+            hidden_effect = {
+                set_global_flag = jg_wagon_speech
+                jg_wagon_arrive = yes
+            }
+        }
+        else = { clr_global_flag = jg_wagon_station set_global_flag = jg_wagon_cancelled }
+    }
+    option = {
+        name = era.65.b
+        trigger = { jg_wagon_open = yes has_political_power > 34 }
+        ai_chance = { factor = 25 modifier = { factor = 0 is_historical_focus_on = yes } }
+        custom_effect_tooltip = jg_wagon_white_tt
+        if = {
+            limit = { jg_wagon_open = yes has_political_power > 34 }
+            add_political_power = -35
+            add_stability = 0.03
+            hidden_effect = {
+                set_global_flag = jg_wagon_pact
+                jg_wagon_arrive = yes
+            }
+        }
+        else = { clr_global_flag = jg_wagon_station set_global_flag = jg_wagon_cancelled }
+    }
+    option = {
+        name = era.65.c
+        ai_chance = { factor = 15 modifier = { factor = 0 is_historical_focus_on = yes jg_wagon_open = yes } }
+        hidden_effect = {
+            if = {
+                limit = { jg_wagon_open = yes }
+                set_global_flag = jg_wagon_quiet
+                jg_wagon_arrive = yes
+            }
+            else = { clr_global_flag = jg_wagon_station set_global_flag = jg_wagon_cancelled }
+        }
+    }
+}
+news_event = {
+    id = era.66
+    title = era.66.t
+    desc = era.66.d
+    picture = GFX_jg_stockholm
+    is_triggered_only = yes
+    major = yes
+    option = { name = era.66.a }
+}
+
+country_event = {
+    id = era.67
+    title = era.67.t
+    desc = era.67.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    timeout_days = 14
+    option = {
+        name = era.67.a
+        custom_effect_tooltip = jg_unity_tt
+        hidden_effect = {
+            clr_country_flag = jg_congress_prompt
+            clr_country_flag = jg_october_crisis
+            if = {
+                limit = { tag = SOV has_civil_war = no jg_split_allowed = yes NOT = { has_global_flag = jg_revolution } }
+                set_global_flag = jg_compromise
+                set_global_flag = jg_constitution
+                add_stability = 0.05
+                add_political_power = -25
+                news_event = { id = era.73 }
+            }
+        }
+    }
+    option = {
+        name = era.67.b
+        trigger = { has_country_flag = jg_october_crisis jg_split_allowed = yes jg_civil_ready = yes has_game_rule = { rule = jg_october option = AUTO } }
+        custom_effect_tooltip = jg_split_tt
+        hidden_effect = {
+            clr_country_flag = jg_congress_prompt
+            clr_country_flag = jg_october_crisis
+            jg_revolt_red = yes
+        }
+    }
+    option = {
+        name = era.67.c
+        trigger = { NOT = { has_country_flag = jg_october_crisis } }
+        hidden_effect = {
+            clr_country_flag = jg_congress_prompt
+            clr_country_flag = jg_october_crisis
+        }
+    }
+}
+
+country_event = {
+    id = era.68
+    title = era.68.t
+    desc = era.68.d
+    picture = GFX_jg_brest_delegates
+    is_triggered_only = yes
+    timeout_days = 14
+    option = {
+        name = era.68.c
+        ai_chance = { factor = 10 modifier = { factor = 0 is_historical_focus_on = yes } }
+        custom_effect_tooltip = jg_reject_tt
+        hidden_effect = {
+            jg_brest_break = yes
+        }
+    }
+    option = {
+        name = era.68.a
+        trigger = { has_global_flag = jg_brest_talks jg_brest_valid = yes }
+        ai_chance = { factor = 65 }
+        custom_effect_tooltip = jg_offer_tt
+        hidden_effect = {
+            if = { limit = { has_global_flag = jg_brest_talks jg_brest_valid = yes } SOV = { country_event = { id = era.69 } } }
+        }
+    }
+    option = {
+        name = era.68.b
+        trigger = { has_global_flag = jg_brest_talks jg_brest_valid = yes }
+        ai_chance = { factor = 25 modifier = { factor = 0 is_historical_focus_on = yes } }
+        custom_effect_tooltip = jg_offer_tt
+        hidden_effect = {
+            if = { limit = { has_global_flag = jg_brest_talks jg_brest_valid = yes } SOV = { country_event = { id = era.70 } } }
+        }
+    }
+}
+
+country_event = {
+    id = era.69
+    title = era.69.t
+    desc = era.69.d
+    picture = GFX_jg_brest_table
+    is_triggered_only = yes
+    timeout_days = 14
+    option = {
+        name = era.69.c
+        ai_chance = { factor = 10 modifier = { factor = 0 is_historical_focus_on = yes } }
+        custom_effect_tooltip = jg_reject_tt
+        hidden_effect = {
+            jg_brest_break = yes
+        }
+    }
+    option = {
+        name = era.69.a
+        trigger = { has_global_flag = jg_brest_talks jg_brest_valid = yes }
+        ai_chance = { factor = 25 }
+        custom_effect_tooltip = jg_strict_tt
+        hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_brest_talks jg_brest_valid = yes }
+                jg_east_exit = yes
+                jg_brest_land = yes
+                news_event = { id = july.28 }
+            }
+        }
+    }
+}
+
+country_event = {
+    id = era.70
+    title = era.70.t
+    desc = era.70.d
+    picture = GFX_jg_brest_table
+    is_triggered_only = yes
+    timeout_days = 14
+    option = {
+        name = era.70.c
+        ai_chance = { factor = 10 modifier = { factor = 0 is_historical_focus_on = yes } }
+        custom_effect_tooltip = jg_reject_tt
+        hidden_effect = {
+            jg_brest_break = yes
+        }
+    }
+    option = {
+        name = era.70.a
+        trigger = { has_global_flag = jg_brest_talks jg_brest_valid = yes }
+        ai_chance = { factor = 85 }
+        custom_effect_tooltip = jg_soft_tt
+        hidden_effect = {
+            if = {
+                limit = { has_global_flag = jg_brest_talks jg_brest_valid = yes }
+                jg_east_exit = yes
+                news_event = { id = era.71 }
+            }
+        }
+    }
+}
+
+news_event = {
+    id = era.71
+    title = era.71.t
+    desc = era.71.d
+    picture = GFX_jg_brest_table
+    is_triggered_only = yes
+    major = yes
+    option = { name = era.71.a }
+}
+
+news_event = {
+    id = era.72
+    title = era.72.t
+    desc = era.72.d
+    picture = GFX_jg_brest_delegates
+    is_triggered_only = yes
+    major = yes
+    option = { name = era.72.a }
+}
+
+news_event = {
+    id = era.73
+    title = era.73.t
+    desc = era.73.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    major = yes
+    option = { name = era.73.a }
+}

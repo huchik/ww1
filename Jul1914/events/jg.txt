@@ -208,7 +208,7 @@ news_event = {
     id = july.28
     title = july.28.t
     desc = july.28.d
-    picture = GFX_jg_news_peace
+    picture = GFX_jg_brest_table
     is_triggered_only = yes
     major = yes
     option = { name = july.28.a }
@@ -368,24 +368,24 @@ country_event = {
     }
     option = {
         name = july.70.red
-        trigger = { tag = SOV is_ai = no jg_civil_ready = yes }
+        trigger = { tag = SOV is_ai = no jg_civil_ready = yes jg_split_allowed = yes }
         custom_effect_tooltip = jg_choose_red_tt
         hidden_effect = {
             clr_country_flag = jg_civil_prompt
             if = {
-                limit = { tag = SOV is_ai = no jg_civil_ready = yes }
+                limit = { tag = SOV is_ai = no jg_civil_ready = yes jg_split_allowed = yes }
                 jg_revolt_red = yes
             }
         }
     }
     option = {
         name = july.70.white
-        trigger = { tag = SOV is_ai = no jg_civil_ready = yes }
+        trigger = { tag = SOV is_ai = no jg_civil_ready = yes jg_split_allowed = yes }
         custom_effect_tooltip = jg_choose_white_tt
         hidden_effect = {
             clr_country_flag = jg_civil_prompt
             if = {
-                limit = { tag = SOV is_ai = no jg_civil_ready = yes }
+                limit = { tag = SOV is_ai = no jg_civil_ready = yes jg_split_allowed = yes }
                 jg_revolt_white = yes
             }
         }

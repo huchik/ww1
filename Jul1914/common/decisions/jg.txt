@@ -1,10 +1,39 @@
 jg_council = {
+    jg_congress = {
+        icon = jg_civic_peace
+        allowed = { original_tag = SOV }
+        visible = { jg_congress_ready = yes }
+        available = { is_ai = no jg_congress_ready = yes }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = {
+            if = {
+                limit = { jg_congress_ready = yes }
+                set_country_flag = { flag = jg_congress_prompt days = 16 }
+                country_event = { id = era.67 }
+            }
+        }
+    }
+    jg_brest = {
+        icon = jg_civic_pen
+        allowed = { OR = { original_tag = SOV original_tag = GER } }
+        visible = { is_ai = no OR = { tag = SOV tag = GER } jg_brest_valid = yes }
+        available = {
+            is_ai = no
+            custom_trigger_tooltip = { tooltip = jg_brest_wait_tt jg_brest_open = yes }
+        }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { if = { limit = { jg_brest_open = yes } jg_brest_start = yes } }
+    }
     jg_manual_civil = {
         icon = jg_war
         allowed = { original_tag = SOV }
         visible = {
             is_ai = no
             tag = SOV
+            jg_split_allowed = yes
+            NOT = { has_country_flag = jg_congress_prompt }
             NOT = { has_global_flag = jg_revolution }
             NOT = { has_country_flag = jg_civil_prompt }
         }
@@ -16,7 +45,7 @@ jg_council = {
         ai_will_do = { factor = 0 }
         complete_effect = {
             if = {
-                limit = { tag = SOV is_ai = no jg_civil_ready = yes NOT = { has_country_flag = jg_civil_prompt } }
+                limit = { tag = SOV is_ai = no jg_civil_ready = yes jg_split_allowed = yes NOT = { has_country_flag = jg_congress_prompt } NOT = { has_country_flag = jg_civil_prompt } }
                 set_country_flag = { flag = jg_civil_prompt days = 16 }
                 country_event = { id = july.70 }
             }

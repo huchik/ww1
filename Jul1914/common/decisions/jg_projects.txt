@@ -1,0 +1,2489 @@
+jg_projects = {
+    jg_local_SOV_1 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = SOV }
+        visible = { tag = SOV }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SOV_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = SOV }
+        visible = { tag = SOV }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_GER_1 = {
+        icon = jg_civic_lamp
+        allowed = { original_tag = GER }
+        visible = { tag = GER }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_GER_2 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = GER }
+        visible = { tag = GER }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_FRA_1 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = FRA }
+        visible = { tag = FRA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_FRA_2 = {
+        icon = jg_civic_book
+        allowed = { original_tag = FRA }
+        visible = { tag = FRA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ENG_1 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = ENG }
+        visible = { tag = ENG }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ENG_2 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = ENG }
+        visible = { tag = ENG }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.05 }
+        complete_effect = { add_stability = 0.03 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_AUS_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = AUS }
+        visible = { tag = AUS }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_AUS_2 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = AUS }
+        visible = { tag = AUS }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SER_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = SER }
+        visible = { tag = SER }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SER_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = SER }
+        visible = { tag = SER }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BEL_1 = {
+        icon = jg_civic_factory
+        allowed = { original_tag = BEL }
+        visible = { tag = BEL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BEL_2 = {
+        icon = jg_civic_city
+        allowed = { original_tag = BEL }
+        visible = { tag = BEL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.14 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ITA_1 = {
+        icon = jg_civic_factory
+        allowed = { original_tag = ITA }
+        visible = { tag = ITA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ITA_2 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = ITA }
+        visible = { tag = ITA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_TUR_1 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = TUR }
+        visible = { tag = TUR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_TUR_2 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = TUR }
+        visible = { tag = TUR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_USA_1 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = USA }
+        visible = { tag = USA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_USA_2 = {
+        icon = jg_civic_lamp
+        allowed = { original_tag = USA }
+        visible = { tag = USA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_JAP_1 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = JAP }
+        visible = { tag = JAP }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_JAP_2 = {
+        icon = jg_civic_book
+        allowed = { original_tag = JAP }
+        visible = { tag = JAP }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BUL_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = BUL }
+        visible = { tag = BUL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BUL_2 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = BUL }
+        visible = { tag = BUL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ROM_1 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = ROM }
+        visible = { tag = ROM }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ROM_2 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = ROM }
+        visible = { tag = ROM }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_GRE_1 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = GRE }
+        visible = { tag = GRE }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_GRE_2 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = GRE }
+        visible = { tag = GRE }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_MNT_1 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = MNT }
+        visible = { tag = MNT }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_MNT_2 = {
+        icon = jg_civic_wheel
+        allowed = { original_tag = MNT }
+        visible = { tag = MNT }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.2 supply_consumption_factor = -0.05 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_LUX_1 = {
+        icon = jg_civic_factory
+        allowed = { original_tag = LUX }
+        visible = { tag = LUX }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_LUX_2 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = LUX }
+        visible = { tag = LUX }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_HOL_1 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = HOL }
+        visible = { tag = HOL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_HOL_2 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = HOL }
+        visible = { tag = HOL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SWI_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = SWI }
+        visible = { tag = SWI }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SWI_2 = {
+        icon = jg_civic_lamp
+        allowed = { original_tag = SWI }
+        visible = { tag = SWI }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_DEN_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = DEN }
+        visible = { tag = DEN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_DEN_2 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = DEN }
+        visible = { tag = DEN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_NOR_1 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = NOR }
+        visible = { tag = NOR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_NOR_2 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = NOR }
+        visible = { tag = NOR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SWE_1 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = SWE }
+        visible = { tag = SWE }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SWE_2 = {
+        icon = jg_civic_lamp
+        allowed = { original_tag = SWE }
+        visible = { tag = SWE }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SPR_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = SPR }
+        visible = { tag = SPR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.05 }
+        complete_effect = { add_stability = 0.03 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SPR_2 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = SPR }
+        visible = { tag = SPR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_POR_1 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = POR }
+        visible = { tag = POR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_POR_2 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = POR }
+        visible = { tag = POR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_POL_1 = {
+        icon = jg_civic_book
+        allowed = { original_tag = POL }
+        visible = { tag = POL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_POL_2 = {
+        icon = jg_civic_factory
+        allowed = { original_tag = POL }
+        visible = { tag = POL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_FIN_1 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = FIN }
+        visible = { tag = FIN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_FIN_2 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = FIN }
+        visible = { tag = FIN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_HUN_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = HUN }
+        visible = { tag = HUN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_HUN_2 = {
+        icon = jg_civic_city
+        allowed = { original_tag = HUN }
+        visible = { tag = HUN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.14 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CZE_1 = {
+        icon = jg_civic_lamp
+        allowed = { original_tag = CZE }
+        visible = { tag = CZE }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CZE_2 = {
+        icon = jg_civic_factory
+        allowed = { original_tag = CZE }
+        visible = { tag = CZE }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ALB_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = ALB }
+        visible = { tag = ALB }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ALB_2 = {
+        icon = jg_civic_wheel
+        allowed = { original_tag = ALB }
+        visible = { tag = ALB }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.2 supply_consumption_factor = -0.05 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ZKL_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = ZKL }
+        visible = { tag = ZKL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ZKL_2 = {
+        icon = jg_civic_book
+        allowed = { original_tag = ZKL }
+        visible = { tag = ZKL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CHI_1 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = CHI }
+        visible = { tag = CHI }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CHI_2 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = CHI }
+        visible = { tag = CHI }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_KOR_1 = {
+        icon = jg_civic_book
+        allowed = { original_tag = KOR }
+        visible = { tag = KOR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_KOR_2 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = KOR }
+        visible = { tag = KOR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_MON_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = MON }
+        visible = { tag = MON }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_MON_2 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = MON }
+        visible = { tag = MON }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_TIB_1 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = TIB }
+        visible = { tag = TIB }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_TIB_2 = {
+        icon = jg_civic_book
+        allowed = { original_tag = TIB }
+        visible = { tag = TIB }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SIA_1 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = SIA }
+        visible = { tag = SIA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SIA_2 = {
+        icon = jg_civic_book
+        allowed = { original_tag = SIA }
+        visible = { tag = SIA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_RAJ_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = RAJ }
+        visible = { tag = RAJ }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.05 }
+        complete_effect = { add_stability = 0.03 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_RAJ_2 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = RAJ }
+        visible = { tag = RAJ }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_NEP_1 = {
+        icon = jg_civic_wheel
+        allowed = { original_tag = NEP }
+        visible = { tag = NEP }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.2 supply_consumption_factor = -0.05 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_NEP_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = NEP }
+        visible = { tag = NEP }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BHU_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = BHU }
+        visible = { tag = BHU }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BHU_2 = {
+        icon = jg_civic_wheel
+        allowed = { original_tag = BHU }
+        visible = { tag = BHU }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.2 supply_consumption_factor = -0.05 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_AFG_1 = {
+        icon = jg_civic_book
+        allowed = { original_tag = AFG }
+        visible = { tag = AFG }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_AFG_2 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = AFG }
+        visible = { tag = AFG }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_PER_1 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = PER }
+        visible = { tag = PER }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_PER_2 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = PER }
+        visible = { tag = PER }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_OMA_1 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = OMA }
+        visible = { tag = OMA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_OMA_2 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = OMA }
+        visible = { tag = OMA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SAU_1 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = SAU }
+        visible = { tag = SAU }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SAU_2 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = SAU }
+        visible = { tag = SAU }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_EGY_1 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = EGY }
+        visible = { tag = EGY }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_EGY_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = EGY }
+        visible = { tag = EGY }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_MOR_1 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = MOR }
+        visible = { tag = MOR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_MOR_2 = {
+        icon = jg_civic_wheel
+        allowed = { original_tag = MOR }
+        visible = { tag = MOR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.2 supply_consumption_factor = -0.05 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ETH_1 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = ETH }
+        visible = { tag = ETH }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ETH_2 = {
+        icon = jg_civic_book
+        allowed = { original_tag = ETH }
+        visible = { tag = ETH }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_AFA_1 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = AFA }
+        visible = { tag = AFA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_AFA_2 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = AFA }
+        visible = { tag = AFA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_LIB_1 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = LIB }
+        visible = { tag = LIB }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_LIB_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = LIB }
+        visible = { tag = LIB }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SAF_1 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = SAF }
+        visible = { tag = SAF }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_SAF_2 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = SAF }
+        visible = { tag = SAF }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.05 }
+        complete_effect = { add_stability = 0.03 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CAN_1 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = CAN }
+        visible = { tag = CAN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CAN_2 = {
+        icon = jg_civic_field
+        allowed = { original_tag = CAN }
+        visible = { tag = CAN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_AST_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = AST }
+        visible = { tag = AST }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_AST_2 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = AST }
+        visible = { tag = AST }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_NZL_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = NZL }
+        visible = { tag = NZL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_NZL_2 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = NZL }
+        visible = { tag = NZL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_MEX_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = MEX }
+        visible = { tag = MEX }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_MEX_2 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = MEX }
+        visible = { tag = MEX }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CUB_1 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = CUB }
+        visible = { tag = CUB }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CUB_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = CUB }
+        visible = { tag = CUB }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_HAI_1 = {
+        icon = jg_civic_wheel
+        allowed = { original_tag = HAI }
+        visible = { tag = HAI }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.2 supply_consumption_factor = -0.05 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_HAI_2 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = HAI }
+        visible = { tag = HAI }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_DOM_1 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = DOM }
+        visible = { tag = DOM }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_DOM_2 = {
+        icon = jg_civic_city
+        allowed = { original_tag = DOM }
+        visible = { tag = DOM }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.14 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_GUA_1 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = GUA }
+        visible = { tag = GUA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_GUA_2 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = GUA }
+        visible = { tag = GUA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_HON_1 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = HON }
+        visible = { tag = HON }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_HON_2 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = HON }
+        visible = { tag = HON }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ELS_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = ELS }
+        visible = { tag = ELS }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ELS_2 = {
+        icon = jg_civic_book
+        allowed = { original_tag = ELS }
+        visible = { tag = ELS }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_NIC_1 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = NIC }
+        visible = { tag = NIC }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_NIC_2 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = NIC }
+        visible = { tag = NIC }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_COS_1 = {
+        icon = jg_civic_book
+        allowed = { original_tag = COS }
+        visible = { tag = COS }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_COS_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = COS }
+        visible = { tag = COS }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_PAN_1 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = PAN }
+        visible = { tag = PAN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_PAN_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = PAN }
+        visible = { tag = PAN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_COL_1 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = COL }
+        visible = { tag = COL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_COL_2 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = COL }
+        visible = { tag = COL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_VEN_1 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = VEN }
+        visible = { tag = VEN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_VEN_2 = {
+        icon = jg_civic_wheel
+        allowed = { original_tag = VEN }
+        visible = { tag = VEN }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.2 supply_consumption_factor = -0.05 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ECU_1 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = ECU }
+        visible = { tag = ECU }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ECU_2 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = ECU }
+        visible = { tag = ECU }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_PRU_1 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = PRU }
+        visible = { tag = PRU }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_PRU_2 = {
+        icon = jg_civic_lamp
+        allowed = { original_tag = PRU }
+        visible = { tag = PRU }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BOL_1 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = BOL }
+        visible = { tag = BOL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BOL_2 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = BOL }
+        visible = { tag = BOL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_PAR_1 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = PAR }
+        visible = { tag = PAR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_PAR_2 = {
+        icon = jg_civic_bridge
+        allowed = { original_tag = PAR }
+        visible = { tag = PAR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.12 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CHL_1 = {
+        icon = jg_civic_gear
+        allowed = { original_tag = CHL }
+        visible = { tag = CHL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { local_resources_factor = 0.15 production_factory_efficiency_gain_factor = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_CHL_2 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = CHL }
+        visible = { tag = CHL }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BRA_1 = {
+        icon = jg_civic_pen
+        allowed = { original_tag = BRA }
+        visible = { tag = BRA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.10 production_speed_buildings_factor = 0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_BRA_2 = {
+        icon = jg_civic_heart
+        allowed = { original_tag = BRA }
+        visible = { tag = BRA }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { monthly_population = 0.15 }
+        complete_effect = { add_stability = 0.025 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_URG_1 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = URG }
+        visible = { tag = URG }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.05 }
+        complete_effect = { add_stability = 0.03 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_URG_2 = {
+        icon = jg_civic_field
+        allowed = { original_tag = URG }
+        visible = { tag = URG }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ARG_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = ARG }
+        visible = { tag = ARG }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_ARG_2 = {
+        icon = jg_civic_scales
+        allowed = { original_tag = ARG }
+        visible = { tag = ARG }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_factory = 0.05 }
+        complete_effect = { add_stability = 0.03 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_UKR_1 = {
+        icon = jg_civic_field
+        allowed = { original_tag = UKR }
+        visible = { tag = UKR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { consumer_goods_factor = -0.07 }
+        complete_effect = { add_stability = 0.015 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_UKR_2 = {
+        icon = jg_civic_lamp
+        allowed = { original_tag = UKR }
+        visible = { tag = UKR }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 45
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.08 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 120 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_LIT_1 = {
+        icon = jg_civic_wire
+        allowed = { original_tag = LIT }
+        visible = { tag = LIT }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 30
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.035 political_power_gain = 0.07 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_LIT_2 = {
+        icon = jg_civic_pack
+        allowed = { original_tag = LIT }
+        visible = { tag = LIT }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.12 consumer_goods_factor = -0.06 }
+        complete_effect = { hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_LAT_1 = {
+        icon = jg_civic_ship
+        allowed = { original_tag = LAT }
+        visible = { tag = LAT }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { industrial_capacity_dockyard = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 8 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_LAT_2 = {
+        icon = jg_civic_city
+        allowed = { original_tag = LAT }
+        visible = { tag = LAT }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_industrial_complex_factor = 0.14 }
+        complete_effect = { add_stability = 0.02 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_EST_1 = {
+        icon = jg_civic_book
+        allowed = { original_tag = EST }
+        visible = { tag = EST }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 35
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { research_speed_factor = 0.05 }
+        complete_effect = { add_stability = 0.01 hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_local_EST_2 = {
+        icon = jg_civic_rail
+        allowed = { original_tag = EST }
+        visible = { tag = EST }
+        available = { has_capitulated = no custom_trigger_tooltip = { tooltip = jg_projects_free NOT = { has_country_flag = jg_project_busy } } }
+        cost = 40
+        fire_only_once = yes
+        days_remove = 180
+        modifier = { production_speed_infrastructure_factor = 0.18 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 5 } hidden_effect = { set_country_flag = { flag = jg_project_busy days = 60 } } }
+        ai_will_do = {
+            factor = 6
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_civic_seaport = {
+        icon = jg_civic_ship
+        visible = { any_owned_state = { is_coastal = yes is_controlled_by = ROOT } }
+        available = { has_capitulated = no any_owned_state = { is_coastal = yes is_controlled_by = ROOT } }
+        cost = 30
+        days_re_enable = 365
+        days_remove = 90
+        modifier = { industrial_capacity_dockyard = 0.08 }
+        complete_effect = { add_equipment_to_stockpile = { type = convoy_1 amount = 4 } }
+        ai_will_do = {
+            factor = 2
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_civic_inland = {
+        icon = jg_civic_wheel
+        visible = { NOT = { any_owned_state = { is_coastal = yes is_controlled_by = ROOT } } }
+        available = { has_capitulated = no NOT = { any_owned_state = { is_coastal = yes is_controlled_by = ROOT } } }
+        cost = 30
+        days_re_enable = 365
+        days_remove = 90
+        modifier = { production_speed_infrastructure_factor = 0.12 }
+        complete_effect = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 3 } }
+        ai_will_do = {
+            factor = 2
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_civic_neutral = {
+        icon = jg_civic_peace
+        visible = { has_war = no is_in_faction = no is_subject = no }
+        available = { has_capitulated = no has_war = no is_in_faction = no is_subject = no }
+        cost = 35
+        days_re_enable = 365
+        days_remove = 90
+        modifier = { political_power_gain = 0.10 }
+        complete_effect = { add_stability = 0.015 }
+        ai_will_do = {
+            factor = 2
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_civic_allies = {
+        icon = jg_civic_rail
+        visible = { is_in_faction = yes }
+        available = { has_capitulated = no is_in_faction = yes }
+        cost = 30
+        days_re_enable = 365
+        days_remove = 90
+        modifier = { supply_consumption_factor = -0.05 }
+        complete_effect = { army_experience = 3 }
+        ai_will_do = {
+            factor = 2
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_civic_wartime = {
+        icon = jg_civic_heart
+        visible = { has_war = yes }
+        available = { has_capitulated = no has_war = yes }
+        cost = 35
+        days_re_enable = 365
+        days_remove = 90
+        modifier = { war_support_factor = 0.025 }
+        complete_effect = { add_stability = 0.01 }
+        ai_will_do = {
+            factor = 2
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_civic_peace = {
+        icon = jg_civic_bolt
+        visible = { has_war = no }
+        available = { has_capitulated = no has_war = no }
+        cost = 35
+        days_re_enable = 365
+        days_remove = 90
+        modifier = { research_speed_factor = 0.04 production_speed_industrial_complex_factor = 0.08 }
+        ai_will_do = {
+            factor = 2
+            modifier = { factor = 0 has_political_power < 110 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_civic_autonomy = {
+        icon = jg_civic_city
+        visible = { is_subject = yes }
+        available = { has_capitulated = no is_subject = yes }
+        cost = 30
+        days_re_enable = 365
+        days_remove = 90
+        modifier = { production_speed_buildings_factor = 0.06 }
+        complete_effect = { add_stability = 0.015 }
+        ai_will_do = {
+            factor = 2
+            modifier = { factor = 0 has_political_power < 105 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+    jg_civic_recover = {
+        icon = jg_civic_bridge
+        visible = { has_stability < 0.45 }
+        available = { has_capitulated = no has_stability < 0.45 }
+        cost = 40
+        days_re_enable = 365
+        days_remove = 90
+        modifier = { industry_repair_factor = 0.18 }
+        complete_effect = { add_stability = 0.03 }
+        ai_will_do = {
+            factor = 2
+            modifier = { factor = 0 has_political_power < 115 }
+            modifier = { factor = 0 has_civil_war = yes }
+        }
+    }
+}

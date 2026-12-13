@@ -1,0 +1,4 @@
+spriteTypes = {
+    spriteType = { name = "GFX_jg_passengers" texturefile = "gfx/interface/july/jg_passengers.dds" }
+    spriteType = { name = "GFX_jg_stockholm" texturefile = "gfx/interface/july/jg_stockholm.dds" }
+}

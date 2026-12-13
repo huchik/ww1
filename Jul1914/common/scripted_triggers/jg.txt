@@ -130,3 +130,57 @@ jg_women_ready = {
     controls_state = 195
     controls_province = 3151
 }
+
+# Russia must still be able to receive the passengers.
+jg_wagon_open = {
+    has_global_flag = jg_war
+    NOT = { has_global_flag = jg_war_end }
+    NOT = { has_global_flag = jg_revolution }
+    NOT = { has_global_flag = jg_constitution }
+    GER = { exists = yes has_capitulated = no has_war_with = SOV }
+    SOV = {
+        exists = yes
+        has_capitulated = no
+        has_civil_war = no
+        owns_state = 195
+        controls_state = 195
+        controls_province = 3151
+    }
+}
+jg_october_date = {
+    date > 1917.11.6
+    OR = {
+        NOT = { has_global_flag = jg_wagon_late_arrival }
+        date > 1917.12.6
+    }
+}
+
+jg_split_allowed = {
+    NOT = { has_game_rule = { rule = jg_october option = PEACE } }
+    NOT = { has_global_flag = jg_compromise }
+}
+jg_congress_ready = {
+    tag = SOV
+    is_ai = no
+    has_civil_war = no
+    has_capitulated = no
+    date > 1917.2.28
+    jg_split_allowed = yes
+    NOT = { has_global_flag = jg_revolution }
+    NOT = { has_country_flag = jg_civil_prompt }
+    NOT = { has_country_flag = jg_congress_prompt }
+}
+jg_brest_valid = {
+    date > 1917.12.21
+    has_game_rule = { rule = jg_treaty option = ON }
+    has_global_flag = jg_war
+    NOT = { has_global_flag = jg_war_end }
+    NOT = { has_global_flag = jg_east_exit }
+    SOV = { exists = yes has_capitulated = no has_war_with = GER }
+    GER = { exists = yes has_capitulated = no }
+}
+jg_brest_open = {
+    jg_brest_valid = yes
+    NOT = { has_global_flag = jg_brest_talks }
+    NOT = { has_global_flag = jg_brest_cooldown }
+}

@@ -1,0 +1,8 @@
+spriteTypes = {
+    spriteType = { name = "GFX_jg_brest_table" texturefile = "gfx/interface/july/jg_brest_table.dds" }
+    spriteType = { name = "GFX_jg_brest_delegates" texturefile = "gfx/interface/july/jg_brest_delegates.dds" }
+    spriteType = { name = "GFX_jg_hrushevsky" texturefile = "gfx/interface/july/jg_hrushevsky.dds" }
+    spriteType = { name = "GFX_jg_smetona" texturefile = "gfx/interface/july/jg_smetona.dds" }
+    spriteType = { name = "GFX_jg_ulmanis" texturefile = "gfx/interface/july/jg_ulmanis.dds" }
+    spriteType = { name = "GFX_jg_pats" texturefile = "gfx/interface/july/jg_pats.dds" }
+}

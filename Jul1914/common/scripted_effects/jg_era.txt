@@ -570,3 +570,26 @@ jg_women_offer = {
         country_event = { id = era.63 }
     }
 }
+
+jg_wagon_depart = {
+    if = {
+        limit = { jg_wagon_open = yes }
+        set_global_flag = jg_wagon_travel
+        SOV = {
+            if = {
+                limit = { has_global_flag = jg_wagon_late }
+                set_country_flag = { flag = jg_wagon_wait days = 37 }
+            }
+            else = { set_country_flag = { flag = jg_wagon_wait days = 7 } }
+        }
+    }
+    else = { set_global_flag = jg_wagon_cancelled }
+}
+jg_wagon_arrive = {
+    clr_global_flag = jg_wagon_station
+    if = {
+        limit = { has_global_flag = jg_wagon_late }
+        set_global_flag = jg_wagon_late_arrival
+    }
+    news_event = { id = era.66 }
+}

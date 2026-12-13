@@ -1,0 +1,19 @@
+spriteTypes = {
+    spriteType = { name = "GFX_decision_jg_civic_bolt" texturefile = "gfx/interface/july/decision_civic_bolt.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_book" texturefile = "gfx/interface/july/decision_civic_book.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_bridge" texturefile = "gfx/interface/july/decision_civic_bridge.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_city" texturefile = "gfx/interface/july/decision_civic_city.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_factory" texturefile = "gfx/interface/july/decision_civic_factory.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_field" texturefile = "gfx/interface/july/decision_civic_field.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_gear" texturefile = "gfx/interface/july/decision_civic_gear.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_heart" texturefile = "gfx/interface/july/decision_civic_heart.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_lamp" texturefile = "gfx/interface/july/decision_civic_lamp.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_pack" texturefile = "gfx/interface/july/decision_civic_pack.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_peace" texturefile = "gfx/interface/july/decision_civic_peace.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_pen" texturefile = "gfx/interface/july/decision_civic_pen.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_rail" texturefile = "gfx/interface/july/decision_civic_rail.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_scales" texturefile = "gfx/interface/july/decision_civic_scales.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_ship" texturefile = "gfx/interface/july/decision_civic_ship.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_wheel" texturefile = "gfx/interface/july/decision_civic_wheel.dds" }
+    spriteType = { name = "GFX_decision_jg_civic_wire" texturefile = "gfx/interface/july/decision_civic_wire.dds" }
+}

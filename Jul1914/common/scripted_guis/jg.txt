@@ -352,6 +352,15 @@ scripted_gui = {
             }
         }
         triggers = {
+            jg_report_cancelled_visible = { has_global_flag = jg_wagon_cancelled }
+            jg_report_speech_visible = { has_global_flag = jg_wagon_speech NOT = { OR = { has_global_flag = jg_wagon_cancelled } } }
+            jg_report_pact_visible = { has_global_flag = jg_wagon_pact NOT = { OR = { has_global_flag = jg_wagon_cancelled has_global_flag = jg_wagon_speech } } }
+            jg_report_quiet_visible = { has_global_flag = jg_wagon_quiet NOT = { OR = { has_global_flag = jg_wagon_cancelled has_global_flag = jg_wagon_speech has_global_flag = jg_wagon_pact } } }
+            jg_report_station_visible = { has_global_flag = jg_wagon_station NOT = { OR = { has_global_flag = jg_wagon_cancelled has_global_flag = jg_wagon_speech has_global_flag = jg_wagon_pact has_global_flag = jg_wagon_quiet } } }
+            jg_report_late_visible = { has_global_flag = jg_wagon_late NOT = { OR = { has_global_flag = jg_wagon_cancelled has_global_flag = jg_wagon_speech has_global_flag = jg_wagon_pact has_global_flag = jg_wagon_quiet has_global_flag = jg_wagon_station } } }
+            jg_report_travel_visible = { has_global_flag = jg_wagon_travel NOT = { OR = { has_global_flag = jg_wagon_cancelled has_global_flag = jg_wagon_speech has_global_flag = jg_wagon_pact has_global_flag = jg_wagon_quiet has_global_flag = jg_wagon_station has_global_flag = jg_wagon_late } } }
+            jg_report_offer_visible = { has_global_flag = jg_wagon_offer NOT = { OR = { has_global_flag = jg_wagon_cancelled has_global_flag = jg_wagon_speech has_global_flag = jg_wagon_pact has_global_flag = jg_wagon_quiet has_global_flag = jg_wagon_station has_global_flag = jg_wagon_late has_global_flag = jg_wagon_travel } } }
+            jg_papers_foot_visible = { NOT = { OR = { has_global_flag = jg_wagon_cancelled has_global_flag = jg_wagon_speech has_global_flag = jg_wagon_pact has_global_flag = jg_wagon_quiet has_global_flag = jg_wagon_station has_global_flag = jg_wagon_late has_global_flag = jg_wagon_travel has_global_flag = jg_wagon_offer } } }
             jg_outcome_0_0_visible = { has_global_flag = jg_ottoman_hold }
             jg_outcome_0_1_visible = { has_global_flag = jg_london NOT = { OR = { has_global_flag = jg_ottoman_hold } } }
             jg_outcome_0_2_visible = { has_global_flag = jg_b1 NOT = { OR = { has_global_flag = jg_ottoman_hold has_global_flag = jg_london } } }
