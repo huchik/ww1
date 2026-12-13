@@ -52,6 +52,13 @@ division_template = {
         cavalry = { x = 1 y = 1 }
     }
 }
+division_template = {
+    name = "Группа егерей-велосипедистов"
+    regiments = {
+        jg_cyclist = { x = 0 y = 0 }
+        jg_cyclist = { x = 0 y = 1 }
+    }
+}
 units = {
     division = {
         name = "Французская линейная дивизия № 1"

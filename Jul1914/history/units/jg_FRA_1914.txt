@@ -52,6 +52,13 @@ division_template = {
         cavalry = { x = 1 y = 1 }
     }
 }
+division_template = {
+    name = "Группа егерей-велосипедистов"
+    regiments = {
+        jg_cyclist = { x = 0 y = 0 }
+        jg_cyclist = { x = 0 y = 1 }
+    }
+}
 units = {
     division = {
         name = "Французская линейная дивизия № 1"
@@ -546,6 +553,14 @@ units = {
         location = 9525
         division_template = "Пешие егеря"
         start_experience_factor = 0.33
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Группа егерей-велосипедистов № 1"
+        location = 11516
+        division_template = "Группа егерей-велосипедистов"
+        start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }

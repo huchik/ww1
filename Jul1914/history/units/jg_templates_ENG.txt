@@ -48,3 +48,9 @@ division_template = {
         cavalry = { x = 0 y = 3 }
     }
 }
+division_template = {
+    name = "Самокатчики Норфолка"
+    regiments = {
+        jg_cyclist = { x = 0 y = 0 }
+    }
+}

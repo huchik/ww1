@@ -151,6 +151,14 @@ units = {
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
+    division = {
+        name = "Самокатчики Норфолка № 1"
+        location = 322
+        division_template = "Самокатчики Норфолка"
+        start_experience_factor = 0.30
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
 }
 instant_effect = {
     add_equipment_production = { equipment = { type = infantry_equipment_0 creator = ENG } requested_factories = 4 progress = 0.15 efficiency = 60 }

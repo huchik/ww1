@@ -48,6 +48,12 @@ division_template = {
         cavalry = { x = 0 y = 3 }
     }
 }
+division_template = {
+    name = "Самокатчики Норфолка"
+    regiments = {
+        jg_cyclist = { x = 0 y = 0 }
+    }
+}
 units = {
     division = {
         name = "Британская регулярная дивизия № 1"
@@ -254,6 +260,14 @@ units = {
         location = 10962
         division_template = "Территориальная дивизия"
         start_experience_factor = 0.22
+        start_equipment_factor = 1.0
+        start_manpower_factor = 1.0
+    }
+    division = {
+        name = "Самокатчики Норфолка № 1"
+        location = 322
+        division_template = "Самокатчики Норфолка"
+        start_experience_factor = 0.30
         start_equipment_factor = 1.0
         start_manpower_factor = 1.0
     }
