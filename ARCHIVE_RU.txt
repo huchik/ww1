@@ -1372,3 +1372,15 @@ https://commons.wikimedia.org/wiki/File:Count_of_Romanones_Bassano.png
 min_maura  •  Antonio_Maura,_de_Kaulak.jpg
 Антонио Маура  •  Kaulak (1862–1933)  •  Public domain
 https://commons.wikimedia.org/wiki/File:Antonio_Maura,_de_Kaulak.jpg
+
+ИЮЛЬ 1914  •  Версия 1.2.0
+
+renner  •  Karl_Renner_1-E-901_(cropped).jpg
+Карл Реннер  •  Неизвестный фотограф, 1931. Narodowe Archiwum Cyfrowe, 1-E-901. Public domain
+https://commons.wikimedia.org/wiki/File:Karl_Renner_1-E-901_(cropped).jpg
+
+Портреты Фридриха Эберта, Розы Люксембург и Мустафы Кемаля взяты из прежнего состава мода.
+Обложка «Граммофона» нарисована для проекта. Две записи предоставлены автором проекта.
+«Боже, Царя храни!» — исполнитель в названии файла не указан.
+«Ой, счастливый этот путь» — хор братии Свято-Успенского мужского монастыря.
+Громкость обеих фонограмм выровнена при переводе из MP3 в Ogg Vorbis.

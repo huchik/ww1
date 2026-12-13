@@ -1162,10 +1162,321 @@ guiTypes = {
             name = "jg_nav_dispatch"
             orientation = upper_left
             position = { x = 361 y = 530 }
-            spriteType = "GFX_jg_active"
-            buttonText = "jg_go_dispatch"
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_turn_page"
             buttonFont = "hoi_18mbs"
-            pdx_tooltip = "jg_tip_go_dispatch"
+            pdx_tooltip = "jg_turn_tip"
+        }
+    }
+    containerWindowType = {
+        name = "jg_papers"
+        orientation = center
+        position = { x = -275 y = -273 }
+        size = { width = 550 height = 580 }
+        iconType = { name = "jg_background" position = { x = 0 y = 0 } spriteType = "GFX_jg_dispatch" alwaystransparent = yes }
+        instantTextBoxType = {
+            name = "jg_head_papers"
+            orientation = upper_left
+            position = { x = 20 y = 23 }
+            font = "hoi_24header"
+            text = "jg_head_papers"
+            maxWidth = 510
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_close"
+            orientation = upper_left
+            position = { x = 498 y = 15 }
+            spriteType = "GFX_jg_x"
+            buttonText = "jg_cross"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_hide"
+        }
+        instantTextBoxType = {
+            name = "jg_papers_note"
+            orientation = upper_left
+            position = { x = 15 y = 67 }
+            font = "hoi_18mbs"
+            text = "jg_papers_note"
+            maxWidth = 520
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_0" orientation = upper_left position = { x = 47 y = 122 }
+            font = "hoi_18mbs" text = "jg_item_0" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_0_0" orientation = upper_left position = { x = 358 y = 122 }
+            font = "hoi_18mbs" text = "jg_outcome_0_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_0_1" orientation = upper_left position = { x = 358 y = 122 }
+            font = "hoi_18mbs" text = "jg_outcome_0_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_0_2" orientation = upper_left position = { x = 358 y = 122 }
+            font = "hoi_18mbs" text = "jg_outcome_0_2" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_0_3" orientation = upper_left position = { x = 358 y = 122 }
+            font = "hoi_18mbs" text = "jg_outcome_0_3" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_0_4" orientation = upper_left position = { x = 358 y = 122 }
+            font = "hoi_18mbs" text = "jg_outcome_0_4" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_1" orientation = upper_left position = { x = 47 y = 164 }
+            font = "hoi_18mbs" text = "jg_item_1" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_1_0" orientation = upper_left position = { x = 358 y = 164 }
+            font = "hoi_18mbs" text = "jg_outcome_1_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_1_1" orientation = upper_left position = { x = 358 y = 164 }
+            font = "hoi_18mbs" text = "jg_outcome_1_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_1_2" orientation = upper_left position = { x = 358 y = 164 }
+            font = "hoi_18mbs" text = "jg_outcome_1_2" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_1_3" orientation = upper_left position = { x = 358 y = 164 }
+            font = "hoi_18mbs" text = "jg_outcome_1_3" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_1_4" orientation = upper_left position = { x = 358 y = 164 }
+            font = "hoi_18mbs" text = "jg_outcome_1_4" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_2" orientation = upper_left position = { x = 47 y = 206 }
+            font = "hoi_18mbs" text = "jg_item_2" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_2_0" orientation = upper_left position = { x = 358 y = 206 }
+            font = "hoi_18mbs" text = "jg_outcome_2_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_2_1" orientation = upper_left position = { x = 358 y = 206 }
+            font = "hoi_18mbs" text = "jg_outcome_2_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_2_2" orientation = upper_left position = { x = 358 y = 206 }
+            font = "hoi_18mbs" text = "jg_outcome_2_2" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_2_3" orientation = upper_left position = { x = 358 y = 206 }
+            font = "hoi_18mbs" text = "jg_outcome_2_3" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_3" orientation = upper_left position = { x = 47 y = 248 }
+            font = "hoi_18mbs" text = "jg_item_3" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_3_0" orientation = upper_left position = { x = 358 y = 248 }
+            font = "hoi_18mbs" text = "jg_outcome_3_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_3_1" orientation = upper_left position = { x = 358 y = 248 }
+            font = "hoi_18mbs" text = "jg_outcome_3_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_3_2" orientation = upper_left position = { x = 358 y = 248 }
+            font = "hoi_18mbs" text = "jg_outcome_3_2" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_3_3" orientation = upper_left position = { x = 358 y = 248 }
+            font = "hoi_18mbs" text = "jg_outcome_3_3" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_3_4" orientation = upper_left position = { x = 358 y = 248 }
+            font = "hoi_18mbs" text = "jg_outcome_3_4" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_4" orientation = upper_left position = { x = 47 y = 290 }
+            font = "hoi_18mbs" text = "jg_item_4" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_4_0" orientation = upper_left position = { x = 358 y = 290 }
+            font = "hoi_18mbs" text = "jg_outcome_4_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_4_1" orientation = upper_left position = { x = 358 y = 290 }
+            font = "hoi_18mbs" text = "jg_outcome_4_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_5" orientation = upper_left position = { x = 47 y = 332 }
+            font = "hoi_18mbs" text = "jg_item_5" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_5_0" orientation = upper_left position = { x = 358 y = 332 }
+            font = "hoi_18mbs" text = "jg_outcome_5_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_5_1" orientation = upper_left position = { x = 358 y = 332 }
+            font = "hoi_18mbs" text = "jg_outcome_5_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_5_2" orientation = upper_left position = { x = 358 y = 332 }
+            font = "hoi_18mbs" text = "jg_outcome_5_2" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_6" orientation = upper_left position = { x = 47 y = 374 }
+            font = "hoi_18mbs" text = "jg_item_6" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_6_0" orientation = upper_left position = { x = 358 y = 374 }
+            font = "hoi_18mbs" text = "jg_outcome_6_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_6_1" orientation = upper_left position = { x = 358 y = 374 }
+            font = "hoi_18mbs" text = "jg_outcome_6_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_6_2" orientation = upper_left position = { x = 358 y = 374 }
+            font = "hoi_18mbs" text = "jg_outcome_6_2" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_6_3" orientation = upper_left position = { x = 358 y = 374 }
+            font = "hoi_18mbs" text = "jg_outcome_6_3" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_6_4" orientation = upper_left position = { x = 358 y = 374 }
+            font = "hoi_18mbs" text = "jg_outcome_6_4" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_7" orientation = upper_left position = { x = 47 y = 416 }
+            font = "hoi_18mbs" text = "jg_item_7" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_7_0" orientation = upper_left position = { x = 358 y = 416 }
+            font = "hoi_18mbs" text = "jg_outcome_7_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_7_1" orientation = upper_left position = { x = 358 y = 416 }
+            font = "hoi_18mbs" text = "jg_outcome_7_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_7_2" orientation = upper_left position = { x = 358 y = 416 }
+            font = "hoi_18mbs" text = "jg_outcome_7_2" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_7_3" orientation = upper_left position = { x = 358 y = 416 }
+            font = "hoi_18mbs" text = "jg_outcome_7_3" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_7_4" orientation = upper_left position = { x = 358 y = 416 }
+            font = "hoi_18mbs" text = "jg_outcome_7_4" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_item_8" orientation = upper_left position = { x = 47 y = 458 }
+            font = "hoi_18mbs" text = "jg_item_8" maxWidth = 308 maxHeight = 25
+            format = left alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_8_0" orientation = upper_left position = { x = 358 y = 458 }
+            font = "hoi_18mbs" text = "jg_outcome_8_0" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_8_1" orientation = upper_left position = { x = 358 y = 458 }
+            font = "hoi_18mbs" text = "jg_outcome_8_1" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_8_2" orientation = upper_left position = { x = 358 y = 458 }
+            font = "hoi_18mbs" text = "jg_outcome_8_2" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_outcome_8_3" orientation = upper_left position = { x = 358 y = 458 }
+            font = "hoi_18mbs" text = "jg_outcome_8_3" maxWidth = 147 maxHeight = 25
+            format = center alwaystransparent = yes
+        }
+        instantTextBoxType = {
+            name = "jg_papers_foot"
+            orientation = upper_left
+            position = { x = 5 y = 499 }
+            font = "hoi_16mbs"
+            text = "jg_papers_foot"
+            maxWidth = 540
+            maxHeight = 25
+            format = center
+            alwaystransparent = yes
+        }
+        buttonType = {
+            name = "jg_nav_cabinet"
+            orientation = upper_left
+            position = { x = 25 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_go_cabinet"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_cabinet"
+        }
+        buttonType = {
+            name = "jg_nav_lab"
+            orientation = upper_left
+            position = { x = 193 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_go_lab"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_tip_go_lab"
+        }
+        buttonType = {
+            name = "jg_nav_dispatch"
+            orientation = upper_left
+            position = { x = 361 y = 530 }
+            spriteType = "GFX_jg_section"
+            buttonText = "jg_back_page"
+            buttonFont = "hoi_18mbs"
+            pdx_tooltip = "jg_back_tip"
         }
     }
 }

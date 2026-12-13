@@ -17,7 +17,11 @@ on_actions = {
                     load_oob = "jg_AUS_navy"
                 }
             }
-            GER = { log = "July1914 v1.1.2 start | setup complete" }
+            if = {
+                limit = { has_start_date > 1912.1.1 }
+                AUS = { jg_sarajevo = yes }
+            }
+            GER = { log = "July1914 v1.2.0 start | setup complete" }
             every_country = {
                 limit = { exists = yes }
                 set_variable = { jg_reserve = 0 }
@@ -41,7 +45,12 @@ on_actions = {
     }
     on_daily_GER = {
         effect = {
+            if = {
+                limit = { has_start_date < 1912.1.1 NOT = { has_global_flag = jg_war } date > 1912.10.6 date < 1914.1.1 }
+                jg_balkans = yes
+            }
             jg_schedule = yes
+            jg_kiel = yes
             if = {
                 limit = { has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } }
                 if = {
@@ -56,6 +65,17 @@ on_actions = {
             }
         }
     }
+    on_daily_AUS = {
+        effect = {
+            if = {
+                limit = { date > 1914.6.27 date < 1914.8.1 NOT = { has_global_flag = jg_sarajevo } }
+                jg_sarajevo = yes
+            }
+        }
+    }
+    on_daily_FRA = { effect = { jg_versailles = yes } }
+    on_daily_TUR = { effect = { jg_ankara = yes } }
+    on_daily_POL = { effect = { jg_polish_army = yes } }
     on_daily_SOV = {
         effect = {
             if = {
@@ -102,6 +122,11 @@ on_actions = {
     on_daily = {
         effect = {
             jg_lab_day = yes
+            if = {
+                limit = { original_tag = SOV has_global_flag = jg_red_won has_government = communism }
+                jg_polish_question = yes
+                jg_check_riga = yes
+            }
             if = {
                 limit = { has_country_flag = jg_red_side }
                 jg_civil_break = yes

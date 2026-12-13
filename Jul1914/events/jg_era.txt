@@ -1,0 +1,479 @@
+add_namespace = era
+
+news_event = {
+    major = yes
+    id = era.1
+    title = era.1.t
+    desc = era.1.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    option = {
+        name = era.1.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.2
+    title = era.2.t
+    desc = era.2.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.2.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.3
+    title = era.3.t
+    desc = era.3.d
+    picture = GFX_jg_news_front
+    is_triggered_only = yes
+    option = {
+        name = era.3.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.4
+    title = era.4.t
+    desc = era.4.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.4.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.5
+    title = era.5.t
+    desc = era.5.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.5.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.6
+    title = era.6.t
+    desc = era.6.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.6.a
+    }
+}
+
+country_event = {
+    id = era.10
+    title = era.10.t
+    desc = era.10.d
+    picture = GFX_jg_news_crisis
+    is_triggered_only = yes
+    option = {
+        name = era.10.a
+        ai_chance = { factor = 85 }
+        jg_vienna_hard = yes
+    }
+    option = {
+        name = era.10.b
+        ai_chance = { factor = 15 modifier = { factor = 0 is_historical_focus_on = yes } }
+        set_global_flag = jg_mediation
+        add_stability = 0.05
+        add_war_support = -0.07
+        news_event = { id = era.13 }
+    }
+}
+
+country_event = {
+    id = era.11
+    title = era.11.t
+    desc = era.11.d
+    picture = GFX_jg_news_crisis
+    is_triggered_only = yes
+    option = {
+        name = era.11.a
+        ai_chance = { factor = 85 }
+        jg_vienna_hard = yes
+    }
+    option = {
+        name = era.11.b
+        ai_chance = { factor = 15 modifier = { factor = 0 is_historical_focus_on = yes } }
+        set_global_flag = jg_mediation
+        add_stability = 0.05
+        add_war_support = -0.07
+        news_event = { id = era.13 }
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.12
+    title = era.12.t
+    desc = era.12.d
+    picture = GFX_jg_news_crisis
+    is_triggered_only = yes
+    option = {
+        name = era.12.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.13
+    title = era.13.t
+    desc = era.13.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.13.a
+    }
+}
+
+country_event = {
+    id = era.20
+    title = era.20.t
+    desc = era.20.d
+    picture = GFX_jg_news_october
+    is_triggered_only = yes
+    option = {
+        name = era.20.a
+        ai_chance = { factor = 70 }
+        set_global_flag = jg_weimar
+        set_country_flag = jg_head_min_ebert
+        if = {
+            limit = { has_idea = jg_min_ebert }
+            remove_ideas = jg_min_ebert
+        }
+        set_popularities = { democratic = 62 neutrality = 23 communism = 15 }
+        set_politics = { ruling_party = democratic elections_allowed = no }
+        promote_character = jg_min_ebert
+        set_cosmetic_tag = JG_WEIMAR
+        set_party_name = { ideology = democratic name = jg_party_ebert long_name = jg_party_ebert }
+        add_stability = 0.10
+        add_war_support = -0.10
+        news_event = { id = era.21 }
+    }
+    option = {
+        name = era.20.b
+        ai_chance = { factor = 18 modifier = { factor = 0 is_historical_focus_on = yes } }
+        set_global_flag = jg_councils
+        set_country_flag = jg_head_min_luxemburg
+        if = {
+            limit = { has_idea = jg_min_luxemburg }
+            remove_ideas = jg_min_luxemburg
+        }
+        set_popularities = { communism = 61 democratic = 30 neutrality = 9 }
+        set_politics = { ruling_party = communism elections_allowed = no }
+        promote_character = jg_min_luxemburg
+        set_cosmetic_tag = JG_COUNCILS
+        set_party_name = { ideology = communism name = jg_party_luxemburg long_name = jg_party_luxemburg }
+        add_stability = -0.08
+        add_political_power = 120
+        news_event = { id = era.22 }
+    }
+    option = {
+        name = era.20.c
+        ai_chance = { factor = 12 modifier = { factor = 0 is_historical_focus_on = yes } }
+        set_global_flag = jg_kaiser
+        add_stability = -0.12
+        add_political_power = -75
+        add_war_support = 0.08
+        news_event = { id = era.23 }
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.21
+    title = era.21.t
+    desc = era.21.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.21.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.22
+    title = era.22.t
+    desc = era.22.d
+    picture = GFX_jg_news_october
+    is_triggered_only = yes
+    option = {
+        name = era.22.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.23
+    title = era.23.t
+    desc = era.23.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    option = {
+        name = era.23.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.30
+    title = era.30.t
+    desc = era.30.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    option = {
+        name = era.30.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.31
+    title = era.31.t
+    desc = era.31.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.31.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.32
+    title = era.32.t
+    desc = era.32.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    option = {
+        name = era.32.a
+    }
+}
+
+country_event = {
+    id = era.40
+    title = era.40.t
+    desc = era.40.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.40.a
+        ai_chance = { factor = 72 }
+        set_global_flag = jg_standard
+        if = {
+            limit = { GER = { exists = yes } }
+            GER = {
+                add_timed_idea = { idea = jg_debt days = 1095 }
+                if = {
+                    limit = { owns_state = 42 }
+                    42 = { set_demilitarized_zone = yes }
+                }
+                if = {
+                    limit = { owns_state = 51 }
+                    51 = { set_demilitarized_zone = yes }
+                }
+            }
+        }
+        add_political_power = 60
+        news_event = { id = era.41 }
+    }
+    option = {
+        name = era.40.b
+        ai_chance = { factor = 12 modifier = { factor = 0 is_historical_focus_on = yes } }
+        set_global_flag = jg_punitive
+        if = {
+            limit = { GER = { exists = yes } }
+            GER = {
+                add_timed_idea = { idea = jg_heavy_debt days = 1825 }
+                if = {
+                    limit = { owns_state = 42 }
+                    42 = { set_demilitarized_zone = yes }
+                }
+                if = {
+                    limit = { owns_state = 51 }
+                    51 = { set_demilitarized_zone = yes }
+                }
+                if = {
+                    limit = { owns_state = 55 }
+                    55 = { set_demilitarized_zone = yes }
+                }
+            }
+        }
+        add_political_power = 110
+        news_event = { id = era.42 }
+    }
+    option = {
+        name = era.40.c
+        ai_chance = { factor = 16 modifier = { factor = 0 is_historical_focus_on = yes } }
+        set_global_flag = jg_lenient
+        if = {
+            limit = { GER = { exists = yes } }
+            GER = {
+                add_timed_idea = { idea = jg_credit days = 365 }
+            }
+        }
+        add_political_power = -35
+        news_event = { id = era.43 }
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.41
+    title = era.41.t
+    desc = era.41.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.41.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.42
+    title = era.42.t
+    desc = era.42.d
+    picture = GFX_jg_news_crisis
+    is_triggered_only = yes
+    option = {
+        name = era.42.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.43
+    title = era.43.t
+    desc = era.43.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.43.a
+    }
+}
+
+country_event = {
+    id = era.50
+    title = era.50.t
+    desc = era.50.d
+    picture = GFX_jg_news_russian
+    is_triggered_only = yes
+    option = {
+        name = era.50.a
+        ai_chance = { factor = 82 }
+        jg_polish_war = yes
+    }
+    option = {
+        name = era.50.b
+        ai_chance = { factor = 18 modifier = { factor = 0 is_historical_focus_on = yes } }
+        set_global_flag = jg_negotiated
+        add_stability = 0.06
+        news_event = { id = era.52 }
+    }
+}
+
+country_event = {
+    id = era.51
+    title = era.51.t
+    desc = era.51.d
+    picture = GFX_jg_news_russian
+    is_triggered_only = yes
+    option = {
+        name = era.51.a
+        ai_chance = { factor = 82 }
+        jg_polish_war = yes
+    }
+    option = {
+        name = era.51.b
+        ai_chance = { factor = 18 modifier = { factor = 0 is_historical_focus_on = yes } }
+        set_global_flag = jg_negotiated
+        add_stability = 0.06
+        news_event = { id = era.52 }
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.52
+    title = era.52.t
+    desc = era.52.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.52.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.53
+    title = era.53.t
+    desc = era.53.d
+    picture = GFX_jg_news_front
+    is_triggered_only = yes
+    option = {
+        name = era.53.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.54
+    title = era.54.t
+    desc = era.54.d
+    picture = GFX_jg_news_peace
+    is_triggered_only = yes
+    option = {
+        name = era.54.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.55
+    title = era.55.t
+    desc = era.55.d
+    picture = GFX_jg_news_october
+    is_triggered_only = yes
+    option = {
+        name = era.55.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.56
+    title = era.56.t
+    desc = era.56.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    option = {
+        name = era.56.a
+    }
+}
+
+news_event = {
+    major = yes
+    id = era.57
+    title = era.57.t
+    desc = era.57.d
+    picture = GFX_jg_news_rail
+    is_triggered_only = yes
+    option = {
+        name = era.57.a
+    }
+}

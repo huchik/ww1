@@ -951,6 +951,7 @@ characters = {
             planning_skill = 5
             logistics_skill = 4
         }
+        country_leader = { ideology = conservatism expire = "1955.1.1" }
     }
     jg_cemal = {
         name = jg_cemal

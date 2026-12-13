@@ -1,0 +1,563 @@
+jg_balkans = {
+    if = {
+        limit = { date > 1912.10.7 date < 1912.10.17 NOT = { has_global_flag = jg_b1 } MNT = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } SER = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } BUL = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } GRE = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } TUR = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } }
+        set_global_flag = jg_b1
+        MNT = {
+            declare_war_on = { target = TUR type = annex_everything }
+        }
+        news_event = { id = era.1 }
+    }
+    if = {
+        limit = { date > 1912.10.16 date < 1912.11.1 NOT = { has_global_flag = jg_league } has_global_flag = jg_b1 TUR = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war_with = MNT } SER = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } BUL = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } GRE = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } }
+        set_global_flag = jg_league
+        SER = {
+            declare_war_on = { target = TUR type = annex_everything }
+        }
+        BUL = {
+            declare_war_on = { target = TUR type = annex_everything }
+        }
+        GRE = {
+            declare_war_on = { target = TUR type = annex_everything }
+        }
+    }
+    if = {
+        limit = { has_global_flag = jg_league NOT = { has_global_flag = jg_london } NOT = { has_global_flag = jg_b2 } has_game_rule = { rule = jg_treaty option = ON } TUR = { exists = yes is_in_faction = no OR = { has_war_with = BUL has_war_with = SER has_war_with = GRE } } OR = { date > 1913.5.29 TUR = { surrender_progress > 0.60 } SER = { surrender_progress > 0.65 } BUL = { surrender_progress > 0.65 } GRE = { surrender_progress > 0.65 } } }
+        jg_london = yes
+    }
+    if = {
+        limit = { date > 1913.6.28 date < 1913.7.7 NOT = { has_global_flag = jg_b2 } has_global_flag = jg_league NOT = { has_global_flag = jg_ottoman_hold } BUL = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } SER = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } GRE = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } TUR = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } SER = { owns_state = 106 } }
+        set_global_flag = jg_b2
+        BUL = {
+            declare_war_on = { target = SER type = annex_everything }
+            declare_war_on = { target = GRE type = annex_everything }
+        }
+        news_event = { id = era.3 }
+    }
+    if = {
+        limit = { date > 1913.7.9 date < 1913.8.10 NOT = { has_global_flag = jg_b2_ROM } has_global_flag = jg_b2 NOT = { has_global_flag = jg_bucharest } BUL = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war_with = SER } ROM = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } }
+        set_global_flag = jg_b2_ROM
+        ROM = {
+            declare_war_on = { target = BUL type = annex_everything }
+        }
+    }
+    if = {
+        limit = { date > 1913.7.11 date < 1913.8.10 NOT = { has_global_flag = jg_b2_TUR } has_global_flag = jg_b2 NOT = { has_global_flag = jg_bucharest } BUL = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war_with = SER } TUR = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no } }
+        set_global_flag = jg_b2_TUR
+        TUR = {
+            declare_war_on = { target = BUL type = annex_everything }
+        }
+    }
+    if = {
+        limit = { has_global_flag = jg_b2 NOT = { has_global_flag = jg_bucharest } has_game_rule = { rule = jg_treaty option = ON } BUL = { exists = yes is_in_faction = no OR = { has_war_with = GRE has_war_with = SER has_war_with = ROM has_war_with = TUR } } OR = { date > 1913.8.9 BUL = { surrender_progress > 0.55 } SER = { surrender_progress > 0.75 } GRE = { surrender_progress > 0.75 } } }
+        jg_bucharest = yes
+    }
+}
+
+jg_london = {
+    set_global_flag = jg_london
+    if = {
+        limit = { OR = { SER = { surrender_progress > 0.65 } BUL = { surrender_progress > 0.65 } GRE = { surrender_progress > 0.65 } } }
+        set_global_flag = jg_ottoman_hold
+    }
+    TUR = {
+        if = {
+            limit = { has_war_with = MNT }
+            white_peace = MNT
+        }
+        if = {
+            limit = { has_war_with = SER }
+            white_peace = SER
+        }
+        if = {
+            limit = { has_war_with = BUL }
+            white_peace = BUL
+        }
+        if = {
+            limit = { has_war_with = GRE }
+            white_peace = GRE
+        }
+    }
+    if = {
+        limit = { NOT = { has_global_flag = jg_ottoman_hold } SER = { exists = yes } GRE = { exists = yes } BUL = { exists = yes } }
+        if = {
+            limit = { 44 = { is_owned_by = TUR } }
+            44 = { add_core_of = ALB transfer_state_to = ALB }
+        }
+        if = {
+            limit = { 805 = { is_owned_by = TUR } }
+            805 = { add_core_of = ALB transfer_state_to = ALB }
+        }
+        if = {
+            limit = { 934 = { is_owned_by = TUR } }
+            934 = { add_core_of = ALB transfer_state_to = ALB }
+        }
+        if = {
+            limit = { 106 = { is_owned_by = TUR } }
+            106 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 802 = { is_owned_by = TUR } }
+            802 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 970 = { is_owned_by = TUR } }
+            970 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 185 = { is_owned_by = TUR } }
+            185 = { add_core_of = GRE transfer_state_to = GRE }
+        }
+        if = {
+            limit = { 187 = { is_owned_by = TUR } }
+            187 = { add_core_of = GRE transfer_state_to = GRE }
+        }
+        if = {
+            limit = { 731 = { is_owned_by = TUR } }
+            731 = { add_core_of = GRE transfer_state_to = GRE }
+        }
+        if = {
+            limit = { 184 = { is_owned_by = TUR } }
+            184 = { add_core_of = BUL transfer_state_to = BUL }
+        }
+        if = {
+            limit = { 341 = { is_owned_by = TUR } }
+            341 = { add_core_of = BUL transfer_state_to = BUL }
+        }
+        news_event = { id = era.2 }
+    }
+    else = {
+        news_event = { id = era.6 }
+    }
+}
+
+jg_bucharest = {
+    set_global_flag = jg_bucharest
+    if = {
+        limit = { BUL = { controls_state = 48 OR = { controls_state = 107 controls_state = 47 } } }
+        set_global_flag = jg_sofia_win
+    }
+    BUL = {
+        if = {
+            limit = { has_war_with = SER }
+            white_peace = SER
+        }
+        if = {
+            limit = { has_war_with = GRE }
+            white_peace = GRE
+        }
+        if = {
+            limit = { has_global_flag = jg_b2_ROM }
+            if = {
+                limit = { has_war_with = ROM }
+                white_peace = ROM
+            }
+        }
+        if = {
+            limit = { has_global_flag = jg_b2_TUR }
+            if = {
+                limit = { has_war_with = TUR }
+                white_peace = TUR
+            }
+        }
+    }
+    if = {
+        limit = { has_global_flag = jg_sofia_win }
+        if = {
+            limit = { 106 = { is_owned_by = SER } }
+            106 = { add_core_of = BUL transfer_state_to = BUL }
+        }
+        news_event = { id = era.5 }
+    }
+    else = {
+        if = {
+            limit = { has_global_flag = jg_b2_ROM country_exists = ROM }
+            if = {
+                limit = { 77 = { is_owned_by = BUL } }
+                77 = { add_core_of = ROM transfer_state_to = ROM }
+            }
+        }
+        if = {
+            limit = { has_global_flag = jg_b2_TUR country_exists = TUR }
+            if = {
+                limit = { 341 = { is_owned_by = BUL } }
+                341 = { add_core_of = TUR transfer_state_to = TUR }
+            }
+        }
+        news_event = { id = era.4 }
+    }
+}
+
+jg_vienna_hard = {
+    set_global_flag = jg_ultimatum
+    add_war_support = 0.05
+    news_event = { id = era.12 }
+}
+
+jg_sarajevo = {
+    if = {
+        limit = { NOT = { has_global_flag = jg_sarajevo } NOT = { has_global_flag = jg_war } country_exists = SER is_subject = no has_war = no NOT = { is_in_faction_with = SER } }
+        set_global_flag = jg_sarajevo
+        if = {
+            limit = { is_ai = yes is_historical_focus_on = yes }
+            jg_vienna_hard = yes
+        }
+        else_if = {
+            limit = { has_start_date > 1912.1.1 }
+            country_event = { id = era.11 }
+        }
+        else = {
+            country_event = { id = era.10 }
+        }
+    }
+}
+
+jg_kiel = {
+    if = {
+        limit = { date > 1918.11.8 date < 1919.1.1 NOT = { has_global_flag = jg_kiel } has_global_flag = jg_war has_government = neutrality has_civil_war = no OR = { has_global_flag = jg_entente_won AND = { NOT = { has_global_flag = jg_war_end } has_war_with = FRA NOT = { controls_state = 16 } OR = { is_historical_focus_on = yes has_stability < 0.50 has_war_support < 0.45 surrender_progress > 0.12 } } } }
+        set_global_flag = jg_kiel
+        country_event = { id = era.20 }
+    }
+}
+
+jg_danube = {
+    set_global_flag = jg_danube
+    if = {
+        limit = { SER = { exists = yes is_subject = no NOT = { has_war_with = AUS } NOT = { is_in_faction_with = GER } } }
+        if = {
+            limit = { 45 = { is_owned_by = AUS } }
+            45 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 102 = { is_owned_by = AUS } }
+            102 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 103 = { is_owned_by = AUS } }
+            103 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 104 = { is_owned_by = AUS } }
+            104 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 109 = { is_owned_by = AUS } }
+            109 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 163 = { is_owned_by = AUS } }
+            163 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 764 = { is_owned_by = AUS } }
+            764 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 804 = { is_owned_by = AUS } }
+            804 = { add_core_of = SER transfer_state_to = SER }
+        }
+        if = {
+            limit = { 853 = { is_owned_by = AUS } }
+            853 = { add_core_of = SER transfer_state_to = SER }
+        }
+        SER = {
+            set_cosmetic_tag = JG_SHS
+        }
+    }
+    if = {
+        limit = { is_in_faction_with = GER }
+        leave_faction = yes
+    }
+    if = {
+        limit = { has_idea = jg_sp_AUS }
+        remove_ideas = jg_sp_AUS
+    }
+    set_popularities = { democratic = 62 neutrality = 23 communism = 15 }
+    set_politics = { ruling_party = democratic elections_allowed = no }
+    promote_character = jg_renner
+    set_cosmetic_tag = JG_VIENNA
+    set_party_name = { ideology = democratic name = jg_aus_party long_name = jg_aus_party }
+    add_stability = -0.10
+    news_event = { id = era.30 }
+}
+
+jg_mudros = {
+    set_global_flag = jg_mudros
+    if = {
+        limit = { country_exists = ENG }
+        if = {
+            limit = { 291 = { is_owned_by = TUR } }
+            291 = { transfer_state_to = ENG }
+        }
+        if = {
+            limit = { 454 = { is_owned_by = TUR } }
+            454 = { transfer_state_to = ENG }
+        }
+        if = {
+            limit = { 455 = { is_owned_by = TUR } }
+            455 = { transfer_state_to = ENG }
+        }
+        if = {
+            limit = { 675 = { is_owned_by = TUR } }
+            675 = { transfer_state_to = ENG }
+        }
+        if = {
+            limit = { 676 = { is_owned_by = TUR } }
+            676 = { transfer_state_to = ENG }
+        }
+        if = {
+            limit = { 765 = { is_owned_by = TUR } }
+            765 = { transfer_state_to = ENG }
+        }
+        if = {
+            limit = { 1010 = { is_owned_by = TUR } }
+            1010 = { transfer_state_to = ENG }
+        }
+        if = {
+            limit = { 1011 = { is_owned_by = TUR } }
+            1011 = { transfer_state_to = ENG }
+        }
+    }
+    if = {
+        limit = { country_exists = FRA }
+        if = {
+            limit = { 553 = { is_owned_by = TUR } }
+            553 = { transfer_state_to = FRA }
+        }
+        if = {
+            limit = { 554 = { is_owned_by = TUR } }
+            554 = { transfer_state_to = FRA }
+        }
+        if = {
+            limit = { 677 = { is_owned_by = TUR } }
+            677 = { transfer_state_to = FRA }
+        }
+        if = {
+            limit = { 680 = { is_owned_by = TUR } }
+            680 = { transfer_state_to = FRA }
+        }
+    }
+    if = {
+        limit = { country_exists = SAU }
+        if = {
+            limit = { 679 = { is_owned_by = TUR } }
+            679 = { add_core_of = SAU transfer_state_to = SAU }
+        }
+        if = {
+            limit = { 855 = { is_owned_by = TUR } }
+            855 = { add_core_of = SAU transfer_state_to = SAU }
+        }
+        if = {
+            limit = { 856 = { is_owned_by = TUR } }
+            856 = { add_core_of = SAU transfer_state_to = SAU }
+        }
+        if = {
+            limit = { 859 = { is_owned_by = TUR } }
+            859 = { add_core_of = SAU transfer_state_to = SAU }
+        }
+    }
+    if = {
+        limit = { 293 = { is_owned_by = TUR } }
+        293 = { add_core_of = YEM transfer_state_to = YEM }
+    }
+    if = {
+        limit = { is_in_faction_with = GER }
+        leave_faction = yes
+    }
+    if = {
+        limit = { has_idea = jg_sp_TUR }
+        remove_ideas = jg_sp_TUR
+    }
+    add_stability = -0.08
+    news_event = { id = era.31 }
+}
+
+jg_ankara = {
+    if = {
+        limit = { has_global_flag = jg_mudros NOT = { has_global_flag = jg_ankara } date > 1923.10.28 owns_state = 49 controls_state = 49 is_subject = no has_civil_war = no has_character = jg_kemal }
+        set_global_flag = jg_ankara
+        set_capital = { state = 49 }
+        set_popularities = { democratic = 62 neutrality = 23 communism = 15 }
+        set_politics = { ruling_party = democratic elections_allowed = no }
+        promote_character = jg_kemal
+        set_cosmetic_tag = JG_ANATOLIA
+        set_party_name = { ideology = democratic name = jg_tur_party long_name = jg_tur_party }
+        add_stability = 0.12
+        news_event = { id = era.32 }
+    }
+}
+
+jg_versailles = {
+    if = {
+        limit = { has_global_flag = jg_entente_won has_game_rule = { rule = jg_treaty option = ON } NOT = { has_global_flag = jg_conference } date > 1919.6.27 country_exists = GER NOT = { has_war_with = GER } }
+        set_global_flag = jg_conference
+        if = {
+            limit = { is_ai = no }
+            country_event = { id = era.40 }
+        }
+        else_if = {
+            limit = { ENG = { exists = yes is_ai = no is_in_faction_with = FRA NOT = { has_war_with = GER } } }
+            ENG = {
+                country_event = { id = era.40 }
+            }
+        }
+        else_if = {
+            limit = { USA = { exists = yes is_ai = no is_in_faction_with = FRA NOT = { has_war_with = GER } } }
+            USA = {
+                country_event = { id = era.40 }
+            }
+        }
+        else = {
+            country_event = { id = era.40 }
+        }
+    }
+}
+
+jg_polish_army = {
+    if = {
+        limit = { NOT = { has_global_flag = jg_pol_army } POL = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no owns_state = 10 controls_state = 10 } }
+        set_global_flag = jg_pol_army
+        POL = {
+            set_country_flag = jg_active
+            if = {
+                limit = { has_character = jg_pilsudski }
+                promote_character = jg_pilsudski
+            }
+            if = {
+                limit = { num_divisions < 1 }
+                10 = {
+                    create_unit = {
+                        division = "division_template = \"Пехотная дивизия\" start_experience_factor = 0.25 start_equipment_factor = 0.85"
+                        count = 14
+                        owner = POL
+                    }
+                }
+            }
+        }
+    }
+}
+
+jg_polish_question = {
+    if = {
+        limit = { NOT = { has_global_flag = jg_frontier } has_global_flag = jg_red_won date > 1919.2.13 date < 1923.1.1 original_tag = SOV has_government = communism has_civil_war = no has_war = no is_in_faction = no is_subject = no is_neighbor_of = POL POL = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no owns_state = 10 controls_state = 10 } }
+        set_global_flag = jg_frontier
+        save_global_event_target_as = jg_red_government
+        jg_polish_army = yes
+        if = {
+            limit = { POL = { is_ai = no } }
+            POL = {
+                country_event = { id = era.50 }
+            }
+        }
+        else = {
+            country_event = { id = era.51 }
+        }
+    }
+}
+
+jg_polish_war = {
+    if = {
+        limit = { POL = { exists = yes is_subject = no is_in_faction = no has_capitulated = no has_war = no owns_state = 10 controls_state = 10 } event_target:jg_red_government = { original_tag = SOV has_government = communism has_civil_war = no has_war = no is_in_faction = no is_subject = no is_neighbor_of = POL } }
+        set_global_flag = jg_pol_war
+        set_global_flag = { flag = jg_riga_wait days = 180 }
+        if = {
+            limit = { tag = POL }
+            declare_war_on = { target = event_target:jg_red_government type = annex_everything }
+        }
+        else = {
+            declare_war_on = { target = POL type = annex_everything }
+        }
+        news_event = { id = era.53 }
+    }
+    else = {
+        set_global_flag = jg_postponed
+        news_event = { id = era.57 }
+    }
+}
+
+jg_riga = {
+    set_global_flag = jg_riga
+    if = {
+        limit = { OR = { controls_state = 10 POL = { surrender_progress > 0.70 } } }
+        set_global_flag = jg_red_victory
+    }
+    else_if = {
+        limit = { POL = { controls_state = 206 OR = { controls_state = 202 controls_state = 219 } } }
+        set_global_flag = jg_pol_victory
+    }
+    white_peace = POL
+    if = {
+        limit = { has_global_flag = jg_red_victory }
+        if = {
+            limit = { 89 = { is_owned_by = POL } }
+            89 = { add_core_of = event_target:jg_red_government transfer_state_to = event_target:jg_red_government }
+        }
+        if = {
+            limit = { 91 = { is_owned_by = POL } }
+            91 = { add_core_of = event_target:jg_red_government transfer_state_to = event_target:jg_red_government }
+        }
+        if = {
+            limit = { 93 = { is_owned_by = POL } }
+            93 = { add_core_of = event_target:jg_red_government transfer_state_to = event_target:jg_red_government }
+        }
+        if = {
+            limit = { 94 = { is_owned_by = POL } }
+            94 = { add_core_of = event_target:jg_red_government transfer_state_to = event_target:jg_red_government }
+        }
+        if = {
+            limit = { 95 = { is_owned_by = POL } }
+            95 = { add_core_of = event_target:jg_red_government transfer_state_to = event_target:jg_red_government }
+        }
+        if = {
+            limit = { 96 = { is_owned_by = POL } }
+            96 = { add_core_of = event_target:jg_red_government transfer_state_to = event_target:jg_red_government }
+        }
+        if = {
+            limit = { 97 = { is_owned_by = POL } }
+            97 = { add_core_of = event_target:jg_red_government transfer_state_to = event_target:jg_red_government }
+        }
+        POL = {
+            add_stability = -0.07
+        }
+        news_event = { id = era.55 }
+    }
+    else = {
+        if = {
+            limit = { 93 = { is_owned_by = event_target:jg_red_government } }
+            93 = { add_core_of = POL transfer_state_to = POL }
+        }
+        if = {
+            limit = { 94 = { is_owned_by = event_target:jg_red_government } }
+            94 = { add_core_of = POL transfer_state_to = POL }
+        }
+        if = {
+            limit = { 95 = { is_owned_by = event_target:jg_red_government } }
+            95 = { add_core_of = POL transfer_state_to = POL }
+        }
+        if = {
+            limit = { 96 = { is_owned_by = event_target:jg_red_government } }
+            96 = { add_core_of = POL transfer_state_to = POL }
+        }
+        if = {
+            limit = { 97 = { is_owned_by = event_target:jg_red_government } }
+            97 = { add_core_of = POL transfer_state_to = POL }
+        }
+        if = {
+            limit = { has_global_flag = jg_pol_victory }
+            if = {
+                limit = { 206 = { is_owned_by = event_target:jg_red_government } }
+                206 = { add_core_of = POL transfer_state_to = POL }
+            }
+            news_event = { id = era.56 }
+        }
+        else = {
+            news_event = { id = era.54 }
+        }
+    }
+}
+
+jg_check_riga = {
+    if = {
+        limit = { has_global_flag = jg_pol_war NOT = { has_global_flag = jg_riga } has_game_rule = { rule = jg_treaty option = ON } has_war_with = POL is_in_faction = no POL = { is_in_faction = no } OR = { AND = { date > 1921.3.17 NOT = { has_global_flag = jg_riga_wait } } controls_state = 10 POL = { surrender_progress > 0.70 } POL = { controls_state = 206 OR = { controls_state = 202 controls_state = 219 } } } }
+        jg_riga = yes
+    }
+}

@@ -110,3 +110,13 @@ JG_FED_SER = { color = rgb { 100 133 102 } color_ui = rgb { 100 133 102 } }
 JG_FED_TUR = { color = rgb { 71 134 121 } color_ui = rgb { 71 134 121 } }
 
 JG_FED_ZKL = { color = rgb { 45 126 80 } color_ui = rgb { 45 126 80 } }
+
+JG_WEIMAR = { color = rgb { 104 111 125 } color_ui = rgb { 104 111 125 } }
+
+JG_COUNCILS = { color = rgb { 151 58 47 } color_ui = rgb { 151 58 47 } }
+
+JG_VIENNA = { color = rgb { 191 154 141 } color_ui = rgb { 191 154 141 } }
+
+JG_ANATOLIA = { color = rgb { 81 147 133 } color_ui = rgb { 81 147 133 } }
+
+JG_SHS = { color = rgb { 76 112 158 } color_ui = rgb { 76 112 158 } }

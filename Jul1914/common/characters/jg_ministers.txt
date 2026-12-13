@@ -231,8 +231,9 @@ characters = {
             idea_token = jg_min_ebert
             cost = 100
             traits = { jg_office_union }
-            available = { date < 1925.2.28 }
+            available = { NOT = { has_country_flag = jg_head_min_ebert } date < 1925.2.28 }
         }
+        country_leader = { ideology = socialism expire = "1955.1.1" }
     }
     jg_min_stresemann = {
         name = jg_min_stresemann
@@ -269,8 +270,9 @@ characters = {
             idea_token = jg_min_luxemburg
             cost = 75
             traits = { jg_office_editor }
-            available = { date < 1919.1.15 }
+            available = { NOT = { has_country_flag = jg_head_min_luxemburg } date < 1919.1.15 }
         }
+        country_leader = { ideology = marxism expire = "1955.1.1" }
     }
     jg_min_delbruck = {
         name = jg_min_delbruck

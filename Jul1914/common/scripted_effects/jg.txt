@@ -694,7 +694,7 @@ jg_rome = {
 }
 jg_schedule = {
     if = {
-        limit = { NOT = { has_global_flag = jg_mobilization } has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.7.27 date < 1914.8.1 jg_auto_ready = yes }
+        limit = { NOT = { has_global_flag = jg_mobilization } has_game_rule = { rule = jg_mobilize option = AUTO } date > 1914.7.27 date < 1914.9.1 has_global_flag = jg_ultimatum NOT = { has_global_flag = jg_mediation } jg_auto_ready = yes }
         set_global_flag = jg_mobilization
         set_global_flag = jg_war
         if = {
@@ -1310,6 +1310,14 @@ jg_end_entente = {
         limit = { has_game_rule = { rule = jg_treaty option = ON } has_global_flag = jg_war NOT = { has_global_flag = jg_war_end } }
         set_global_flag = jg_war_end
         set_global_flag = jg_entente_won
+        if = {
+            limit = { AUS = { exists = yes is_in_faction_with = GER OR = { has_war_with = FRA has_war_with = ENG } } }
+            set_global_flag = jg_habsburg_defeat
+        }
+        if = {
+            limit = { TUR = { exists = yes is_in_faction_with = GER OR = { has_war_with = FRA has_war_with = ENG } } }
+            set_global_flag = jg_sultan_defeat
+        }
         GER = {
             if = {
                 limit = { exists = yes OR = { tag = GER tag = AUS is_in_faction_with = GER } }
@@ -1680,195 +1688,207 @@ jg_end_entente = {
             }
         }
         if = {
-            limit = { 88 = { is_owned_by = AUS } }
-            88 = {
-                add_core_of = POL
-                transfer_state_to = POL
-            }
-        }
-        if = {
-            limit = { 89 = { is_owned_by = AUS } }
-            89 = {
-                add_core_of = POL
-                transfer_state_to = POL
-            }
-        }
-        if = {
-            limit = { 91 = { is_owned_by = AUS } }
-            91 = {
-                add_core_of = POL
-                transfer_state_to = POL
-            }
-        }
-        if = {
-            limit = { ITA = { exists = yes is_in_faction_with = FRA } }
+            limit = { has_global_flag = jg_habsburg_defeat country_exists = AUS }
             if = {
-                limit = { 39 = { is_owned_by = AUS } }
-                39 = {
-                    add_core_of = ITA
-                    transfer_state_to = ITA
+                limit = { 88 = { is_owned_by = AUS } }
+                88 = {
+                    add_core_of = POL
+                    transfer_state_to = POL
                 }
             }
             if = {
-                limit = { 850 = { is_owned_by = AUS } }
-                850 = {
-                    add_core_of = ITA
-                    transfer_state_to = ITA
+                limit = { 89 = { is_owned_by = AUS } }
+                89 = {
+                    add_core_of = POL
+                    transfer_state_to = POL
                 }
             }
             if = {
-                limit = { 736 = { is_owned_by = AUS } }
-                736 = {
-                    add_core_of = ITA
-                    transfer_state_to = ITA
+                limit = { 91 = { is_owned_by = AUS } }
+                91 = {
+                    add_core_of = POL
+                    transfer_state_to = POL
                 }
             }
             if = {
-                limit = { 852 = { is_owned_by = AUS } }
-                852 = {
-                    add_core_of = ITA
-                    transfer_state_to = ITA
+                limit = { ITA = { exists = yes is_in_faction_with = FRA } }
+                if = {
+                    limit = { 39 = { is_owned_by = AUS } }
+                    39 = {
+                        add_core_of = ITA
+                        transfer_state_to = ITA
+                    }
+                }
+                if = {
+                    limit = { 850 = { is_owned_by = AUS } }
+                    850 = {
+                        add_core_of = ITA
+                        transfer_state_to = ITA
+                    }
+                }
+                if = {
+                    limit = { 736 = { is_owned_by = AUS } }
+                    736 = {
+                        add_core_of = ITA
+                        transfer_state_to = ITA
+                    }
+                }
+                if = {
+                    limit = { 852 = { is_owned_by = AUS } }
+                    852 = {
+                        add_core_of = ITA
+                        transfer_state_to = ITA
+                    }
                 }
             }
-        }
-        if = {
-            limit = { 9 = { is_owned_by = AUS } }
-            9 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
+            if = {
+                limit = { 9 = { is_owned_by = AUS } }
+                9 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 69 = { is_owned_by = AUS } }
+                69 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 70 = { is_owned_by = AUS } }
+                70 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 71 = { is_owned_by = AUS } }
+                71 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 72 = { is_owned_by = AUS } }
+                72 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 73 = { is_owned_by = AUS } }
+                73 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 74 = { is_owned_by = AUS } }
+                74 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 75 = { is_owned_by = AUS } }
+                75 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 664 = { is_owned_by = AUS } }
+                664 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 972 = { is_owned_by = AUS } }
+                972 = {
+                    add_core_of = CZE
+                    transfer_state_to = CZE
+                }
+            }
+            if = {
+                limit = { 43 = { is_owned_by = AUS } }
+                43 = {
+                    add_core_of = HUN
+                    transfer_state_to = HUN
+                }
+            }
+            if = {
+                limit = { 154 = { is_owned_by = AUS } }
+                154 = {
+                    add_core_of = HUN
+                    transfer_state_to = HUN
+                }
+            }
+            if = {
+                limit = { 155 = { is_owned_by = AUS } }
+                155 = {
+                    add_core_of = HUN
+                    transfer_state_to = HUN
+                }
+            }
+            if = {
+                limit = { 973 = { is_owned_by = AUS } }
+                973 = {
+                    add_core_of = HUN
+                    transfer_state_to = HUN
+                }
+            }
+            if = {
+                limit = { 974 = { is_owned_by = AUS } }
+                974 = {
+                    add_core_of = HUN
+                    transfer_state_to = HUN
+                }
+            }
+            if = {
+                limit = { 76 = { is_owned_by = AUS } }
+                76 = {
+                    add_core_of = ROM
+                    transfer_state_to = ROM
+                }
+            }
+            if = {
+                limit = { 80 = { is_owned_by = AUS } }
+                80 = {
+                    add_core_of = ROM
+                    transfer_state_to = ROM
+                }
+            }
+            if = {
+                limit = { 82 = { is_owned_by = AUS } }
+                82 = {
+                    add_core_of = ROM
+                    transfer_state_to = ROM
+                }
+            }
+            if = {
+                limit = { 83 = { is_owned_by = AUS } }
+                83 = {
+                    add_core_of = ROM
+                    transfer_state_to = ROM
+                }
+            }
+            if = {
+                limit = { 84 = { is_owned_by = AUS } }
+                84 = {
+                    add_core_of = ROM
+                    transfer_state_to = ROM
+                }
+            }
+            AUS = {
+                jg_danube = yes
             }
         }
         if = {
-            limit = { 69 = { is_owned_by = AUS } }
-            69 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 70 = { is_owned_by = AUS } }
-            70 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 71 = { is_owned_by = AUS } }
-            71 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 72 = { is_owned_by = AUS } }
-            72 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 73 = { is_owned_by = AUS } }
-            73 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 74 = { is_owned_by = AUS } }
-            74 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 75 = { is_owned_by = AUS } }
-            75 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 664 = { is_owned_by = AUS } }
-            664 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 972 = { is_owned_by = AUS } }
-            972 = {
-                add_core_of = CZE
-                transfer_state_to = CZE
-            }
-        }
-        if = {
-            limit = { 43 = { is_owned_by = AUS } }
-            43 = {
-                add_core_of = HUN
-                transfer_state_to = HUN
-            }
-        }
-        if = {
-            limit = { 154 = { is_owned_by = AUS } }
-            154 = {
-                add_core_of = HUN
-                transfer_state_to = HUN
-            }
-        }
-        if = {
-            limit = { 155 = { is_owned_by = AUS } }
-            155 = {
-                add_core_of = HUN
-                transfer_state_to = HUN
-            }
-        }
-        if = {
-            limit = { 973 = { is_owned_by = AUS } }
-            973 = {
-                add_core_of = HUN
-                transfer_state_to = HUN
-            }
-        }
-        if = {
-            limit = { 974 = { is_owned_by = AUS } }
-            974 = {
-                add_core_of = HUN
-                transfer_state_to = HUN
-            }
-        }
-        if = {
-            limit = { 76 = { is_owned_by = AUS } }
-            76 = {
-                add_core_of = ROM
-                transfer_state_to = ROM
-            }
-        }
-        if = {
-            limit = { 80 = { is_owned_by = AUS } }
-            80 = {
-                add_core_of = ROM
-                transfer_state_to = ROM
-            }
-        }
-        if = {
-            limit = { 82 = { is_owned_by = AUS } }
-            82 = {
-                add_core_of = ROM
-                transfer_state_to = ROM
-            }
-        }
-        if = {
-            limit = { 83 = { is_owned_by = AUS } }
-            83 = {
-                add_core_of = ROM
-                transfer_state_to = ROM
-            }
-        }
-        if = {
-            limit = { 84 = { is_owned_by = AUS } }
-            84 = {
-                add_core_of = ROM
-                transfer_state_to = ROM
+            limit = { has_global_flag = jg_sultan_defeat country_exists = TUR }
+            TUR = {
+                jg_mudros = yes
             }
         }
         if = {

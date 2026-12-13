@@ -250,24 +250,24 @@ scripted_gui = {
         window_name = "jg_dispatch"
         context_type = player_context
         ai_enabled = { always = no }
-        visible = { is_ai = no has_country_flag = jg_panel has_country_flag = jg_dispatch }
+        visible = { is_ai = no has_country_flag = jg_panel has_country_flag = jg_dispatch NOT = { has_country_flag = jg_papers } }
         effects = {
             jg_nav_cabinet_click = {
                 clr_country_flag = jg_lab
-                clr_country_flag = jg_dispatch
+                clr_country_flag = jg_dispatch clr_country_flag = jg_papers
             }
             jg_nav_lab_click = {
                 clr_country_flag = jg_lab
-                clr_country_flag = jg_dispatch
+                clr_country_flag = jg_dispatch clr_country_flag = jg_papers
                 set_country_flag = jg_lab
             }
             jg_nav_dispatch_click = {
                 clr_country_flag = jg_lab
-                clr_country_flag = jg_dispatch
-                set_country_flag = jg_dispatch
+                clr_country_flag = jg_dispatch clr_country_flag = jg_papers
+                set_country_flag = jg_dispatch set_country_flag = jg_papers
             }
             jg_close_click = {
-                clr_country_flag = jg_panel clr_country_flag = jg_lab clr_country_flag = jg_dispatch
+                clr_country_flag = jg_panel clr_country_flag = jg_lab clr_country_flag = jg_dispatch clr_country_flag = jg_papers
             }
         }
         triggers = {
@@ -325,6 +325,71 @@ scripted_gui = {
             jg_status_8_0_visible = {
                 NOT = { has_global_flag = jg_war_end }
             }
+        }
+    }
+    jg_papers_script = {
+        window_name = "jg_papers"
+        context_type = player_context
+        ai_enabled = { always = no }
+        visible = { is_ai = no has_country_flag = jg_panel has_country_flag = jg_dispatch has_country_flag = jg_papers }
+        effects = {
+            jg_nav_cabinet_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch clr_country_flag = jg_papers
+            }
+            jg_nav_lab_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch clr_country_flag = jg_papers
+                set_country_flag = jg_lab
+            }
+            jg_nav_dispatch_click = {
+                clr_country_flag = jg_lab
+                clr_country_flag = jg_dispatch clr_country_flag = jg_papers
+                set_country_flag = jg_dispatch
+            }
+            jg_close_click = {
+                clr_country_flag = jg_panel clr_country_flag = jg_lab clr_country_flag = jg_dispatch clr_country_flag = jg_papers
+            }
+        }
+        triggers = {
+            jg_outcome_0_0_visible = { has_global_flag = jg_ottoman_hold }
+            jg_outcome_0_1_visible = { has_global_flag = jg_london NOT = { OR = { has_global_flag = jg_ottoman_hold } } }
+            jg_outcome_0_2_visible = { has_global_flag = jg_b1 NOT = { OR = { has_global_flag = jg_ottoman_hold has_global_flag = jg_london } } }
+            jg_outcome_0_3_visible = { has_start_date > 1912.1.1 NOT = { OR = { has_global_flag = jg_ottoman_hold has_global_flag = jg_london has_global_flag = jg_b1 } } }
+            jg_outcome_0_4_visible = { always = yes NOT = { OR = { has_global_flag = jg_ottoman_hold has_global_flag = jg_london has_global_flag = jg_b1 has_start_date > 1912.1.1 } } }
+            jg_outcome_1_0_visible = { has_global_flag = jg_sofia_win }
+            jg_outcome_1_1_visible = { has_global_flag = jg_bucharest NOT = { OR = { has_global_flag = jg_sofia_win } } }
+            jg_outcome_1_2_visible = { has_global_flag = jg_b2 NOT = { OR = { has_global_flag = jg_sofia_win has_global_flag = jg_bucharest } } }
+            jg_outcome_1_3_visible = { has_start_date > 1912.1.1 NOT = { OR = { has_global_flag = jg_sofia_win has_global_flag = jg_bucharest has_global_flag = jg_b2 } } }
+            jg_outcome_1_4_visible = { always = yes NOT = { OR = { has_global_flag = jg_sofia_win has_global_flag = jg_bucharest has_global_flag = jg_b2 has_start_date > 1912.1.1 } } }
+            jg_outcome_2_0_visible = { has_global_flag = jg_mediation }
+            jg_outcome_2_1_visible = { has_global_flag = jg_ultimatum NOT = { OR = { has_global_flag = jg_mediation } } }
+            jg_outcome_2_2_visible = { has_global_flag = jg_sarajevo NOT = { OR = { has_global_flag = jg_mediation has_global_flag = jg_ultimatum } } }
+            jg_outcome_2_3_visible = { always = yes NOT = { OR = { has_global_flag = jg_mediation has_global_flag = jg_ultimatum has_global_flag = jg_sarajevo } } }
+            jg_outcome_3_0_visible = { has_global_flag = jg_weimar }
+            jg_outcome_3_1_visible = { has_global_flag = jg_councils NOT = { OR = { has_global_flag = jg_weimar } } }
+            jg_outcome_3_2_visible = { has_global_flag = jg_kaiser NOT = { OR = { has_global_flag = jg_weimar has_global_flag = jg_councils } } }
+            jg_outcome_3_3_visible = { has_global_flag = jg_kiel NOT = { OR = { has_global_flag = jg_weimar has_global_flag = jg_councils has_global_flag = jg_kaiser } } }
+            jg_outcome_3_4_visible = { always = yes NOT = { OR = { has_global_flag = jg_weimar has_global_flag = jg_councils has_global_flag = jg_kaiser has_global_flag = jg_kiel } } }
+            jg_outcome_4_0_visible = { has_global_flag = jg_danube }
+            jg_outcome_4_1_visible = { always = yes NOT = { OR = { has_global_flag = jg_danube } } }
+            jg_outcome_5_0_visible = { has_global_flag = jg_ankara }
+            jg_outcome_5_1_visible = { has_global_flag = jg_mudros NOT = { OR = { has_global_flag = jg_ankara } } }
+            jg_outcome_5_2_visible = { always = yes NOT = { OR = { has_global_flag = jg_ankara has_global_flag = jg_mudros } } }
+            jg_outcome_6_0_visible = { has_global_flag = jg_standard }
+            jg_outcome_6_1_visible = { has_global_flag = jg_punitive NOT = { OR = { has_global_flag = jg_standard } } }
+            jg_outcome_6_2_visible = { has_global_flag = jg_lenient NOT = { OR = { has_global_flag = jg_standard has_global_flag = jg_punitive } } }
+            jg_outcome_6_3_visible = { has_global_flag = jg_conference NOT = { OR = { has_global_flag = jg_standard has_global_flag = jg_punitive has_global_flag = jg_lenient } } }
+            jg_outcome_6_4_visible = { always = yes NOT = { OR = { has_global_flag = jg_standard has_global_flag = jg_punitive has_global_flag = jg_lenient has_global_flag = jg_conference } } }
+            jg_outcome_7_0_visible = { has_global_flag = jg_negotiated }
+            jg_outcome_7_1_visible = { has_global_flag = jg_postponed NOT = { OR = { has_global_flag = jg_negotiated } } }
+            jg_outcome_7_2_visible = { has_global_flag = jg_pol_war NOT = { OR = { has_global_flag = jg_negotiated has_global_flag = jg_postponed } } }
+            jg_outcome_7_3_visible = { has_global_flag = jg_frontier NOT = { OR = { has_global_flag = jg_negotiated has_global_flag = jg_postponed has_global_flag = jg_pol_war } } }
+            jg_outcome_7_4_visible = { always = yes NOT = { OR = { has_global_flag = jg_negotiated has_global_flag = jg_postponed has_global_flag = jg_pol_war has_global_flag = jg_frontier } } }
+            jg_outcome_8_0_visible = { has_global_flag = jg_red_victory }
+            jg_outcome_8_1_visible = { has_global_flag = jg_pol_victory NOT = { OR = { has_global_flag = jg_red_victory } } }
+            jg_outcome_8_2_visible = { has_global_flag = jg_riga NOT = { OR = { has_global_flag = jg_red_victory has_global_flag = jg_pol_victory } } }
+            jg_outcome_8_3_visible = { always = yes NOT = { OR = { has_global_flag = jg_red_victory has_global_flag = jg_pol_victory has_global_flag = jg_riga } } }
         }
     }
 }

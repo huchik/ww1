@@ -54,3 +54,5 @@ recruit_character = jg_min_czernin
 recruit_character = jg_min_adl
 recruit_character = jg_min_bilinski
 recruit_character = jg_min_aeh
+
+recruit_character = jg_renner

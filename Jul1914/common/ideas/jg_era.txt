@@ -1,0 +1,22 @@
+ideas = {
+    country = {
+        jg_debt = {
+            picture = jg_sp_GER
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = -0.10 political_power_gain = -0.12 }
+        }
+        jg_heavy_debt = {
+            picture = jg_sp_GER
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { industrial_capacity_factory = -0.20 political_power_gain = -0.25 stability_factor = -0.08 }
+        }
+        jg_credit = {
+            picture = jg_sp_GER
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = { production_speed_industrial_complex_factor = 0.12 stability_factor = 0.05 }
+        }
+    }
+}

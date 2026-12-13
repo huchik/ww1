@@ -1,0 +1,7 @@
+characters = {
+    jg_renner = {
+        name = jg_renner
+        portraits = { civilian = { large = GFX_jg_renner } }
+        country_leader = { ideology = socialism expire = "1950.12.31" }
+    }
+}
