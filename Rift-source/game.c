@@ -5,8 +5,8 @@
 #include <stdlib.h>
 #include <string.h>
 #define V(x,y,z) (Vector3){x,y,z}
-#define N 112
-#define H 48
+#define N 168
+#define H 72
 #define ALL (N*N*H)
 typedef struct{int x,y,z;} Cell;
 unsigned char b[N][H][N],seen[N][H][N];
@@ -45,7 +45,7 @@ void indexWorld(){
 }
 typedef struct {Vector3 p;float angle,time,panic;} Bot;
 Bot bots[12];
-int hp[12];float reboot[12],spark[12];
+int hp[12];float spark[12];
 typedef struct{Cell p;unsigned char m;} Piece;
 typedef struct{int start,count;float drop,speed;int steps,crushed;} Mass;
 Piece parts[ALL];Mass mass[ALL];int used,groups;
@@ -58,11 +58,28 @@ int target(Vector3 v){
 }
 void zap(int j,int damage){
  hp[j]-=damage;spark[j]=.15;
- if(hp[j]<=0){hp[j]=0;reboot[j]=6;}
+ if(hp[j]<=0){hp[j]=0;for(int k=0;k<28;k++)chips[cursor++%1100]=(Chip){Vector3Add(bots[j].p,V(0,1,0)),V(rand()%9-4,rand()%10,rand()%9-4),1.2,k%2?ORANGE:DARKBLUE};}
+}
+int pilot;
+Vector3 jet,heading;
+float course,climb,bank,thrust;
+void launch(){
+ jet=V(28,19,68);course=PI;climb=-.21f;bank=0;thrust=16;heading=V(0,0,-1);
+}
+void flight(float dt,float turn,float rise,float gas){
+ bank+=(turn*.65f-bank)*dt*5;
+ course+=bank*dt*2.35f;
+ climb+=(rise*.72f-climb)*dt*2.7f;
+ thrust=Clamp(thrust+gas*dt*13,7,37);
+ heading=V(sinf(course)*cosf(climb),sinf(climb),cosf(course)*cosf(climb));
+ jet=Vector3Add(jet,Vector3Scale(heading,dt*thrust));
+ jet.y=Clamp(jet.y,2,68);
+ if(hypotf(jet.x-28,jet.z-28)>115){course=atan2f(28-jet.x,28-jet.z);bank=0;}
 }
 void load(int l){
+ pilot=0;
  airborne=used=groups=0;shock=0;
- for(int j=0;j<12;j++){hp[j]=3;reboot[j]=spark[j]=0;}
+ for(int j=0;j<12;j++){hp[j]=3+j%3;spark[j]=0;}
  level=l;memset(b,0,sizeof b);memset(chips,0,sizeof chips);
  switch(l){
  case 0:for(int i=0;i<6;i++)house(6+i%3*17,7+i/3*20,10,10,4,i%2+1);break;
@@ -79,13 +96,13 @@ void load(int l){
  }
  for(int i=0;i<5;i++)tree(3+i*12,3);
  for(int x=55;x>=0;x--)for(int y=23;y>=0;y--)for(int z=55;z>=0;z--)
- box(x*2,y*2,z*2,2,2,2,b[x][y][z]);
+ box(x*3,y*3,z*3,3,3,3,b[x][y][z]);
  for(int i=0;i<12;i++)bots[i]=(Bot){V(6+i*4,0,46+i%3),i*1.7f,2,0};
  indexWorld();total=left;score=0;
 }
 int solid(int x,int y,int z){return x>=0&&x<N&&y>=0&&y<H&&z>=0&&z<N&&b[x][y][z];}
 void erase(int x,int y,int z){
- Chip *c=&chips[cursor++%1100];*c=(Chip){V(x*.5+.25,y*.5+.25,z*.5+.25),V(rand()%11-5,rand()%9,rand()%11-5),1.4,color(x,y,z)};b[x][y][z]=0;
+ Chip *c=&chips[cursor++%1100];*c=(Chip){V(x/3.f+.16667f,y/3.f+.16667f,z/3.f+.16667f),V(rand()%11-5,rand()%9,rand()%11-5),1.4,color(x,y,z)};b[x][y][z]=0;
 }
 void smash(Cell p,int r){
  int live=0;used=0;
@@ -122,7 +139,7 @@ void gravity(float dt){
  for(int g=0;g<groups;g++){
  Mass *m=mass+g;if(!m->count)continue;
  Piece *p=parts+m->start;
- m->speed+=19.62f*dt;m->drop+=m->speed*dt;
+ m->speed+=29.43f*dt;m->drop+=m->speed*dt;
  while(m->count){
  int d=m->steps,touch=0;
  for(int i=0;i<m->count;i++)if(contact(p[i].p,d)){touch=1;break;}
@@ -146,18 +163,18 @@ void gravity(float dt){
 }
 int blocked(Vector3 p){
  if(p.x<.4||p.z<.4||p.x>55.6||p.z>55.6||p.y<0)return 1;
- for(int i=0;i<4;i++)for(int j=0;j<7;j++)if(solid(2*(p.x+(i%2?.34:-.34)),2*(p.y+j*.435),2*(p.z+(i/2?.34:-.34))))return 1;
+ for(int i=0;i<4;i++)for(int j=0;j<10;j++)if(solid(3*(p.x+(i%2?.34:-.34)),3*(p.y+j*.29),3*(p.z+(i/2?.34:-.34))))return 1;
  return 0;
 }
 void patrol(float dt){
  for(int i=0;i<12;i++){
  Bot *a=bots+i;spark[i]-=dt;
- if(!hp[i]){if((reboot[i]-=dt)>0)continue;hp[i]=3;}
+ if(!hp[i])continue;
  if(blocked(a->p))a->p=V(6+i*4,0,49);
 
  a->panic-=dt;
  if((a->time-=dt)<0){a->angle+=(rand()%301-150)*.01f;a->time=1+rand()%4;}
- float step=dt*(a->panic>0?6:1.75);
+ float step=dt*(a->panic>0?6:(float[]){2,3.8,1.15}[i%3]);
  Vector3 p=Vector3Add(a->p,V(step*sinf(a->angle),0,step*cosf(a->angle)));
  if(blocked(p))a->angle+=2.32f;else a->p=p;
  }
@@ -165,6 +182,9 @@ void patrol(float dt){
 #ifdef TEST
 #include <assert.h>
 int main(){
+ launch();flight(.02,0,0,0);assert(jet.z<68);
+ for(int j=0;j<500;j++){flight(.02,1,1,1);assert(jet.y<=68&&thrust<=37);}
+ assert(jet.y>19&&thrust==37);
  box(8,0,8,1,5,1,1);box(8,5,8,4,3,4,2);
  indexWorld();total=left;smash((Cell){8,4,8},0);
  assert(airborne==48);for(int i=0;i<100;i++)gravity(.02);
@@ -176,17 +196,31 @@ int main(){
  memset(b,0,sizeof b);box(8,0,8,1,2,1,1);box(8,6,8,4,3,4,2);
  smash((Cell){0,0,0},0);for(int i=0;i<100;i++)gravity(.02);
  assert(left==49&&b[8][2][8]&&b[9][1][8]&&!b[8][4][8]);
- load(0);assert(target(bots[0].p)==0);zap(0,3);assert(target(bots[0].p)==-1);patrol(6.1);assert(hp[0]==3);
- for(int i=0;i<10;i++){load(i);assert(!blocked(V(28,0,50)));for(int k=0;k<600;k++){patrol(.02);for(int j=0;j<12;j++)assert(!blocked(bots[j].p));}int hits=0;while(score<65){int prev=left;smash(list[n/2],10);for(int k=0;k<200&&airborne;k++)gravity(.02);assert(!airborne&&left<prev);hits++;}printf("%d %d %d\n",i,total,hits);}}
+ load(0);assert(target(bots[0].p)==0);zap(0,3);assert(target(bots[0].p)==-1);patrol(6.1);assert(hp[0]==0);
+ for(int i=0;i<10;i++){load(i);assert(!blocked(V(28,0,50)));for(int k=0;k<600;k++){patrol(.02);for(int j=0;j<12;j++)assert(!blocked(bots[j].p));}int hits=0;while(score<65){int prev=left;smash(list[n/2],15);for(int k=0;k<200&&airborne;k++)gravity(.02);assert(!airborne&&left<prev);hits++;}printf("%d %d %d\n",i,total,hits);}}
 #else
 #include "rlgl.h"
 void robots(void){
  for(int i=0;i<12;i++){
- if(!hp[i])continue; Bot a=bots[i];float t=GetTime()*(a.panic>0?17:8)+i;
+ if(!hp[i]){DrawCube(bots[i].p,.94,.46,.73,DARKGRAY);continue;} Bot a=bots[i];float t=GetTime()*(a.panic>0?17:8)+i;
  Color c=a.panic>0?ORANGE:(i%2?SKYBLUE:GOLD);
  if(spark[i]>0)c=RED;
- DrawCube(V(a.p.x,2.55,a.p.z),.28*hp[i],.065,.07,hp[i]==3?GREEN:RED);
+ DrawCube(V(a.p.x,2.55,a.p.z),.28*hp[i],.065,.07,hp[i]==3+i%3?GREEN:RED);
  rlPushMatrix();rlTranslatef(a.p.x,0,a.p.z);rlRotatef(a.angle*RAD2DEG,0,1,0);
+ if(i%3==1){
+ DrawCube(V(0,1.06,0),1.15,.62,1.15,PURPLE);
+ DrawCube(V(0,1.55,0),.7,.58,.7,WHITE);
+ DrawCube(V(0,1.6,.38),.53,.22,.1,spark[i]>0?RED:SKYBLUE);
+ for(int j=-1;j<=1;j+=2)for(int k=-1;k<=1;k+=2){
+ DrawCube(V(.58*j,.53,.42*k),.35,.93,.32,DARKGRAY);
+ DrawCube(V(.58*j,.15,.42*k+.13*sinf(t*j*k)),.39,.3,.56,PURPLE);}
+ rlPopMatrix();continue;}
+ if(i%3==2){
+ DrawCube(V(0,1,0),1.34,.9,1.19,spark[i]>0?RED:ORANGE);
+ DrawCube(V(0,1.7,0),.95,.62,.92,DARKGRAY);
+ DrawCube(V(0,1.7,.49),.8,.12,.1,GOLD);
+ for(int j=-1;j<=1;j+=2)DrawCube(V(j*.59,.35,0),.46,.69,1.64,BLACK);
+ rlPopMatrix();continue;}
  DrawCube(V(0,.02,0),1,.03,.75,DARKGRAY);
  for(int j=-1;j<=1;j+=2){
  DrawCube(V(j*.19,.39+.12*j*cosf(t),j*.22*sinf(t)),.28,.68,.32,DARKBLUE);
@@ -204,7 +238,7 @@ void label(const char*s,int x,int y,int h,Color c){DrawTextEx(font,s,(Vector2){x
 #define lime (Color){199,249,84,255}
 int main(){
  SetConfigFlags(FLAG_WINDOW_RESIZABLE|FLAG_MSAA_4X_HINT);
- InitWindow(1280,720,"RIFT 3.0");SetWindowMinSize(960,600);SetExitKey(0);SetTargetFPS(90);
+ InitWindow(1280,720,"RIFT 4.0");SetWindowMinSize(960,600);SetExitKey(0);SetTargetFPS(90);
  int cp[400];for(int i=0;i<400;i++)cp[i]=i<96?32+i:1024+i-96;
  font=LoadFontEx("C:/Windows/Fonts/arialbd.ttf",64,cp,400);SetTextureFilter(font.texture,TEXTURE_FILTER_BILINEAR);
  InitAudioDevice();short data[15000];for(int i=0;i<15000;i++)data[i]=(sin(i*.019)*11000+rand()%13000-6500)*exp(-i*.00028);
@@ -227,6 +261,14 @@ int main(){
  if(click||IsKeyPressed(KEY_ENTER)){menu=0;DisableCursor();load(sel);pos=V(28,0,50);yaw=0;pitch=.12;vy=fly=0;cool=.35;}
  }else{
  if(IsKeyPressed(KEY_R)){load(sel);pos=V(28,0,50);vy=yaw=0;pitch=.12;}
+ if(IsKeyPressed(KEY_E)){pilot=!pilot;if(pilot)launch();}
+ if(pilot){
+ flight(dt,IsKeyDown(KEY_A)-IsKeyDown(KEY_D),IsKeyDown(KEY_SPACE)-IsKeyDown(KEY_LEFT_CONTROL),IsKeyDown(KEY_W)-IsKeyDown(KEY_S));
+ for(int j=-5;j<=5;j++){
+ Vector3 v=Vector3Add(jet,Vector3Scale(V(cosf(course),0,-sinf(course)),j));
+ Cell c={floorf(v.x*3),floorf(v.y*3),floorf(v.z*3)};
+ if(solid(c.x,c.y,c.z)){smash(c,13);shock=.3;pilot=0;break;}}
+ }else{
  if(IsKeyPressed(KEY_F)){fly=!fly;vy=0;}
  Vector2 m=GetMouseDelta();yaw+=m.x*.0024;pitch=Clamp(pitch-m.y*.0024,-1.54,1.54);
  float a=IsKeyDown(KEY_W)-IsKeyDown(KEY_S),d=IsKeyDown(KEY_D)-IsKeyDown(KEY_A),speed=dt*(IsKeyDown(KEY_LEFT_SHIFT)?18:9);
@@ -237,21 +279,26 @@ int main(){
  else if(blocked(tmp)&&IsKeyDown(KEY_SPACE))vy=11;else vy=fmaxf(-24,vy-27*dt);
  for(int i=0;i<10;i++){tmp=pos;tmp.y=fminf(37,pos.y+vy*dt/10);if(!blocked(tmp))pos=tmp;else vy=0;}
  }
+ }
  Vector3 eye=Vector3Add(pos,V(0,2.38,0)),dir=V(sinf(yaw)*cosf(pitch),sinf(pitch),-cosf(yaw)*cosf(pitch));
  Camera3D cam={eye,Vector3Add(eye,dir),V(0,1,0),75,CAMERA_PERSPECTIVE};
  if(menu){float t=GetTime()*.105;cam.position=V(28+43*sinf(t),29,26+43*cosf(t));cam.target=V(28-9*cosf(t),4,26+9*sinf(t));cam.fovy=54;}
+ if(pilot&&!menu){
+ cam.position=Vector3Add(Vector3Subtract(jet,Vector3Scale(heading,15)),V(0,5,0));
+ cam.position.y=fmaxf(cam.position.y,3);
+ cam.target=Vector3Add(jet,Vector3Scale(heading,6));}
  flash-=dt;
  if(!menu){shock-=dt;gravity(dt);
  if(blocked(pos)){pos=V(28,0,50);vy=0;}
  patrol(dt);for(int i=0;i<3;i++)if(IsKeyPressed(KEY_ONE+i))mode=i;
  mode=(mode+3+(int)Clamp(GetMouseWheelMove(),-1,1))%3;}
  Cell hit={-1};cool-=dt;
- if(!menu)for(float t=0;t<80;t+=.08){
+ if(!menu&&!pilot)for(float t=0;t<80;t+=.08){
  Vector3 v=Vector3Add(eye,Vector3Scale(dir,t));if(v.y<0)break;
- int bot=target(v);v=Vector3Scale(v,2);if(bot>=0||solid(floorf(v.x),floorf(v.y),floorf(v.z))){
+ int bot=target(v);v=Vector3Scale(v,3);if(bot>=0||solid(floorf(v.x),floorf(v.y),floorf(v.z))){
  if(bot<0)hit=(Cell){v.x,v.y,v.z};if(cool<=0&&(IsMouseButtonDown(0)||IsMouseButtonDown(1))){
- int big=IsMouseButtonDown(1);int r=big?10:(int[]){2,6,13}[mode];
- cool=big?.66:(float[]){.075,.32,1.1}[mode];end=Vector3Scale(v,.5);flash=.1;
+ int big=IsMouseButtonDown(1);int r=big?15:(int[]){2,9,19}[mode];
+ cool=big?.66:(float[]){.075,.32,1.1}[mode];end=Vector3Scale(v,1.f/3);flash=.1;
  for(int i=0;i<12;i++){Vector3 delta=Vector3Subtract(bots[i].p,end);
  if(Vector3Length(delta)<14){bots[i].panic=bots[i].time=2;bots[i].angle=atan2f(delta.x,delta.z);}}
  if(bot>=0)zap(bot,big?3:mode+1);else smash(hit,r);
@@ -270,19 +317,21 @@ int main(){
  Color c=color(x,y,z);
  if(solid(x,y+1,z))c=ColorBrightness(c,-.16);
  if(solid(x+1,y,z)&&solid(x-1,y,z))c=ColorBrightness(c,-.09);
- if(!y)DrawPlane(V(x*.5+.45,.025,z*.5+.45),(Vector2){.85,.85},GetColor(0x40505aff));
- DrawCube(V(x*.5+.25,y*.5+.25,z*.5+.25),.5,.5,.5,c);}
- if(hit.x>=0)DrawCubeWires(V(hit.x*.5+.25,hit.y*.5+.25,hit.z*.5+.25),.52,.52,.52,lime);
+ if(!y)DrawPlane(V(x/3.f+.29,.025,z/3.f+.29),(Vector2){.56,.56},GetColor(0x40505aff));
+ DrawCube(V(x/3.f+.16667f,y/3.f+.16667f,z/3.f+.16667f),.33334,.33334,.33334,c);}
+ if(hit.x>=0)DrawCubeWires(V(hit.x/3.f+.16667f,hit.y/3.f+.16667f,hit.z/3.f+.16667f),.35,.35,.35,lime);
  for(int i=0;i<1100;i++){Chip*c=chips+i;if(c->t<=0)continue;c->t-=dt;c->v.y-=23*dt;c->p=Vector3Add(c->p,Vector3Scale(c->v,dt));if(c->p.y<.15){c->p.y=.15;c->v.y*=-.36;}float s=Clamp(c->t,.01,.34);DrawCube(c->p,s,s,s,c->c);}
  for(int g=0;g<groups;g++){
  Mass m=mass[g];
  for(int i=0;i<m.count;i++){
  Piece a=parts[m.start+i];Cell c=a.p;
- DrawCube(V(c.x*.5+.25,(c.y-m.drop)*.5+.25,c.z*.5+.25),.5,.5,.5,GetColor((pal[a.m]<<8)|255));}}
+ DrawCube(V(c.x/3.f+.16667f,(c.y-m.drop)/3.f+.16667f,c.z/3.f+.16667f),.33334,.33334,.33334,GetColor((pal[a.m]<<8)|255));}}
  for(int i=0;i<3;i++){
  float a=GetTime()*(.28+.05*i)+i*2.094;
  float x=28+34*sinf(a),z=28+34*cosf(a);
- rlPushMatrix();rlTranslatef(x,25+i*4,z);rlRotatef(a*RAD2DEG+90,0,1,0);rlRotatef(17,0,0,1);
+ rlPushMatrix();
+ if(i==0&&pilot&&!menu){rlTranslatef(jet.x,jet.y,jet.z);rlRotatef(course*RAD2DEG,0,1,0);rlRotatef(-climb*RAD2DEG,1,0,0);rlRotatef(-bank*RAD2DEG,0,0,1);}
+ else{rlTranslatef(x,25+i*4,z);rlRotatef(a*RAD2DEG+90,0,1,0);rlRotatef(17,0,0,1);}
  Color stripe=i==0?RED:i==1?BLUE:GOLD;
  DrawCube(V(0,0,0),1.25,1.15,8,WHITE);
  DrawCube(V(0,.61,2.2),1,.55,2,SKYBLUE);
@@ -294,7 +343,7 @@ int main(){
  DrawCube(V(j*3,-.48,-4),.18,.18,8,Fade(WHITE,.55));}
  rlPopMatrix();}
  robots();
- if(!menu){
+ if(!menu&&!pilot){
  Vector3 right=Vector3Normalize(Vector3CrossProduct(dir,V(0,1,0))),up=Vector3CrossProduct(right,dir);
  Vector3 orb=Vector3Add(eye,Vector3Add(Vector3Scale(dir,.47),Vector3Add(Vector3Scale(right,.25),Vector3Scale(up,-.2))));
  DrawSphere(orb,.049+mode*.009,neon[mode]);
@@ -303,13 +352,19 @@ int main(){
  if(flash>0)DrawCylinderEx(orb,end,.012,.04,8,neon[mode]);}
  EndMode3D();if(!menu&&shock>0)DrawRectangle(0,0,w,h,Fade(ORANGE,shock*.5));
  if(menu){
- DrawRectangle(0,0,380,h,ink);label("RIFT 3.0",28,16,66,lime);label("ВЫБЕРИ ПЛОЩАДКУ",32,87,18,WHITE);
+ DrawRectangle(0,0,380,h,ink);label("RIFT 4.0",28,16,66,lime);label("ВЫБЕРИ ПЛОЩАДКУ",32,87,18,WHITE);
  for(int i=0;i<10;i++){int y=125+i*37;if(i==sel)DrawRectangle(20,y,340,35,lime);
  label(TextFormat("%02d   %s",i+1,names[i]),32,y+5,22,i==sel?ink:WHITE);
  if(done[i])label("+",330,y+3,24,i==sel?ink:lime);}
  label("ENTER   Начать     ESC   Выход",28,h-54,19,WHITE);
  DrawRectangle(401,h-83,425,57,ink);label("ЦЕЛЬ    Снести 65% блоков",421,h-70,25,lime);
  }else{
+ if(pilot){
+ DrawRectangle(15,15,440,55,ink);label(TextFormat("ВЫСОТА %.0f м    СКОРОСТЬ %.0f м/с",jet.y,thrust),28,28,21,lime);
+ DrawRectangle(0,h-50,w,50,ink);label("A / D   Курс    W / S   Скорость    SPACE / CTRL   Высота    E   Выйти    R   Сброс",22,h-36,19,WHITE);
+ }else{
+ int alive=0;for(int j=0;j<12;j++)alive+=hp[j]>0;
+ DrawRectangle(15,105,330,38,ink);label(TextFormat("E   Самолёт     NPC   %d / 12",alive),29,112,19,lime);
  DrawRectangle(w-310,h-110,290,48,ink);
  label(TextFormat("1 / 2 / 3    %s",gear[mode]),w-295,h-100,22,neon[mode]);
  DrawRectangle(w-310,h-65,290*(1-Clamp(cool/1.1,0,1)),4,neon[mode]);
@@ -319,6 +374,7 @@ int main(){
  DrawRectangle(0,h-46,w,46,ink);label("WASD   Ход    SHIFT   Бег    ЛКМ / ПКМ   Оружие / мощный снос    F   Полёт    R   Сброс    ESC   Карты",16,h-33,16,WHITE);
  if(fly)label("SPACE  +     CTRL  -",w-230,28,21,ink);
  DrawCircle(w/2,h/2,5,ink);DrawCircle(w/2,h/2,3,cool>0?ORANGE:lime);}
+ }
  EndDrawing();}
  CloseWindow();return 0;}
 #endif
