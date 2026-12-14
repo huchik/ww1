@@ -11,6 +11,7 @@
 typedef struct{int x,y,z;} Cell;
 unsigned char b[N][H][N],seen[N][H][N];
 Cell q[ALL],list[ALL],dirs[]={{1,0,0},{-1,0,0},{0,1,0},{0,-1,0},{0,0,1},{0,0,-1}};
+int airborne;
 int n,total,left,level,score,done[10];
 unsigned pal[]={0,0xe77851,0xffdb94,0x324359,0x74d9ed,0x499080,0xf5f2d8,0xda4548,0x946041,0x65ac59,0xffb629};
 char *names[]={"Дачный посёлок","Грузовой порт","Близнецы","Старый форт","Виадук","Лесопилка","Рынок","Маяк","Завод","Амфитеатр"};
@@ -40,11 +41,28 @@ void indexWorld(){
  for(int x=0;x<N;x++)for(int y=0;y<H;y++)for(int z=0;z<N;z++)if(b[x][y][z]){
  left++;for(int i=0;i<6;i++)if(!solid(x+dirs[i].x,y+dirs[i].y,z+dirs[i].z)){list[n++]=(Cell){x,y,z};break;}
  }
- score=100*(total-left)/(total?total:1);
+ score=100*(total-left-airborne)/(total?total:1);
 }
 typedef struct {Vector3 p;float angle,time,panic;} Bot;
 Bot bots[12];
+int hp[12];float reboot[12],spark[12];
+typedef struct{Cell p;unsigned char m;} Piece;
+typedef struct{int start,count;float drop,speed;int steps,crushed;} Mass;
+Piece parts[ALL];Mass mass[ALL];int used,groups;
+float shock;
+int target(Vector3 v){
+ for(int j=0;j<12;j++){
+ Vector3 p=bots[j].p;
+ if(hp[j]&&v.y<2.35&&fabsf(v.x-p.x)<.57&&fabsf(v.z-p.z)<.57)return j;}
+ return -1;
+}
+void zap(int j,int damage){
+ hp[j]-=damage;spark[j]=.15;
+ if(hp[j]<=0){hp[j]=0;reboot[j]=6;}
+}
 void load(int l){
+ airborne=used=groups=0;shock=0;
+ for(int j=0;j<12;j++){hp[j]=3;reboot[j]=spark[j]=0;}
  level=l;memset(b,0,sizeof b);memset(chips,0,sizeof chips);
  switch(l){
  case 0:for(int i=0;i<6;i++)house(6+i%3*17,7+i/3*20,10,10,4,i%2+1);break;
@@ -70,6 +88,11 @@ void erase(int x,int y,int z){
  Chip *c=&chips[cursor++%1100];*c=(Chip){V(x*.5+.25,y*.5+.25,z*.5+.25),V(rand()%11-5,rand()%9,rand()%11-5),1.4,color(x,y,z)};b[x][y][z]=0;
 }
 void smash(Cell p,int r){
+ int live=0;used=0;
+ for(int k=0;k<groups;k++)if(mass[k].count){
+ Mass m=mass[k];memmove(parts+used,parts+m.start,m.count*sizeof(Piece));
+ m.start=used;used+=m.count;mass[live++]=m;}
+ groups=live;
  int t=0;memset(seen,0,sizeof seen);
  for(int x=0;x<N;x++)for(int z=0;z<N;z++){
  for(int y=0;y<H;y++)if(b[x][y][z]&&(x-p.x)*(x-p.x)+(y-p.y)*(y-p.y)+(z-p.z)*(z-p.z)<=r*r)erase(x,y,z);
@@ -77,8 +100,49 @@ void smash(Cell p,int r){
  for(int i=0;i<t;i++)for(int j=0;j<6;j++){
  int x=q[i].x+dirs[j].x,y=q[i].y+dirs[j].y,z=q[i].z+dirs[j].z;
  if(solid(x,y,z)&&!seen[x][y][z]){seen[x][y][z]=1;q[t++]=(Cell){x,y,z};}}
- for(int x=0;x<N;x++)for(int z=0;z<N;z++)for(int y=0;y<H;y++)if(b[x][y][z]&&!seen[x][y][z])erase(x,y,z);
+ for(int x=0;x<N;x++)for(int z=0;z<N;z++)for(int y=1;y<H;y++){
+ if(!b[x][y][z]||seen[x][y][z])continue;
+ int len=1;q[0]=(Cell){x,y,z};seen[x][y][z]=1;
+ for(int j=0;j<len;j++){
+ Cell c=q[j];parts[used++]=(Piece){c,b[c.x][c.y][c.z]};
+ b[c.x][c.y][c.z]=0;
+ for(int k=0;k<6;k++){
+ int u=c.x+dirs[k].x,v=c.y+dirs[k].y,w=c.z+dirs[k].z;
+ if(solid(u,v,w)&&!seen[u][v][w]){
+ seen[u][v][w]=1;q[len++]=(Cell){u,v,w};}}}
+ mass[groups++]=(Mass){used-len,len};airborne+=len;
+ }
  indexWorld();if(score>=65)done[level]=1;
+}
+int contact(Cell c,int d){
+ return c.y==d||solid(c.x,c.y-d-1,c.z);
+}
+void gravity(float dt){
+ int changed=0;
+ for(int g=0;g<groups;g++){
+ Mass *m=mass+g;if(!m->count)continue;
+ Piece *p=parts+m->start;
+ m->speed+=19.62f*dt;m->drop+=m->speed*dt;
+ while(m->count){
+ int d=m->steps,touch=0;
+ for(int i=0;i<m->count;i++)if(contact(p[i].p,d)){touch=1;break;}
+ if(!touch){if(m->drop<d+1)break;m->steps++;continue;}
+ shock=.16;
+ if(!m->crushed&&d>=2){
+ int keep=0;
+ for(int i=0;i<m->count;i++){
+ Cell c=p[i].p;
+ if(!contact(c,d)){p[keep++]=p[i];continue;}
+ b[c.x][c.y-d][c.z]=p[i].m;erase(c.x,c.y-d,c.z);airborne--;
+ }
+ m->count=keep;m->crushed=1;m->drop=d;m->speed=0;changed=1;break;
+ }
+ for(int i=0;i<m->count;i++){
+ Cell c=p[i].p;b[c.x][c.y-d][c.z]=p[i].m;}
+ airborne-=m->count;m->count=0;changed=1;
+ }}
+ if(changed){indexWorld();if(score>=65)done[level]=1;}
+ if(!airborne)groups=used=0;
 }
 int blocked(Vector3 p){
  if(p.x<.4||p.z<.4||p.x>55.6||p.z>55.6||p.y<0)return 1;
@@ -87,7 +151,10 @@ int blocked(Vector3 p){
 }
 void patrol(float dt){
  for(int i=0;i<12;i++){
- Bot *a=bots+i;
+ Bot *a=bots+i;spark[i]-=dt;
+ if(!hp[i]){if((reboot[i]-=dt)>0)continue;hp[i]=3;}
+ if(blocked(a->p))a->p=V(6+i*4,0,49);
+
  a->panic-=dt;
  if((a->time-=dt)<0){a->angle+=(rand()%301-150)*.01f;a->time=1+rand()%4;}
  float step=dt*(a->panic>0?6:1.75);
@@ -97,13 +164,28 @@ void patrol(float dt){
 }
 #ifdef TEST
 #include <assert.h>
-int main(){for(int i=0;i<10;i++){load(i);assert(!blocked(V(28,0,50)));for(int k=0;k<600;k++){patrol(.02);for(int j=0;j<12;j++)assert(!blocked(bots[j].p));}int hits=0;while(score<65){int prev=left;smash(list[n/2],10);assert(left<prev);hits++;}printf("%d %d %d\n",i,total,hits);}}
+int main(){
+ box(8,0,8,1,5,1,1);box(8,5,8,4,3,4,2);
+ indexWorld();total=left;smash((Cell){8,4,8},0);
+ assert(airborne==48);for(int i=0;i<100;i++)gravity(.02);
+ assert(!airborne&&left==52);
+ memset(b,0,sizeof b);box(8,4,8,4,3,4,2);
+ smash((Cell){0,0,0},0);gravity(.1);assert(airborne==48);
+ for(int i=0;i<100;i++)gravity(.02);
+ assert(left==32&&b[8][0][8]&&b[8][1][8]&&!b[8][2][8]);
+ memset(b,0,sizeof b);box(8,0,8,1,2,1,1);box(8,6,8,4,3,4,2);
+ smash((Cell){0,0,0},0);for(int i=0;i<100;i++)gravity(.02);
+ assert(left==49&&b[8][2][8]&&b[9][1][8]&&!b[8][4][8]);
+ load(0);assert(target(bots[0].p)==0);zap(0,3);assert(target(bots[0].p)==-1);patrol(6.1);assert(hp[0]==3);
+ for(int i=0;i<10;i++){load(i);assert(!blocked(V(28,0,50)));for(int k=0;k<600;k++){patrol(.02);for(int j=0;j<12;j++)assert(!blocked(bots[j].p));}int hits=0;while(score<65){int prev=left;smash(list[n/2],10);for(int k=0;k<200&&airborne;k++)gravity(.02);assert(!airborne&&left<prev);hits++;}printf("%d %d %d\n",i,total,hits);}}
 #else
 #include "rlgl.h"
 void robots(void){
  for(int i=0;i<12;i++){
- Bot a=bots[i];float t=GetTime()*(a.panic>0?17:8)+i;
+ if(!hp[i])continue; Bot a=bots[i];float t=GetTime()*(a.panic>0?17:8)+i;
  Color c=a.panic>0?ORANGE:(i%2?SKYBLUE:GOLD);
+ if(spark[i]>0)c=RED;
+ DrawCube(V(a.p.x,2.55,a.p.z),.28*hp[i],.065,.07,hp[i]==3?GREEN:RED);
  rlPushMatrix();rlTranslatef(a.p.x,0,a.p.z);rlRotatef(a.angle*RAD2DEG,0,1,0);
  DrawCube(V(0,.02,0),1,.03,.75,DARKGRAY);
  for(int j=-1;j<=1;j+=2){
@@ -122,7 +204,7 @@ void label(const char*s,int x,int y,int h,Color c){DrawTextEx(font,s,(Vector2){x
 #define lime (Color){199,249,84,255}
 int main(){
  SetConfigFlags(FLAG_WINDOW_RESIZABLE|FLAG_MSAA_4X_HINT);
- InitWindow(1280,720,"RIFT / 10");SetWindowMinSize(960,600);SetExitKey(0);SetTargetFPS(90);
+ InitWindow(1280,720,"RIFT 3.0");SetWindowMinSize(960,600);SetExitKey(0);SetTargetFPS(90);
  int cp[400];for(int i=0;i<400;i++)cp[i]=i<96?32+i:1024+i-96;
  font=LoadFontEx("C:/Windows/Fonts/arialbd.ttf",64,cp,400);SetTextureFilter(font.texture,TEXTURE_FILTER_BILINEAR);
  InitAudioDevice();short data[15000];for(int i=0;i<15000;i++)data[i]=(sin(i*.019)*11000+rand()%13000-6500)*exp(-i*.00028);
@@ -159,18 +241,20 @@ int main(){
  Camera3D cam={eye,Vector3Add(eye,dir),V(0,1,0),75,CAMERA_PERSPECTIVE};
  if(menu){float t=GetTime()*.105;cam.position=V(28+43*sinf(t),29,26+43*cosf(t));cam.target=V(28-9*cosf(t),4,26+9*sinf(t));cam.fovy=54;}
  flash-=dt;
- if(!menu){patrol(dt);for(int i=0;i<3;i++)if(IsKeyPressed(KEY_ONE+i))mode=i;
+ if(!menu){shock-=dt;gravity(dt);
+ if(blocked(pos)){pos=V(28,0,50);vy=0;}
+ patrol(dt);for(int i=0;i<3;i++)if(IsKeyPressed(KEY_ONE+i))mode=i;
  mode=(mode+3+(int)Clamp(GetMouseWheelMove(),-1,1))%3;}
  Cell hit={-1};cool-=dt;
  if(!menu)for(float t=0;t<80;t+=.08){
  Vector3 v=Vector3Add(eye,Vector3Scale(dir,t));if(v.y<0)break;
- v=Vector3Scale(v,2);if(solid(floorf(v.x),floorf(v.y),floorf(v.z))){
- hit=(Cell){v.x,v.y,v.z};if(cool<=0&&(IsMouseButtonDown(0)||IsMouseButtonDown(1))){
+ int bot=target(v);v=Vector3Scale(v,2);if(bot>=0||solid(floorf(v.x),floorf(v.y),floorf(v.z))){
+ if(bot<0)hit=(Cell){v.x,v.y,v.z};if(cool<=0&&(IsMouseButtonDown(0)||IsMouseButtonDown(1))){
  int big=IsMouseButtonDown(1);int r=big?10:(int[]){2,6,13}[mode];
  cool=big?.66:(float[]){.075,.32,1.1}[mode];end=Vector3Scale(v,.5);flash=.1;
  for(int i=0;i<12;i++){Vector3 delta=Vector3Subtract(bots[i].p,end);
  if(Vector3Length(delta)<14){bots[i].panic=bots[i].time=2;bots[i].angle=atan2f(delta.x,delta.z);}}
- smash(hit,r);
+ if(bot>=0)zap(bot,big?3:mode+1);else smash(hit,r);
  if(IsAudioDeviceReady()){SetSoundPitch(pop,big?.67:1.55);PlaySound(pop);}hit.x=-1;}break;}}
  Color sky=level%3==1?GetColor(0xffcc9aff):GetColor(0x9dd8edff);
  BeginDrawing();ClearBackground(sky);DrawRectangleGradientV(0,0,w,h/2,ColorBrightness(sky,-.29),sky);
@@ -190,6 +274,25 @@ int main(){
  DrawCube(V(x*.5+.25,y*.5+.25,z*.5+.25),.5,.5,.5,c);}
  if(hit.x>=0)DrawCubeWires(V(hit.x*.5+.25,hit.y*.5+.25,hit.z*.5+.25),.52,.52,.52,lime);
  for(int i=0;i<1100;i++){Chip*c=chips+i;if(c->t<=0)continue;c->t-=dt;c->v.y-=23*dt;c->p=Vector3Add(c->p,Vector3Scale(c->v,dt));if(c->p.y<.15){c->p.y=.15;c->v.y*=-.36;}float s=Clamp(c->t,.01,.34);DrawCube(c->p,s,s,s,c->c);}
+ for(int g=0;g<groups;g++){
+ Mass m=mass[g];
+ for(int i=0;i<m.count;i++){
+ Piece a=parts[m.start+i];Cell c=a.p;
+ DrawCube(V(c.x*.5+.25,(c.y-m.drop)*.5+.25,c.z*.5+.25),.5,.5,.5,GetColor((pal[a.m]<<8)|255));}}
+ for(int i=0;i<3;i++){
+ float a=GetTime()*(.28+.05*i)+i*2.094;
+ float x=28+34*sinf(a),z=28+34*cosf(a);
+ rlPushMatrix();rlTranslatef(x,25+i*4,z);rlRotatef(a*RAD2DEG+90,0,1,0);rlRotatef(17,0,0,1);
+ Color stripe=i==0?RED:i==1?BLUE:GOLD;
+ DrawCube(V(0,0,0),1.25,1.15,8,WHITE);
+ DrawCube(V(0,.61,2.2),1,.55,2,SKYBLUE);
+ DrawCube(V(0,0,1),12,.32,1.6,stripe);
+ DrawCube(V(0,0,-3.3),4,.3,1.2,stripe);
+ DrawCube(V(0,.85,-3.4),.28,1.75,1.2,stripe);
+ for(int j=-1;j<=1;j+=2){
+ DrawCube(V(j*3,-.48,1),.7,.75,2,DARKGRAY);
+ DrawCube(V(j*3,-.48,-4),.18,.18,8,Fade(WHITE,.55));}
+ rlPopMatrix();}
  robots();
  if(!menu){
  Vector3 right=Vector3Normalize(Vector3CrossProduct(dir,V(0,1,0))),up=Vector3CrossProduct(right,dir);
@@ -198,9 +301,9 @@ int main(){
  for(int i=0;i<6;i++){float a=i*PI/3+GetTime()*2;
  DrawCube(Vector3Add(orb,Vector3Add(Vector3Scale(right,.098*cosf(a)),Vector3Scale(up,.098*sinf(a)))),.042,.042,.042,i%2?neon[mode]:DARKGRAY);}
  if(flash>0)DrawCylinderEx(orb,end,.012,.04,8,neon[mode]);}
- EndMode3D();
+ EndMode3D();if(!menu&&shock>0)DrawRectangle(0,0,w,h,Fade(ORANGE,shock*.5));
  if(menu){
- DrawRectangle(0,0,380,h,ink);label("RIFT",28,16,66,lime);label("ВЫБЕРИ ПЛОЩАДКУ",32,87,18,WHITE);
+ DrawRectangle(0,0,380,h,ink);label("RIFT 3.0",28,16,66,lime);label("ВЫБЕРИ ПЛОЩАДКУ",32,87,18,WHITE);
  for(int i=0;i<10;i++){int y=125+i*37;if(i==sel)DrawRectangle(20,y,340,35,lime);
  label(TextFormat("%02d   %s",i+1,names[i]),32,y+5,22,i==sel?ink:WHITE);
  if(done[i])label("+",330,y+3,24,i==sel?ink:lime);}
